@@ -23,7 +23,7 @@ label: an annotator id, `both` where the two annotators agreed, or `notes` where
 was set afterwards to follow the written rules. The annotator ids are `megi` (Megi Nuhaj)
 and `alex` (Alex Thomo).
 
-Labels: PER, ORG, LOC, as in all UNER data. The type OTH, used while annotating
+Labels: PER, ORG, LOC, the UNER entity types. The type OTH, used while annotating
 (nationalities, languages, named events), is removed from the released files.
 
 There is no dev split; a dev set can be taken from the training passages.
