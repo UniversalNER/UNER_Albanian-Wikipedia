@@ -1,0 +1,7721 @@
+# newdoc id = sqwiki-0001
+# sent_id = wiki-test-0001
+# text = Popullsia e Kosovës : studim demografik me autor Hivzi Islami dhe Sherif Maloku (red.).
+1	Popullsia	O	-	-
+2	e	O	-	-
+3	Kosovës	B-LOC	-	both
+4	:	O	-	-
+5	studim	O	-	-
+6	demografik	O	-	-
+7	me	O	-	-
+8	autor	O	-	-
+9	Hivzi	B-PER	-	both
+10	Islami	I-PER	-	both
+11	dhe	O	-	-
+12	Sherif	B-PER	-	both
+13	Maloku	I-PER	-	both
+14	(	O	-	-
+15	red	O	-	-
+16	.	O	-	-
+17	)	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0002
+# text = Botuar në Prishtinë nga Enti i Teksteve dhe i Mjeteve Mësimore, në vitin 1980.
+1	Botuar	O	-	-
+2	në	O	-	-
+3	Prishtinë	B-LOC	-	both
+4	nga	O	-	-
+5	Enti	B-ORG	-	both
+6	i	I-ORG	-	both
+7	Teksteve	I-ORG	-	both
+8	dhe	I-ORG	-	both
+9	i	I-ORG	-	both
+10	Mjeteve	I-ORG	-	both
+11	Mësimore	I-ORG	-	both
+12	,	O	-	-
+13	në	O	-	-
+14	vitin	O	-	-
+15	1980	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0003
+# text = Faqet e librit 375.
+1	Faqet	O	-	-
+2	e	O	-	-
+3	librit	O	-	-
+4	375	O	-	-
+5	.	O	-	-
+
+# newdoc id = sqwiki-0002
+# sent_id = wiki-test-0004
+# text = Faza më prodhimtare në ndërtimin e piramidave koincidoi me shkallën më të lartë absolutiste të drejtimit faraonik.
+1	Faza	O	-	-
+2	më	O	-	-
+3	prodhimtare	O	-	-
+4	në	O	-	-
+5	ndërtimin	O	-	-
+6	e	O	-	-
+7	piramidave	O	-	-
+8	koincidoi	O	-	-
+9	me	O	-	-
+10	shkallën	O	-	-
+11	më	O	-	-
+12	të	O	-	-
+13	lartë	O	-	-
+14	absolutiste	O	-	-
+15	të	O	-	-
+16	drejtimit	O	-	-
+17	faraonik	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0005
+# text = Pikërisht gjatë kësaj kohe u ndërtuan piramidat më të famshme egjiptiane, ato të Gizës.
+1	Pikërisht	O	-	-
+2	gjatë	O	-	-
+3	kësaj	O	-	-
+4	kohe	O	-	-
+5	u	O	-	-
+6	ndërtuan	O	-	-
+7	piramidat	O	-	-
+8	më	O	-	-
+9	të	O	-	-
+10	famshme	O	-	-
+11	egjiptiane	O	-	-
+12	,	O	-	-
+13	ato	O	-	-
+14	të	O	-	-
+15	Gizës	B-LOC	-	both
+16	.	O	-	-
+
+# sent_id = wiki-test-0006
+# text = Përgjatë kohës, pasi autoriteti faraonik u bë më pak i centralizuar, aftësia dhe vullneti përdorimin e burimeve të mëdha për ndërtuar monumente masive u zvogëlua dhe piramidat e mëvonshme ishin më të vogla, më pak të mirëndërtuara dhe shpesh të ndërtuara nxitimthi.
+1	Përgjatë	O	-	-
+2	kohës	O	-	-
+3	,	O	-	-
+4	pasi	O	-	-
+5	autoriteti	O	-	-
+6	faraonik	O	-	-
+7	u	O	-	-
+8	bë	O	-	-
+9	më	O	-	-
+10	pak	O	-	-
+11	i	O	-	-
+12	centralizuar	O	-	-
+13	,	O	-	-
+14	aftësia	O	-	-
+15	dhe	O	-	-
+16	vullneti	O	-	-
+17	përdorimin	O	-	-
+18	e	O	-	-
+19	burimeve	O	-	-
+20	të	O	-	-
+21	mëdha	O	-	-
+22	për	O	-	-
+23	ndërtuar	O	-	-
+24	monumente	O	-	-
+25	masive	O	-	-
+26	u	O	-	-
+27	zvogëlua	O	-	-
+28	dhe	O	-	-
+29	piramidat	O	-	-
+30	e	O	-	-
+31	mëvonshme	O	-	-
+32	ishin	O	-	-
+33	më	O	-	-
+34	të	O	-	-
+35	vogla	O	-	-
+36	,	O	-	-
+37	më	O	-	-
+38	pak	O	-	-
+39	të	O	-	-
+40	mirëndërtuara	O	-	-
+41	dhe	O	-	-
+42	shpesh	O	-	-
+43	të	O	-	-
+44	ndërtuara	O	-	-
+45	nxitimthi	O	-	-
+46	.	O	-	-
+
+# newdoc id = sqwiki-0003
+# sent_id = wiki-test-0007
+# text = Kantoni Coudekerque-Branche (frëngjisht: Canton de Coudekerque-Branche) është një kanton në departamentin Nord, rajonin Nord-Pas-de-Calais në Francë.
+1	Kantoni	O	-	-
+2	Coudekerque-Branche	B-LOC	-	both
+3	(	O	-	-
+4	frëngjisht	O	-	-
+5	:	O	-	-
+6	Canton	O	-	-
+7	de	O	-	-
+8	Coudekerque-Branche	B-LOC	-	both
+9	)	O	-	-
+10	është	O	-	-
+11	një	O	-	-
+12	kanton	O	-	-
+13	në	O	-	-
+14	departamentin	O	-	-
+15	Nord	B-LOC	-	both
+16	,	O	-	-
+17	rajonin	O	-	-
+18	Nord-Pas-de-Calais	B-LOC	-	both
+19	në	O	-	-
+20	Francë	B-LOC	-	both
+21	.	O	-	-
+
+# sent_id = wiki-test-0008
+# text = Kryeqëndra e kantonit është Coudekerque-Branche.
+1	Kryeqëndra	O	-	-
+2	e	O	-	-
+3	kantonit	O	-	-
+4	është	O	-	-
+5	Coudekerque-Branche	B-LOC	-	both
+6	.	O	-	-
+
+# sent_id = wiki-test-0009
+# text = Ka sipërfaqe 21km2 dhe popullsi 47492 banorë.
+1	Ka	O	-	-
+2	sipërfaqe	O	-	-
+3	21km2	O	-	-
+4	dhe	O	-	-
+5	popullsi	O	-	-
+6	47492	O	-	-
+7	banorë	O	-	-
+8	.	O	-	-
+
+# newdoc id = sqwiki-0004
+# sent_id = wiki-test-0010
+# text = Këngë të pëshpëritura : poezi të shkruara nën diktaturë : 1940-1990.
+1	Këngë	O	-	-
+2	të	O	-	-
+3	pëshpëritura	O	-	-
+4	:	O	-	-
+5	poezi	O	-	-
+6	të	O	-	-
+7	shkruara	O	-	-
+8	nën	O	-	-
+9	diktaturë	O	-	-
+10	:	O	-	-
+11	1940-1990	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0011
+# text = Me autor Beqir Haçi.
+1	Me	O	-	-
+2	autor	O	-	-
+3	Beqir	B-PER	-	both
+4	Haçi	I-PER	-	both
+5	.	O	-	-
+
+# newdoc id = sqwiki-0005
+# sent_id = wiki-test-0012
+# text = Baratili San Pietro (Boàtiri) është një komunë në Itali në provincën Oristanos, në rajonin Sardenja.
+1	Baratili	B-LOC	-	both
+2	San	I-LOC	-	both
+3	Pietro	I-LOC	-	both
+4	(	O	-	-
+5	Boàtiri	B-LOC	-	both
+6	)	O	-	-
+7	është	O	-	-
+8	një	O	-	-
+9	komunë	O	-	-
+10	në	O	-	-
+11	Itali	B-LOC	-	both
+12	në	O	-	-
+13	provincën	O	-	-
+14	Oristanos	B-LOC	-	both
+15	,	O	-	-
+16	në	O	-	-
+17	rajonin	O	-	-
+18	Sardenja	B-LOC	-	both
+19	.	O	-	-
+
+# sent_id = wiki-test-0013
+# text = Ka sipërfaqe prej 6.1 km² , dhe gjendet në lartësi mbidetare 11 m. Deri më 2016, kishte një popullsi prej 1.312 banorë.
+1	Ka	O	-	-
+2	sipërfaqe	O	-	-
+3	prej	O	-	-
+4	6.1	O	-	-
+5	km²	O	-	-
+6	,	O	-	-
+7	dhe	O	-	-
+8	gjendet	O	-	-
+9	në	O	-	-
+10	lartësi	O	-	-
+11	mbidetare	O	-	-
+12	11	O	-	-
+13	m.	O	-	-
+14	Deri	O	-	-
+15	më	O	-	-
+16	2016	O	-	-
+17	,	O	-	-
+18	kishte	O	-	-
+19	një	O	-	-
+20	popullsi	O	-	-
+21	prej	O	-	-
+22	1.312	O	-	-
+23	banorë	O	-	-
+24	.	O	-	-
+
+# newdoc id = sqwiki-0006
+# sent_id = wiki-test-0014
+# text = Më vonë, gjatë reformave administrative të Dioklecianit dhe Kostandinit I, Dioqeza e Moezisë u krijua, duke përfshirë Ballkanin qëndror dhe gadishullin grek.
+1	Më	O	-	-
+2	vonë	O	-	-
+3	,	O	-	-
+4	gjatë	O	-	-
+5	reformave	O	-	-
+6	administrative	O	-	-
+7	të	O	-	-
+8	Dioklecianit	B-PER	-	both
+9	dhe	O	-	-
+10	Kostandinit	B-PER	-	both
+11	I	I-PER	-	both
+12	,	O	-	-
+13	Dioqeza	O	-	-
+14	e	O	-	-
+15	Moezisë	B-LOC	-	both
+16	u	O	-	-
+17	krijua	O	-	-
+18	,	O	-	-
+19	duke	O	-	-
+20	përfshirë	O	-	-
+21	Ballkanin	B-LOC	-	both
+22	qëndror	O	-	-
+23	dhe	O	-	-
+24	gadishullin	B-LOC	-	megi
+25	grek	I-LOC	-	megi
+26	.	O	-	-
+
+# sent_id = wiki-test-0015
+# text = Pas ca vitesh, dioqeza u nda në dy, duke formuar Dioqezën e Maqedonisë dhe atë të Dakisë, duke përfshirë krahinat e Dakisë Mesdhetare, Moezisë s'Vogël, Prevalit dhe Dakisë së Poshtme.
+1	Pas	O	-	-
+2	ca	O	-	-
+3	vitesh	O	-	-
+4	,	O	-	-
+5	dioqeza	O	-	-
+6	u	O	-	-
+7	nda	O	-	-
+8	në	O	-	-
+9	dy	O	-	-
+10	,	O	-	-
+11	duke	O	-	-
+12	formuar	O	-	-
+13	Dioqezën	O	-	-
+14	e	O	-	-
+15	Maqedonisë	B-LOC	-	megi
+16	dhe	O	-	-
+17	atë	O	-	-
+18	të	O	-	-
+19	Dakisë	B-LOC	-	both
+20	,	O	-	-
+21	duke	O	-	-
+22	përfshirë	O	-	-
+23	krahinat	O	-	-
+24	e	O	-	-
+25	Dakisë	B-LOC	-	both
+26	Mesdhetare	I-LOC	-	both
+27	,	O	-	-
+28	Moezisë	B-LOC	-	megi
+29	s'Vogël	I-LOC	-	megi
+30	,	O	-	-
+31	Prevalit	B-LOC	-	megi
+32	dhe	O	-	-
+33	Dakisë	B-LOC	-	megi
+34	së	I-LOC	-	megi
+35	Poshtme	I-LOC	-	megi
+36	.	O	-	-
+
+# newdoc id = sqwiki-0007
+# sent_id = wiki-test-0016
+# text = Journey është një rock bend amerikan i formuar në San Francisco në vitin 1973.
+1	Journey	B-ORG	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	rock	O	-	-
+5	bend	O	-	-
+6	amerikan	O	-	-
+7	i	O	-	-
+8	formuar	O	-	-
+9	në	O	-	-
+10	San	B-LOC	-	both
+11	Francisco	I-LOC	-	both
+12	në	O	-	-
+13	vitin	O	-	-
+14	1973	O	-	-
+15	.	O	-	-
+
+# sent_id = wiki-test-0017
+# text = Që nga themelimi nga anëtarët e mëparshëm të Santana, bendi ka kaluar nëpër disa faza.
+1	Që	O	-	-
+2	nga	O	-	-
+3	themelimi	O	-	-
+4	nga	O	-	-
+5	anëtarët	O	-	-
+6	e	O	-	-
+7	mëparshëm	O	-	-
+8	të	O	-	-
+9	Santana	B-ORG	-	both
+10	,	O	-	-
+11	bendi	O	-	-
+12	ka	O	-	-
+13	kaluar	O	-	-
+14	nëpër	O	-	-
+15	disa	O	-	-
+16	faza	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0018
+# text = Suksesi më i madh komercial i bendit erdhi në fundin e viteve 1970 dhe në fillim të viteve 1980 nëpërmjet këngëve si "Don't Stop Believin'", "Any Way You Want It", "Faithfully", "Open Arms", "Separate Ways", dhe "Wheel in the Sky".
+1	Suksesi	O	-	-
+2	më	O	-	-
+3	i	O	-	-
+4	madh	O	-	-
+5	komercial	O	-	-
+6	i	O	-	-
+7	bendit	O	-	-
+8	erdhi	O	-	-
+9	në	O	-	-
+10	fundin	O	-	-
+11	e	O	-	-
+12	viteve	O	-	-
+13	1970	O	-	-
+14	dhe	O	-	-
+15	në	O	-	-
+16	fillim	O	-	-
+17	të	O	-	-
+18	viteve	O	-	-
+19	1980	O	-	-
+20	nëpërmjet	O	-	-
+21	këngëve	O	-	-
+22	si	O	-	-
+23	"	O	-	-
+24	Don't	O	-	-
+25	Stop	O	-	-
+26	Believin	O	-	-
+27	'	O	-	-
+28	"	O	-	-
+29	,	O	-	-
+30	"	O	-	-
+31	Any	O	-	-
+32	Way	O	-	-
+33	You	O	-	-
+34	Want	O	-	-
+35	It	O	-	-
+36	"	O	-	-
+37	,	O	-	-
+38	"	O	-	-
+39	Faithfully	O	-	-
+40	"	O	-	-
+41	,	O	-	-
+42	"	O	-	-
+43	Open	O	-	-
+44	Arms	O	-	-
+45	"	O	-	-
+46	,	O	-	-
+47	"	O	-	-
+48	Separate	O	-	-
+49	Ways	O	-	-
+50	"	O	-	-
+51	,	O	-	-
+52	dhe	O	-	-
+53	"	O	-	-
+54	Wheel	O	-	-
+55	in	O	-	-
+56	the	O	-	-
+57	Sky	O	-	-
+58	"	O	-	-
+59	.	O	-	-
+
+# newdoc id = sqwiki-0008
+# sent_id = wiki-test-0019
+# text = Në shkollat britanike, ku mësimi i një gjuhe të huaj nuk është i detyrueshëm, është vërejtur një rënie e ndjeshme e numrit të kandidatëve në provimet A-Level dhe GCSE të gjermanishtes.
+1	Në	O	-	-
+2	shkollat	O	-	-
+3	britanike	O	-	-
+4	,	O	-	-
+5	ku	O	-	-
+6	mësimi	O	-	-
+7	i	O	-	-
+8	një	O	-	-
+9	gjuhe	O	-	-
+10	të	O	-	-
+11	huaj	O	-	-
+12	nuk	O	-	-
+13	është	O	-	-
+14	i	O	-	-
+15	detyrueshëm	O	-	-
+16	,	O	-	-
+17	është	O	-	-
+18	vërejtur	O	-	-
+19	një	O	-	-
+20	rënie	O	-	-
+21	e	O	-	-
+22	ndjeshme	O	-	-
+23	e	O	-	-
+24	numrit	O	-	-
+25	të	O	-	-
+26	kandidatëve	O	-	-
+27	në	O	-	-
+28	provimet	O	-	-
+29	A-Level	O	-	-
+30	dhe	O	-	-
+31	GCSE	O	-	-
+32	të	O	-	-
+33	gjermanishtes	O	-	-
+34	.	O	-	-
+
+# sent_id = wiki-test-0020
+# text = Në vitin 2020, rreth 15,4 milionë njerëz në mbarë botën po mësonin gjermanisht në të gjitha nivelet arsimore.
+1	Në	O	-	-
+2	vitin	O	-	-
+3	2020	O	-	-
+4	,	O	-	-
+5	rreth	O	-	-
+6	15,4	O	-	-
+7	milionë	O	-	-
+8	njerëz	O	-	-
+9	në	O	-	-
+10	mbarë	O	-	-
+11	botën	O	-	-
+12	po	O	-	-
+13	mësonin	O	-	-
+14	gjermanisht	O	-	-
+15	në	O	-	-
+16	të	O	-	-
+17	gjitha	O	-	-
+18	nivelet	O	-	-
+19	arsimore	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0021
+# text = Ky numër është ulur nga kulmi prej 20,1 milionësh në vitin 2000.
+1	Ky	O	-	-
+2	numër	O	-	-
+3	është	O	-	-
+4	ulur	O	-	-
+5	nga	O	-	-
+6	kulmi	O	-	-
+7	prej	O	-	-
+8	20,1	O	-	-
+9	milionësh	O	-	-
+10	në	O	-	-
+11	vitin	O	-	-
+12	2000	O	-	-
+13	.	O	-	-
+
+# sent_id = wiki-test-0022
+# text = Brenda BE-së, pa llogaritur vendet ku gjermanishtja është gjuhë zyrtare, ajo si gjuhë e huaj është më e përhapur në Evropën Lindore dhe Evropën Veriore, konkretisht në Republikën Çeke, Kroaci, Danimarkë, Greqi, Hungari, Holandë, Norvegji, Poloni, Sllovaki, Slloveni, Bosnjë dhe Hercegovinë dhe Serbi.
+1	Brenda	O	-	-
+2	BE-së	B-ORG	-	both
+3	,	O	-	-
+4	pa	O	-	-
+5	llogaritur	O	-	-
+6	vendet	O	-	-
+7	ku	O	-	-
+8	gjermanishtja	O	-	-
+9	është	O	-	-
+10	gjuhë	O	-	-
+11	zyrtare	O	-	-
+12	,	O	-	-
+13	ajo	O	-	-
+14	si	O	-	-
+15	gjuhë	O	-	-
+16	e	O	-	-
+17	huaj	O	-	-
+18	është	O	-	-
+19	më	O	-	-
+20	e	O	-	-
+21	përhapur	O	-	-
+22	në	O	-	-
+23	Evropën	B-LOC	-	both
+24	Lindore	I-LOC	-	both
+25	dhe	O	-	-
+26	Evropën	B-LOC	-	both
+27	Veriore	I-LOC	-	both
+28	,	O	-	-
+29	konkretisht	O	-	-
+30	në	O	-	-
+31	Republikën	B-LOC	-	both
+32	Çeke	I-LOC	-	both
+33	,	O	-	-
+34	Kroaci	B-LOC	-	both
+35	,	O	-	-
+36	Danimarkë	B-LOC	-	both
+37	,	O	-	-
+38	Greqi	B-LOC	-	both
+39	,	O	-	-
+40	Hungari	B-LOC	-	both
+41	,	O	-	-
+42	Holandë	B-LOC	-	both
+43	,	O	-	-
+44	Norvegji	B-LOC	-	both
+45	,	O	-	-
+46	Poloni	B-LOC	-	both
+47	,	O	-	-
+48	Sllovaki	B-LOC	-	both
+49	,	O	-	-
+50	Slloveni	B-LOC	-	both
+51	,	O	-	-
+52	Bosnjë	B-LOC	-	both
+53	dhe	I-LOC	-	both
+54	Hercegovinë	I-LOC	-	both
+55	dhe	O	-	-
+56	Serbi	B-LOC	-	both
+57	.	O	-	-
+
+# newdoc id = sqwiki-0009
+# sent_id = wiki-test-0023
+# text = Emri vjen nga qyteti Kangal, në provincën e Sivas, dhe ndoshta ka rrënjë të ngjashme me emrin turk të fisit Kanli.
+1	Emri	O	-	-
+2	vjen	O	-	-
+3	nga	O	-	-
+4	qyteti	O	-	-
+5	Kangal	B-LOC	-	both
+6	,	O	-	-
+7	në	O	-	-
+8	provincën	O	-	-
+9	e	O	-	-
+10	Sivas	B-LOC	-	both
+11	,	O	-	-
+12	dhe	O	-	-
+13	ndoshta	O	-	-
+14	ka	O	-	-
+15	rrënjë	O	-	-
+16	të	O	-	-
+17	ngjashme	O	-	-
+18	me	O	-	-
+19	emrin	O	-	-
+20	turk	O	-	-
+21	të	O	-	-
+22	fisit	O	-	-
+23	Kanli	O	-	-
+24	.	O	-	-
+
+# sent_id = wiki-test-0024
+# text = Origjina e emrit të vendit që i dha emrin qenit dhe qytetit ende nuk është e qartë.
+1	Origjina	O	-	-
+2	e	O	-	-
+3	emrit	O	-	-
+4	të	O	-	-
+5	vendit	O	-	-
+6	që	O	-	-
+7	i	O	-	-
+8	dha	O	-	-
+9	emrin	O	-	-
+10	qenit	O	-	-
+11	dhe	O	-	-
+12	qytetit	O	-	-
+13	ende	O	-	-
+14	nuk	O	-	-
+15	është	O	-	-
+16	e	O	-	-
+17	qartë	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0025
+# text = Ndoshta, fisi Kanly u largua nga Turkestani, dhe duke migruar në Anadoll, formoi fshatin Kangal, i cili ka mbijetuar deri më sot.
+1	Ndoshta	O	-	-
+2	,	O	-	-
+3	fisi	O	-	-
+4	Kanly	O	-	-
+5	u	O	-	-
+6	largua	O	-	-
+7	nga	O	-	-
+8	Turkestani	B-LOC	-	both
+9	,	O	-	-
+10	dhe	O	-	-
+11	duke	O	-	-
+12	migruar	O	-	-
+13	në	O	-	-
+14	Anadoll	B-LOC	-	both
+15	,	O	-	-
+16	formoi	O	-	-
+17	fshatin	O	-	-
+18	Kangal	B-LOC	-	both
+19	,	O	-	-
+20	i	O	-	-
+21	cili	O	-	-
+22	ka	O	-	-
+23	mbijetuar	O	-	-
+24	deri	O	-	-
+25	më	O	-	-
+26	sot	O	-	-
+27	.	O	-	-
+
+# newdoc id = sqwiki-0010
+# sent_id = wiki-test-0026
+# text = Zëvendësoni gradualisht "Zheng Qarkut" për t'iu referuar qytetit të përfaqësuar fillimisht nga "Zheng".
+1	Zëvendësoni	O	-	-
+2	gradualisht	O	-	-
+3	"	O	-	-
+4	Zheng	B-LOC	-	both
+5	Qarkut	O	-	-
+6	"	O	-	-
+7	për	O	-	-
+8	t'iu	O	-	-
+9	referuar	O	-	-
+10	qytetit	O	-	-
+11	të	O	-	-
+12	përfaqësuar	O	-	-
+13	fillimisht	O	-	-
+14	nga	O	-	-
+15	"	O	-	-
+16	Zheng	B-LOC	-	both
+17	"	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0027
+# text = Më në fund, në Dinastinë Yuan, Qarku Zheng, Huazhou u shfuqizua; në Republikën e Kinës, Zhengzhou, Henan u zvogëlua në Qarkut Zheng.
+1	Më	O	-	-
+2	në	O	-	-
+3	fund	O	-	-
+4	,	O	-	-
+5	në	O	-	-
+6	Dinastinë	O	-	-
+7	Yuan	O	-	-
+8	,	O	-	-
+9	Qarku	O	-	-
+10	Zheng	B-LOC	-	both
+11	,	O	-	-
+12	Huazhou	B-LOC	-	both
+13	u	O	-	-
+14	shfuqizua	O	-	-
+15	;	O	-	-
+16	në	O	-	-
+17	Republikën	B-LOC	-	both
+18	e	I-LOC	-	both
+19	Kinës	I-LOC	-	both
+20	,	O	-	-
+21	Zhengzhou	B-LOC	-	both
+22	,	O	-	-
+23	Henan	B-LOC	-	both
+24	u	O	-	-
+25	zvogëlua	O	-	-
+26	në	O	-	-
+27	Qarkut	O	-	-
+28	Zheng	B-LOC	-	both
+29	.	O	-	-
+
+# sent_id = wiki-test-0028
+# text = Që prej asaj kohe, emri i vendit "Zheng" i referohet ekskluzivisht këtij qyteti në veri të Xinzheng.
+1	Që	O	-	-
+2	prej	O	-	-
+3	asaj	O	-	-
+4	kohe	O	-	-
+5	,	O	-	-
+6	emri	O	-	-
+7	i	O	-	-
+8	vendit	O	-	-
+9	"	O	-	-
+10	Zheng	B-LOC	-	both
+11	"	O	-	-
+12	i	O	-	-
+13	referohet	O	-	-
+14	ekskluzivisht	O	-	-
+15	këtij	O	-	-
+16	qyteti	O	-	-
+17	në	O	-	-
+18	veri	O	-	-
+19	të	O	-	-
+20	Xinzheng	B-LOC	-	both
+21	.	O	-	-
+
+# newdoc id = sqwiki-0011
+# sent_id = wiki-test-0029
+# text = Fillimet e tij me ekipin ishin të vështira, por ndërsa sezoni evoluoi, Calafiori u bë i sigurt dhe përparoi duke u bërë një lojtar i rregullt startues.
+1	Fillimet	O	-	-
+2	e	O	-	-
+3	tij	O	-	-
+4	me	O	-	-
+5	ekipin	O	-	-
+6	ishin	O	-	-
+7	të	O	-	-
+8	vështira	O	-	-
+9	,	O	-	-
+10	por	O	-	-
+11	ndërsa	O	-	-
+12	sezoni	O	-	-
+13	evoluoi	O	-	-
+14	,	O	-	-
+15	Calafiori	B-PER	-	both
+16	u	O	-	-
+17	bë	O	-	-
+18	i	O	-	-
+19	sigurt	O	-	-
+20	dhe	O	-	-
+21	përparoi	O	-	-
+22	duke	O	-	-
+23	u	O	-	-
+24	bërë	O	-	-
+25	një	O	-	-
+26	lojtar	O	-	-
+27	i	O	-	-
+28	rregullt	O	-	-
+29	startues	O	-	-
+30	.	O	-	-
+
+# sent_id = wiki-test-0030
+# text = Ai shënoi golin e tij të parë (dhe të vetëm) për ekipin e tij të ri më 16 mars 2023 në ndeshjen jashtë fushe në Tehelné pole pasi Baseli barazoi 2–2 me Slovan Bratislava në raundin e 16-të të Conference League 2022–23.
+1	Ai	O	-	-
+2	shënoi	O	-	-
+3	golin	O	-	-
+4	e	O	-	-
+5	tij	O	-	-
+6	të	O	-	-
+7	parë	O	-	-
+8	(	O	-	-
+9	dhe	O	-	-
+10	të	O	-	-
+11	vetëm	O	-	-
+12	)	O	-	-
+13	për	O	-	-
+14	ekipin	O	-	-
+15	e	O	-	-
+16	tij	O	-	-
+17	të	O	-	-
+18	ri	O	-	-
+19	më	O	-	-
+20	16	O	-	-
+21	mars	O	-	-
+22	2023	O	-	-
+23	në	O	-	-
+24	ndeshjen	O	-	-
+25	jashtë	O	-	-
+26	fushe	O	-	-
+27	në	O	-	-
+28	Tehelné	B-LOC	-	both
+29	pole	I-LOC	-	both
+30	pasi	O	-	-
+31	Baseli	B-ORG	-	both
+32	barazoi	O	-	-
+33	2	O	-	-
+34	–	O	-	-
+35	2	O	-	-
+36	me	O	-	-
+37	Slovan	B-ORG	-	both
+38	Bratislava	I-ORG	-	both
+39	në	O	-	-
+40	raundin	O	-	-
+41	e	O	-	-
+42	16-të	O	-	-
+43	të	O	-	-
+44	Conference	O	-	-
+45	League	O	-	-
+46	2022	O	-	-
+47	–	O	-	-
+48	23	O	-	-
+49	.	O	-	-
+
+# sent_id = wiki-test-0031
+# text = Ndeshja përfundoi me një rezultat të përgjithshëm 4–4.
+1	Ndeshja	O	-	-
+2	përfundoi	O	-	-
+3	me	O	-	-
+4	një	O	-	-
+5	rezultat	O	-	-
+6	të	O	-	-
+7	përgjithshëm	O	-	-
+8	4	O	-	-
+9	–	O	-	-
+10	4	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0032
+# text = Në gjuajtjet e penalltive, Calafiori gjithashtu shënoi tentativën e tij ndërsa Baseli fitoi këtë për të vazhduar në raundin tjetër.
+1	Në	O	-	-
+2	gjuajtjet	O	-	-
+3	e	O	-	-
+4	penalltive	O	-	-
+5	,	O	-	-
+6	Calafiori	B-PER	-	both
+7	gjithashtu	O	-	-
+8	shënoi	O	-	-
+9	tentativën	O	-	-
+10	e	O	-	-
+11	tij	O	-	-
+12	ndërsa	O	-	-
+13	Baseli	B-ORG	-	both
+14	fitoi	O	-	-
+15	këtë	O	-	-
+16	për	O	-	-
+17	të	O	-	-
+18	vazhduar	O	-	-
+19	në	O	-	-
+20	raundin	O	-	-
+21	tjetër	O	-	-
+22	.	O	-	-
+
+# newdoc id = sqwiki-0012
+# sent_id = wiki-test-0033
+# text = Shkollimin e kreu në Prishtinë.
+1	Shkollimin	O	-	-
+2	e	O	-	-
+3	kreu	O	-	-
+4	në	O	-	-
+5	Prishtinë	B-LOC	-	both
+6	.	O	-	-
+
+# sent_id = wiki-test-0034
+# text = Në RTP nga viti 1974 në vendin e punës ndriçues, kurse më vonë u avansue në bazë të talentit në asisten të kamerës e më vonë edhe xhirues filmik-drejtor i fotografisë.
+1	Në	O	-	-
+2	RTP	B-ORG	-	both
+3	nga	O	-	-
+4	viti	O	-	-
+5	1974	O	-	-
+6	në	O	-	-
+7	vendin	O	-	-
+8	e	O	-	-
+9	punës	O	-	-
+10	ndriçues	O	-	-
+11	,	O	-	-
+12	kurse	O	-	-
+13	më	O	-	-
+14	vonë	O	-	-
+15	u	O	-	-
+16	avansue	O	-	-
+17	në	O	-	-
+18	bazë	O	-	-
+19	të	O	-	-
+20	talentit	O	-	-
+21	në	O	-	-
+22	asisten	O	-	-
+23	të	O	-	-
+24	kamerës	O	-	-
+25	e	O	-	-
+26	më	O	-	-
+27	vonë	O	-	-
+28	edhe	O	-	-
+29	xhirues	O	-	-
+30	filmik-drejtor	O	-	-
+31	i	O	-	-
+32	fotografisë	O	-	-
+33	.	O	-	-
+
+# sent_id = wiki-test-0035
+# text = Shquhet për talentin e tije të xhiruesit të programeve artistike, ka bashkëpunuar edhe me Kosova filmin në disa projekte.
+1	Shquhet	O	-	-
+2	për	O	-	-
+3	talentin	O	-	-
+4	e	O	-	-
+5	tije	O	-	-
+6	të	O	-	-
+7	xhiruesit	O	-	-
+8	të	O	-	-
+9	programeve	O	-	-
+10	artistike	O	-	-
+11	,	O	-	-
+12	ka	O	-	-
+13	bashkëpunuar	O	-	-
+14	edhe	O	-	-
+15	me	O	-	-
+16	Kosova	B-ORG	-	both
+17	filmin	I-ORG	-	both
+18	në	O	-	-
+19	disa	O	-	-
+20	projekte	O	-	-
+21	.	O	-	-
+
+# sent_id = wiki-test-0036
+# text = Është pionier i historisë së zhvillimit të televizionit dhe filmit në Kosovë.
+1	Është	O	-	-
+2	pionier	O	-	-
+3	i	O	-	-
+4	historisë	O	-	-
+5	së	O	-	-
+6	zhvillimit	O	-	-
+7	të	O	-	-
+8	televizionit	O	-	-
+9	dhe	O	-	-
+10	filmit	O	-	-
+11	në	O	-	-
+12	Kosovë	B-LOC	-	both
+13	.	O	-	-
+
+# newdoc id = sqwiki-0013
+# sent_id = wiki-test-0037
+# text = Këshilli Kombëtar përbëhej 78 deputetë.
+1	Këshilli	B-ORG	-	both
+2	Kombëtar	I-ORG	-	both
+3	përbëhej	O	-	-
+4	78	O	-	-
+5	deputetë	O	-	-
+6	.	O	-	-
+
+# sent_id = wiki-test-0038
+# text = Që prej kësaj periudhe, parlamenti filloi të shfaqej rregullisht si një organ i dalë nga populli, me detyra të përcaktuara qartë në statutin e kohës.
+1	Që	O	-	-
+2	prej	O	-	-
+3	kësaj	O	-	-
+4	periudhe	O	-	-
+5	,	O	-	-
+6	parlamenti	O	-	-
+7	filloi	O	-	-
+8	të	O	-	-
+9	shfaqej	O	-	-
+10	rregullisht	O	-	-
+11	si	O	-	-
+12	një	O	-	-
+13	organ	O	-	-
+14	i	O	-	-
+15	dalë	O	-	-
+16	nga	O	-	-
+17	populli	O	-	-
+18	,	O	-	-
+19	me	O	-	-
+20	detyra	O	-	-
+21	të	O	-	-
+22	përcaktuara	O	-	-
+23	qartë	O	-	-
+24	në	O	-	-
+25	statutin	O	-	-
+26	e	O	-	-
+27	kohës	O	-	-
+28	.	O	-	-
+
+# sent_id = wiki-test-0039
+# text = Zgjerimi që iu bë Statutit të Lushnjës, i cili në histori njihet si statuti i shtetit shqiptar i vitit 1922, e shndërroi këtë akt në një kushtetutë të mirëfilltë me fuqinë më të lartë në shtet dhe sanksionoi plotfuqinë parlamentare.
+1	Zgjerimi	O	-	-
+2	që	O	-	-
+3	iu	O	-	-
+4	bë	O	-	-
+5	Statutit	O	-	-
+6	të	O	-	-
+7	Lushnjës	B-LOC	-	both
+8	,	O	-	-
+9	i	O	-	-
+10	cili	O	-	-
+11	në	O	-	-
+12	histori	O	-	-
+13	njihet	O	-	-
+14	si	O	-	-
+15	statuti	O	-	-
+16	i	O	-	-
+17	shtetit	O	-	-
+18	shqiptar	O	-	-
+19	i	O	-	-
+20	vitit	O	-	-
+21	1922	O	-	-
+22	,	O	-	-
+23	e	O	-	-
+24	shndërroi	O	-	-
+25	këtë	O	-	-
+26	akt	O	-	-
+27	në	O	-	-
+28	një	O	-	-
+29	kushtetutë	O	-	-
+30	të	O	-	-
+31	mirëfilltë	O	-	-
+32	me	O	-	-
+33	fuqinë	O	-	-
+34	më	O	-	-
+35	të	O	-	-
+36	lartë	O	-	-
+37	në	O	-	-
+38	shtet	O	-	-
+39	dhe	O	-	-
+40	sanksionoi	O	-	-
+41	plotfuqinë	O	-	-
+42	parlamentare	O	-	-
+43	.	O	-	-
+
+# sent_id = wiki-test-0040
+# text = Organi më i rëndësishëm që ushtronte pushtetin legjislativ, i quajtur “Këshill Kombëtar” mori emrin “Parlament”.
+1	Organi	O	-	-
+2	më	O	-	-
+3	i	O	-	-
+4	rëndësishëm	O	-	-
+5	që	O	-	-
+6	ushtronte	O	-	-
+7	pushtetin	O	-	-
+8	legjislativ	O	-	-
+9	,	O	-	-
+10	i	O	-	-
+11	quajtur	O	-	-
+12	“	O	-	-
+13	Këshill	B-ORG	-	both
+14	Kombëtar	I-ORG	-	both
+15	”	O	-	-
+16	mori	O	-	-
+17	emrin	O	-	-
+18	“	O	-	-
+19	Parlament	B-ORG	-	alex
+20	”	O	-	-
+21	.	O	-	-
+
+# newdoc id = sqwiki-0014
+# sent_id = wiki-test-0041
+# text = Pika më e lartë në afërsi ndodhet 1.7 km në verilindje të Bajgorës dhe është 1501 metra mbi nivelin e detit.
+1	Pika	O	-	-
+2	më	O	-	-
+3	e	O	-	-
+4	lartë	O	-	-
+5	në	O	-	-
+6	afërsi	O	-	-
+7	ndodhet	O	-	-
+8	1.7	O	-	-
+9	km	O	-	-
+10	në	O	-	-
+11	verilindje	O	-	-
+12	të	O	-	-
+13	Bajgorës	B-LOC	-	both
+14	dhe	O	-	-
+15	është	O	-	-
+16	1501	O	-	-
+17	metra	O	-	-
+18	mbi	O	-	-
+19	nivelin	O	-	-
+20	e	O	-	-
+21	detit	O	-	-
+22	.	O	-	-
+
+# sent_id = wiki-test-0042
+# text = Ajo është e populluar mjaft dendur, me 222 banorë për kilometër katror.
+1	Ajo	O	-	-
+2	është	O	-	-
+3	e	O	-	-
+4	populluar	O	-	-
+5	mjaft	O	-	-
+6	dendur	O	-	-
+7	,	O	-	-
+8	me	O	-	-
+9	222	O	-	-
+10	banorë	O	-	-
+11	për	O	-	-
+12	kilometër	O	-	-
+13	katror	O	-	-
+14	.	O	-	-
+
+# sent_id = wiki-test-0043
+# text = Qyteti më i afërt është Mitrovica, 14 km në jugperëndim të Bajgorës.
+1	Qyteti	O	-	-
+2	më	O	-	-
+3	i	O	-	-
+4	afërt	O	-	-
+5	është	O	-	-
+6	Mitrovica	B-LOC	-	both
+7	,	O	-	-
+8	14	O	-	-
+9	km	O	-	-
+10	në	O	-	-
+11	jugperëndim	O	-	-
+12	të	O	-	-
+13	Bajgorës	B-LOC	-	both
+14	.	O	-	-
+
+# sent_id = wiki-test-0044
+# text = Bajgora me rrethinë karakterizohet me një mozaik të zhvilluar të vegjetacionit natyror.
+1	Bajgora	B-LOC	-	both
+2	me	O	-	-
+3	rrethinë	O	-	-
+4	karakterizohet	O	-	-
+5	me	O	-	-
+6	një	O	-	-
+7	mozaik	O	-	-
+8	të	O	-	-
+9	zhvilluar	O	-	-
+10	të	O	-	-
+11	vegjetacionit	O	-	-
+12	natyror	O	-	-
+13	.	O	-	-
+
+# newdoc id = sqwiki-0015
+# sent_id = wiki-test-0045
+# text = Salas është një komunë në Spanjë, e vendosur në qarkun Oviedo, të provincës Asturias, në Asturias.
+1	Salas	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	komunë	O	-	-
+5	në	O	-	-
+6	Spanjë	B-LOC	-	both
+7	,	O	-	-
+8	e	O	-	-
+9	vendosur	O	-	-
+10	në	O	-	-
+11	qarkun	O	-	-
+12	Oviedo	B-LOC	-	both
+13	,	O	-	-
+14	të	O	-	-
+15	provincës	O	-	-
+16	Asturias	B-LOC	-	both
+17	,	O	-	-
+18	në	O	-	-
+19	Asturias	B-LOC	-	both
+20	.	O	-	-
+
+# sent_id = wiki-test-0046
+# text = Salas ka 6195 banorë , dhe përfshinë një sipërfaqe prej 227.11 km2.
+1	Salas	B-LOC	-	both
+2	ka	O	-	-
+3	6195	O	-	-
+4	banorë	O	-	-
+5	,	O	-	-
+6	dhe	O	-	-
+7	përfshinë	O	-	-
+8	një	O	-	-
+9	sipërfaqe	O	-	-
+10	prej	O	-	-
+11	227.11	O	-	-
+12	km2	O	-	-
+13	.	O	-	-
+
+# newdoc id = sqwiki-0016
+# sent_id = wiki-test-0047
+# text = Termi Australia gjeografike është përdorur nga qeveria australiane për të përshkruar zonën e mbuluar nga statistikat demografike siç janë shifrat kombëtare të popullsisë.
+1	Termi	O	-	-
+2	Australia	B-LOC	-	both
+3	gjeografike	O	-	-
+4	është	O	-	-
+5	përdorur	O	-	-
+6	nga	O	-	-
+7	qeveria	O	-	-
+8	australiane	O	-	-
+9	për	O	-	-
+10	të	O	-	-
+11	përshkruar	O	-	-
+12	zonën	O	-	-
+13	e	O	-	-
+14	mbuluar	O	-	-
+15	nga	O	-	-
+16	statistikat	O	-	-
+17	demografike	O	-	-
+18	siç	O	-	-
+19	janë	O	-	-
+20	shifrat	O	-	-
+21	kombëtare	O	-	-
+22	të	O	-	-
+23	popullsisë	O	-	-
+24	.	O	-	-
+
+# sent_id = wiki-test-0048
+# text = Kjo zonë përfshin Christmas Island dhe Ishujt Cocos dhe Keeling përveç gjashtë shteteve dhe tre territoreve kontinentale; Ishulli Norfolk është i vetmi territor me një popullsi të përhershme që nuk është pjesë e Australisë gjeografike.
+1	Kjo	O	-	-
+2	zonë	O	-	-
+3	përfshin	O	-	-
+4	Christmas	B-LOC	-	both
+5	Island	I-LOC	-	both
+6	dhe	O	-	-
+7	Ishujt	B-LOC	-	both
+8	Cocos	I-LOC	-	both
+9	dhe	I-LOC	-	both
+10	Keeling	I-LOC	-	both
+11	përveç	O	-	-
+12	gjashtë	O	-	-
+13	shteteve	O	-	-
+14	dhe	O	-	-
+15	tre	O	-	-
+16	territoreve	O	-	-
+17	kontinentale	O	-	-
+18	;	O	-	-
+19	Ishulli	B-LOC	-	both
+20	Norfolk	I-LOC	-	both
+21	është	O	-	-
+22	i	O	-	-
+23	vetmi	O	-	-
+24	territor	O	-	-
+25	me	O	-	-
+26	një	O	-	-
+27	popullsi	O	-	-
+28	të	O	-	-
+29	përhershme	O	-	-
+30	që	O	-	-
+31	nuk	O	-	-
+32	është	O	-	-
+33	pjesë	O	-	-
+34	e	O	-	-
+35	Australisë	B-LOC	-	both
+36	gjeografike	O	-	-
+37	.	O	-	-
+
+# newdoc id = sqwiki-0017
+# sent_id = wiki-test-0049
+# text = Pranë temperaturës zero gjysmëpërçuesit janë izolatorë.
+1	Pranë	O	-	-
+2	temperaturës	O	-	-
+3	zero	O	-	-
+4	gjysmëpërçuesit	O	-	-
+5	janë	O	-	-
+6	izolatorë	O	-	-
+7	.	O	-	-
+
+# sent_id = wiki-test-0050
+# text = Aftësia përcjellëse e gjysmëpërçuesve rritet me ngritjen e temperaturës, prandaj quhen përcjellësa të ngrohtë kur kufiri i temperaturës është i lartë.
+1	Aftësia	O	-	-
+2	përcjellëse	O	-	-
+3	e	O	-	-
+4	gjysmëpërçuesve	O	-	-
+5	rritet	O	-	-
+6	me	O	-	-
+7	ngritjen	O	-	-
+8	e	O	-	-
+9	temperaturës	O	-	-
+10	,	O	-	-
+11	prandaj	O	-	-
+12	quhen	O	-	-
+13	përcjellësa	O	-	-
+14	të	O	-	-
+15	ngrohtë	O	-	-
+16	kur	O	-	-
+17	kufiri	O	-	-
+18	i	O	-	-
+19	temperaturës	O	-	-
+20	është	O	-	-
+21	i	O	-	-
+22	lartë	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0051
+# text = Sipas temperaturës së mjedisit dhe dallimit lëndësor të kufirit përcjellës dhe valencor ata mund të jenë përjellës apo jopërcjellës.
+1	Sipas	O	-	-
+2	temperaturës	O	-	-
+3	së	O	-	-
+4	mjedisit	O	-	-
+5	dhe	O	-	-
+6	dallimit	O	-	-
+7	lëndësor	O	-	-
+8	të	O	-	-
+9	kufirit	O	-	-
+10	përcjellës	O	-	-
+11	dhe	O	-	-
+12	valencor	O	-	-
+13	ata	O	-	-
+14	mund	O	-	-
+15	të	O	-	-
+16	jenë	O	-	-
+17	përjellës	O	-	-
+18	apo	O	-	-
+19	jopërcjellës	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0052
+# text = Gjysmëpërçuesit janë shumë të rëndësishëm në teknologji dhe janë pjesë themelore e të gjithave aparaturave elektronike e mikroelektronike.
+1	Gjysmëpërçuesit	O	-	-
+2	janë	O	-	-
+3	shumë	O	-	-
+4	të	O	-	-
+5	rëndësishëm	O	-	-
+6	në	O	-	-
+7	teknologji	O	-	-
+8	dhe	O	-	-
+9	janë	O	-	-
+10	pjesë	O	-	-
+11	themelore	O	-	-
+12	e	O	-	-
+13	të	O	-	-
+14	gjithave	O	-	-
+15	aparaturave	O	-	-
+16	elektronike	O	-	-
+17	e	O	-	-
+18	mikroelektronike	O	-	-
+19	.	O	-	-
+
+# newdoc id = sqwiki-0018
+# sent_id = wiki-test-0053
+# text = Një statio e lashtë romake (latinisht për "pozitcon" ose "vendndodhje", shumës. stationes) ishte një vend ndalimi përgjatë një rruge romake për udhëtarët që kërkonin strehim për natën dhe një ndryshim të kuajve.
+1	Një	O	-	-
+2	statio	O	-	-
+3	e	O	-	-
+4	lashtë	O	-	-
+5	romake	O	-	-
+6	(	O	-	-
+7	latinisht	O	-	-
+8	për	O	-	-
+9	"	O	-	-
+10	pozitcon	O	-	-
+11	"	O	-	-
+12	ose	O	-	-
+13	"	O	-	-
+14	vendndodhje	O	-	-
+15	"	O	-	-
+16	,	O	-	-
+17	shumës	O	-	-
+18	.	O	-	-
+19	stationes	O	-	-
+20	)	O	-	-
+21	ishte	O	-	-
+22	një	O	-	-
+23	vend	O	-	-
+24	ndalimi	O	-	-
+25	përgjatë	O	-	-
+26	një	O	-	-
+27	rruge	O	-	-
+28	romake	O	-	-
+29	për	O	-	-
+30	udhëtarët	O	-	-
+31	që	O	-	-
+32	kërkonin	O	-	-
+33	strehim	O	-	-
+34	për	O	-	-
+35	natën	O	-	-
+36	dhe	O	-	-
+37	një	O	-	-
+38	ndryshim	O	-	-
+39	të	O	-	-
+40	kuajve	O	-	-
+41	.	O	-	-
+
+# sent_id = wiki-test-0054
+# text = Emri statio ndonjëherë ishte një qytezë apo qytet me akomodime të përshtatshme, siç ishin bujtinat dhe ndonjëherë një ndërtesë e dedikuar midis vendbanimeve më të mëdha.
+1	Emri	O	-	-
+2	statio	O	-	-
+3	ndonjëherë	O	-	-
+4	ishte	O	-	-
+5	një	O	-	-
+6	qytezë	O	-	-
+7	apo	O	-	-
+8	qytet	O	-	-
+9	me	O	-	-
+10	akomodime	O	-	-
+11	të	O	-	-
+12	përshtatshme	O	-	-
+13	,	O	-	-
+14	siç	O	-	-
+15	ishin	O	-	-
+16	bujtinat	O	-	-
+17	dhe	O	-	-
+18	ndonjëherë	O	-	-
+19	një	O	-	-
+20	ndërtesë	O	-	-
+21	e	O	-	-
+22	dedikuar	O	-	-
+23	midis	O	-	-
+24	vendbanimeve	O	-	-
+25	më	O	-	-
+26	të	O	-	-
+27	mëdha	O	-	-
+28	.	O	-	-
+
+# sent_id = wiki-test-0055
+# text = Në shërbime ato shpesh përfshinin edhe banja termale.
+1	Në	O	-	-
+2	shërbime	O	-	-
+3	ato	O	-	-
+4	shpesh	O	-	-
+5	përfshinin	O	-	-
+6	edhe	O	-	-
+7	banja	O	-	-
+8	termale	O	-	-
+9	.	O	-	-
+
+# newdoc id = sqwiki-0019
+# sent_id = wiki-test-0056
+# text = Libri "Ata ngritën lart lavdinë e atdheut: Gusht 1949"  i autorit Resul Bedo përshkruan ngjarjet historike që lidhen me një episod të rëndësishëm të historisë shqiptare gjatë periudhës pas Luftës së Dytë Botërore.
+1	Libri	O	-	-
+2	"	O	-	-
+3	Ata	O	-	-
+4	ngritën	O	-	-
+5	lart	O	-	-
+6	lavdinë	O	-	-
+7	e	O	-	-
+8	atdheut	O	-	-
+9	:	O	-	-
+10	Gusht	O	-	-
+11	1949	O	-	-
+12	"	O	-	-
+13	i	O	-	-
+14	autorit	O	-	-
+15	Resul	B-PER	-	both
+16	Bedo	I-PER	-	both
+17	përshkruan	O	-	-
+18	ngjarjet	O	-	-
+19	historike	O	-	-
+20	që	O	-	-
+21	lidhen	O	-	-
+22	me	O	-	-
+23	një	O	-	-
+24	episod	O	-	-
+25	të	O	-	-
+26	rëndësishëm	O	-	-
+27	të	O	-	-
+28	historisë	O	-	-
+29	shqiptare	O	-	-
+30	gjatë	O	-	-
+31	periudhës	O	-	-
+32	pas	O	-	-
+33	Luftës	O	-	-
+34	së	O	-	-
+35	Dytë	O	-	-
+36	Botërore	O	-	-
+37	.	O	-	-
+
+# sent_id = wiki-test-0057
+# text = Ky libër sjell një pasqyrim të përpjekjeve të shqiptarëve për të mbrojtur kufijtë dhe sovranitetin e vendit kundër ndërhyrjeve të huaja, duke u fokusuar veçanërisht në marrëdhëniet shqiptaro-greke në gushtin e vitit 1949.
+1	Ky	O	-	-
+2	libër	O	-	-
+3	sjell	O	-	-
+4	një	O	-	-
+5	pasqyrim	O	-	-
+6	të	O	-	-
+7	përpjekjeve	O	-	-
+8	të	O	-	-
+9	shqiptarëve	O	-	-
+10	për	O	-	-
+11	të	O	-	-
+12	mbrojtur	O	-	-
+13	kufijtë	O	-	-
+14	dhe	O	-	-
+15	sovranitetin	O	-	-
+16	e	O	-	-
+17	vendit	O	-	-
+18	kundër	O	-	-
+19	ndërhyrjeve	O	-	-
+20	të	O	-	-
+21	huaja	O	-	-
+22	,	O	-	-
+23	duke	O	-	-
+24	u	O	-	-
+25	fokusuar	O	-	-
+26	veçanërisht	O	-	-
+27	në	O	-	-
+28	marrëdhëniet	O	-	-
+29	shqiptaro-greke	O	-	-
+30	në	O	-	-
+31	gushtin	O	-	-
+32	e	O	-	-
+33	vitit	O	-	-
+34	1949	O	-	-
+35	.	O	-	-
+
+# newdoc id = sqwiki-0020
+# sent_id = wiki-test-0058
+# text = Pasi mori Beogradin, Konda u kujdes për plagët e tij në ish-strehën e dahijëve Aganlia .
+1	Pasi	O	-	-
+2	mori	O	-	-
+3	Beogradin	B-LOC	-	both
+4	,	O	-	-
+5	Konda	B-PER	-	both
+6	u	O	-	-
+7	kujdes	O	-	-
+8	për	O	-	-
+9	plagët	O	-	-
+10	e	O	-	-
+11	tij	O	-	-
+12	në	O	-	-
+13	ish-strehën	O	-	-
+14	e	O	-	-
+15	dahijëve	O	-	-
+16	Aganlia	B-PER	-	both
+17	.	O	-	-
+
+# sent_id = wiki-test-0059
+# text = Pas rikuperimit, ai u kthye në fushën e betejës.
+1	Pas	O	-	-
+2	rikuperimit	O	-	-
+3	,	O	-	-
+4	ai	O	-	-
+5	u	O	-	-
+6	kthye	O	-	-
+7	në	O	-	-
+8	fushën	O	-	-
+9	e	O	-	-
+10	betejës	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0060
+# text = Konda ra në Betejën e Loznicës (siç përmendet nga Doukas dhe Dositej Obradović ).
+1	Konda	B-PER	-	both
+2	ra	O	-	-
+3	në	O	-	-
+4	Betejën	O	-	-
+5	e	O	-	-
+6	Loznicës	O	-	-
+7	(	O	-	-
+8	siç	O	-	-
+9	përmendet	O	-	-
+10	nga	O	-	-
+11	Doukas	B-PER	-	both
+12	dhe	O	-	-
+13	Dositej	B-PER	-	both
+14	Obradović	I-PER	-	both
+15	)	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0061
+# text = Milan Milićević fillimisht e mbështeti këtë në veprën e tij Knezhevina Serbia, por më pas e ndryshoi atë dhe pretendoi se Konda Bimbashi i mbijetoi betejës, në veprën e tij Pomenik .
+1	Milan	B-PER	-	both
+2	Milićević	I-PER	-	both
+3	fillimisht	O	-	-
+4	e	O	-	-
+5	mbështeti	O	-	-
+6	këtë	O	-	-
+7	në	O	-	-
+8	veprën	O	-	-
+9	e	O	-	-
+10	tij	O	-	-
+11	Knezhevina	B-LOC	-	notes
+12	Serbia	I-LOC	-	notes
+13	,	O	-	-
+14	por	O	-	-
+15	më	O	-	-
+16	pas	O	-	-
+17	e	O	-	-
+18	ndryshoi	O	-	-
+19	atë	O	-	-
+20	dhe	O	-	-
+21	pretendoi	O	-	-
+22	se	O	-	-
+23	Konda	B-PER	-	megi
+24	Bimbashi	O	-	-
+25	i	O	-	-
+26	mbijetoi	O	-	-
+27	betejës	O	-	-
+28	,	O	-	-
+29	në	O	-	-
+30	veprën	O	-	-
+31	e	O	-	-
+32	tij	O	-	-
+33	Pomenik	O	-	-
+34	.	O	-	-
+
+# newdoc id = sqwiki-0021
+# sent_id = wiki-test-0062
+# text = Historia e shkencës fizike është histori e degës së shkencës natyrore që studion sistemet jo të gjalla, në kontrast me shkencat e jetës.
+1	Historia	O	-	-
+2	e	O	-	-
+3	shkencës	O	-	-
+4	fizike	O	-	-
+5	është	O	-	-
+6	histori	O	-	-
+7	e	O	-	-
+8	degës	O	-	-
+9	së	O	-	-
+10	shkencës	O	-	-
+11	natyrore	O	-	-
+12	që	O	-	-
+13	studion	O	-	-
+14	sistemet	O	-	-
+15	jo	O	-	-
+16	të	O	-	-
+17	gjalla	O	-	-
+18	,	O	-	-
+19	në	O	-	-
+20	kontrast	O	-	-
+21	me	O	-	-
+22	shkencat	O	-	-
+23	e	O	-	-
+24	jetës	O	-	-
+25	.	O	-	-
+
+# sent_id = wiki-test-0063
+# text = Nga ana e saj ka shumë degë, ku secila referohet si një "shkencë fizike", e që së bashku janë quajtur "shkencat fizike".
+1	Nga	O	-	-
+2	ana	O	-	-
+3	e	O	-	-
+4	saj	O	-	-
+5	ka	O	-	-
+6	shumë	O	-	-
+7	degë	O	-	-
+8	,	O	-	-
+9	ku	O	-	-
+10	secila	O	-	-
+11	referohet	O	-	-
+12	si	O	-	-
+13	një	O	-	-
+14	"	O	-	-
+15	shkencë	O	-	-
+16	fizike	O	-	-
+17	"	O	-	-
+18	,	O	-	-
+19	e	O	-	-
+20	që	O	-	-
+21	së	O	-	-
+22	bashku	O	-	-
+23	janë	O	-	-
+24	quajtur	O	-	-
+25	"	O	-	-
+26	shkencat	O	-	-
+27	fizike	O	-	-
+28	"	O	-	-
+29	.	O	-	-
+
+# sent_id = wiki-test-0064
+# text = Sidoqoftë, termi "fizik" krijon një konfuzion të padëshiruar, disi arbitrar, pasi shumë degë të shkencës fizike gjithashtu studiojnë fenomenet biologjike (kimia organike, për shembull).
+1	Sidoqoftë	O	-	-
+2	,	O	-	-
+3	termi	O	-	-
+4	"	O	-	-
+5	fizik	O	-	-
+6	"	O	-	-
+7	krijon	O	-	-
+8	një	O	-	-
+9	konfuzion	O	-	-
+10	të	O	-	-
+11	padëshiruar	O	-	-
+12	,	O	-	-
+13	disi	O	-	-
+14	arbitrar	O	-	-
+15	,	O	-	-
+16	pasi	O	-	-
+17	shumë	O	-	-
+18	degë	O	-	-
+19	të	O	-	-
+20	shkencës	O	-	-
+21	fizike	O	-	-
+22	gjithashtu	O	-	-
+23	studiojnë	O	-	-
+24	fenomenet	O	-	-
+25	biologjike	O	-	-
+26	(	O	-	-
+27	kimia	O	-	-
+28	organike	O	-	-
+29	,	O	-	-
+30	për	O	-	-
+31	shembull	O	-	-
+32	)	O	-	-
+33	.	O	-	-
+
+# newdoc id = sqwiki-0022
+# sent_id = wiki-test-0065
+# text = Dragan Cuklev (maqedonisht: Драган Цуклев; i lindur më 17.8.1973, në Gjevgjeli) është një politikan maqedonas nga Maqedonia e Veriut.
+1	Dragan	B-PER	-	both
+2	Cuklev	I-PER	-	both
+3	(	O	-	-
+4	maqedonisht	O	-	-
+5	:	O	-	-
+6	Драган	B-PER	-	megi
+7	Цуклев	I-PER	-	megi
+8	;	O	-	-
+9	i	O	-	-
+10	lindur	O	-	-
+11	më	O	-	-
+12	17.8.1973	O	-	-
+13	,	O	-	-
+14	në	O	-	-
+15	Gjevgjeli	B-LOC	-	both
+16	)	O	-	-
+17	është	O	-	-
+18	një	O	-	-
+19	politikan	O	-	-
+20	maqedonas	O	-	-
+21	nga	O	-	-
+22	Maqedonia	B-LOC	-	both
+23	e	I-LOC	-	both
+24	Veriut	I-LOC	-	both
+25	.	O	-	-
+
+# sent_id = wiki-test-0066
+# text = Në zgjedhjet e dhjetorit të vitit 2016, Dragan Cuklev kandidoj si pjesë e VMRO-DPMNE-së dhe u zgjodh deputet i legjislaturës 2016-2020 në Kuvendin e Maqedonisë së Veriut.
+1	Në	O	-	-
+2	zgjedhjet	O	-	-
+3	e	O	-	-
+4	dhjetorit	O	-	-
+5	të	O	-	-
+6	vitit	O	-	-
+7	2016	O	-	-
+8	,	O	-	-
+9	Dragan	B-PER	-	both
+10	Cuklev	I-PER	-	both
+11	kandidoj	O	-	-
+12	si	O	-	-
+13	pjesë	O	-	-
+14	e	O	-	-
+15	VMRO-DPMNE-së	B-ORG	-	both
+16	dhe	O	-	-
+17	u	O	-	-
+18	zgjodh	O	-	-
+19	deputet	O	-	-
+20	i	O	-	-
+21	legjislaturës	O	-	-
+22	2016-2020	O	-	-
+23	në	O	-	-
+24	Kuvendin	B-ORG	-	both
+25	e	I-ORG	-	both
+26	Maqedonisë	I-ORG	-	both
+27	së	I-ORG	-	both
+28	Veriut	I-ORG	-	both
+29	.	O	-	-
+
+# newdoc id = sqwiki-0023
+# sent_id = wiki-test-0067
+# text = Audon është një komunë në Francë.
+1	Audon	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	komunë	O	-	-
+5	në	O	-	-
+6	Francë	B-LOC	-	both
+7	.	O	-	-
+
+# sent_id = wiki-test-0068
+# text = Audon bën pjesë në departamentin Landes të rajonit Nouvelle-Aquitaine.
+1	Audon	B-LOC	-	both
+2	bën	O	-	-
+3	pjesë	O	-	-
+4	në	O	-	-
+5	departamentin	O	-	-
+6	Landes	B-LOC	-	both
+7	të	O	-	-
+8	rajonit	O	-	-
+9	Nouvelle-Aquitaine	B-LOC	-	both
+10	.	O	-	-
+
+# sent_id = wiki-test-0069
+# text = Komuna ka një popullsi prej 322 banorë dhe sipërfaqe 7.55 km².
+1	Komuna	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	popullsi	O	-	-
+5	prej	O	-	-
+6	322	O	-	-
+7	banorë	O	-	-
+8	dhe	O	-	-
+9	sipërfaqe	O	-	-
+10	7.55	O	-	-
+11	km²	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0024
+# sent_id = wiki-test-0070
+# text = Dhe kjo sepse ka ekzistuar një letërsi e së vërtetës, thjesht realiste dhe pa bishtra të tjera, një letërsi e të vërtetave të historisë, të luftës e madje edhe të aktualitetit.
+1	Dhe	O	-	-
+2	kjo	O	-	-
+3	sepse	O	-	-
+4	ka	O	-	-
+5	ekzistuar	O	-	-
+6	një	O	-	-
+7	letërsi	O	-	-
+8	e	O	-	-
+9	së	O	-	-
+10	vërtetës	O	-	-
+11	,	O	-	-
+12	thjesht	O	-	-
+13	realiste	O	-	-
+14	dhe	O	-	-
+15	pa	O	-	-
+16	bishtra	O	-	-
+17	të	O	-	-
+18	tjera	O	-	-
+19	,	O	-	-
+20	një	O	-	-
+21	letërsi	O	-	-
+22	e	O	-	-
+23	të	O	-	-
+24	vërtetave	O	-	-
+25	të	O	-	-
+26	historisë	O	-	-
+27	,	O	-	-
+28	të	O	-	-
+29	luftës	O	-	-
+30	e	O	-	-
+31	madje	O	-	-
+32	edhe	O	-	-
+33	të	O	-	-
+34	aktualitetit	O	-	-
+35	.	O	-	-
+
+# sent_id = wiki-test-0071
+# text = Është në nderin e studiuesve dhe të botuesve që të shpluhurosin vlerat e fjetura që ta kthejnë fytyrën edhe ndaj tyre.
+1	Është	O	-	-
+2	në	O	-	-
+3	nderin	O	-	-
+4	e	O	-	-
+5	studiuesve	O	-	-
+6	dhe	O	-	-
+7	të	O	-	-
+8	botuesve	O	-	-
+9	që	O	-	-
+10	të	O	-	-
+11	shpluhurosin	O	-	-
+12	vlerat	O	-	-
+13	e	O	-	-
+14	fjetura	O	-	-
+15	që	O	-	-
+16	ta	O	-	-
+17	kthejnë	O	-	-
+18	fytyrën	O	-	-
+19	edhe	O	-	-
+20	ndaj	O	-	-
+21	tyre	O	-	-
+22	.	O	-	-
+
+# newdoc id = sqwiki-0025
+# sent_id = wiki-test-0072
+# text = Kufoma e mbetur (duke përfshirë mishin, kockat dhe lëkurën e tjera) më pas vendoset në një presë të projektuar posaçërisht, e ngjashme me një presë vere .
+1	Kufoma	O	-	-
+2	e	O	-	-
+3	mbetur	O	-	-
+4	(	O	-	-
+5	duke	O	-	-
+6	përfshirë	O	-	-
+7	mishin	O	-	-
+8	,	O	-	-
+9	kockat	O	-	-
+10	dhe	O	-	-
+11	lëkurën	O	-	-
+12	e	O	-	-
+13	tjera	O	-	-
+14	)	O	-	-
+15	më	O	-	-
+16	pas	O	-	-
+17	vendoset	O	-	-
+18	në	O	-	-
+19	një	O	-	-
+20	presë	O	-	-
+21	të	O	-	-
+22	projektuar	O	-	-
+23	posaçërisht	O	-	-
+24	,	O	-	-
+25	e	O	-	-
+26	ngjashme	O	-	-
+27	me	O	-	-
+28	një	O	-	-
+29	presë	O	-	-
+30	vere	O	-	-
+31	.	O	-	-
+
+# sent_id = wiki-test-0073
+# text = Më pas ushtrohet shtypje për të nxjerrë gjakun e rosës dhe lëngje të tjera nga trupi i rosës.
+1	Më	O	-	-
+2	pas	O	-	-
+3	ushtrohet	O	-	-
+4	shtypje	O	-	-
+5	për	O	-	-
+6	të	O	-	-
+7	nxjerrë	O	-	-
+8	gjakun	O	-	-
+9	e	O	-	-
+10	rosës	O	-	-
+11	dhe	O	-	-
+12	lëngje	O	-	-
+13	të	O	-	-
+14	tjera	O	-	-
+15	nga	O	-	-
+16	trupi	O	-	-
+17	i	O	-	-
+18	rosës	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0074
+# text = Ekstrakti trashet dhe aromatizohet me mëlçinë e rosës, gjalpin dhe konjakun, dhe më pas kombinohet me gjoksin për të përfunduar gatimin.
+1	Ekstrakti	O	-	-
+2	trashet	O	-	-
+3	dhe	O	-	-
+4	aromatizohet	O	-	-
+5	me	O	-	-
+6	mëlçinë	O	-	-
+7	e	O	-	-
+8	rosës	O	-	-
+9	,	O	-	-
+10	gjalpin	O	-	-
+11	dhe	O	-	-
+12	konjakun	O	-	-
+13	,	O	-	-
+14	dhe	O	-	-
+15	më	O	-	-
+16	pas	O	-	-
+17	kombinohet	O	-	-
+18	me	O	-	-
+19	gjoksin	O	-	-
+20	për	O	-	-
+21	të	O	-	-
+22	përfunduar	O	-	-
+23	gatimin	O	-	-
+24	.	O	-	-
+
+# newdoc id = sqwiki-0026
+# sent_id = wiki-test-0075
+# text = Fëmijët dhe të rriturit me mutizëm selektiv janë plotësisht të aftë për të folur dhe për të kuptuar gjuhën, por nuk janë fizikisht të aftë të flasin në situata të caktuara, megjithëse pritet të flitet prej tyre.
+1	Fëmijët	O	-	-
+2	dhe	O	-	-
+3	të	O	-	-
+4	rriturit	O	-	-
+5	me	O	-	-
+6	mutizëm	O	-	-
+7	selektiv	O	-	-
+8	janë	O	-	-
+9	plotësisht	O	-	-
+10	të	O	-	-
+11	aftë	O	-	-
+12	për	O	-	-
+13	të	O	-	-
+14	folur	O	-	-
+15	dhe	O	-	-
+16	për	O	-	-
+17	të	O	-	-
+18	kuptuar	O	-	-
+19	gjuhën	O	-	-
+20	,	O	-	-
+21	por	O	-	-
+22	nuk	O	-	-
+23	janë	O	-	-
+24	fizikisht	O	-	-
+25	të	O	-	-
+26	aftë	O	-	-
+27	të	O	-	-
+28	flasin	O	-	-
+29	në	O	-	-
+30	situata	O	-	-
+31	të	O	-	-
+32	caktuara	O	-	-
+33	,	O	-	-
+34	megjithëse	O	-	-
+35	pritet	O	-	-
+36	të	O	-	-
+37	flitet	O	-	-
+38	prej	O	-	-
+39	tyre	O	-	-
+40	.	O	-	-
+
+# sent_id = wiki-test-0076
+# text = Sjellja mund të perceptohet si ndrojtje ose vrazhdësi nga të tjerët.
+1	Sjellja	O	-	-
+2	mund	O	-	-
+3	të	O	-	-
+4	perceptohet	O	-	-
+5	si	O	-	-
+6	ndrojtje	O	-	-
+7	ose	O	-	-
+8	vrazhdësi	O	-	-
+9	nga	O	-	-
+10	të	O	-	-
+11	tjerët	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0077
+# text = Një fëmijë me mutizëm selektiv mund të jetë plotësisht i heshtur në shkollë për vite me rradhë, por të flasë mjaft lirshëm ose madje tepër në shtëpi.
+1	Një	O	-	-
+2	fëmijë	O	-	-
+3	me	O	-	-
+4	mutizëm	O	-	-
+5	selektiv	O	-	-
+6	mund	O	-	-
+7	të	O	-	-
+8	jetë	O	-	-
+9	plotësisht	O	-	-
+10	i	O	-	-
+11	heshtur	O	-	-
+12	në	O	-	-
+13	shkollë	O	-	-
+14	për	O	-	-
+15	vite	O	-	-
+16	me	O	-	-
+17	rradhë	O	-	-
+18	,	O	-	-
+19	por	O	-	-
+20	të	O	-	-
+21	flasë	O	-	-
+22	mjaft	O	-	-
+23	lirshëm	O	-	-
+24	ose	O	-	-
+25	madje	O	-	-
+26	tepër	O	-	-
+27	në	O	-	-
+28	shtëpi	O	-	-
+29	.	O	-	-
+
+# newdoc id = sqwiki-0027
+# sent_id = wiki-test-0078
+# text = Ajo u akuzua për rezistencë  ndaj arrestimit të policisë dhe për alarm të rremë.
+1	Ajo	O	-	-
+2	u	O	-	-
+3	akuzua	O	-	-
+4	për	O	-	-
+5	rezistencë	O	-	-
+6	ndaj	O	-	-
+7	arrestimit	O	-	-
+8	të	O	-	-
+9	policisë	O	-	-
+10	dhe	O	-	-
+11	për	O	-	-
+12	alarm	O	-	-
+13	të	O	-	-
+14	rremë	O	-	-
+15	.	O	-	-
+
+# sent_id = wiki-test-0079
+# text = Gjykata e shpalli fajtore Odell dhe vendosi një gjobë prej 2500 SEK ndaj saj.
+1	Gjykata	O	-	-
+2	e	O	-	-
+3	shpalli	O	-	-
+4	fajtore	O	-	-
+5	Odell	B-PER	-	both
+6	dhe	O	-	-
+7	vendosi	O	-	-
+8	një	O	-	-
+9	gjobë	O	-	-
+10	prej	O	-	-
+11	2500	O	-	-
+12	SEK	O	-	-
+13	ndaj	O	-	-
+14	saj	O	-	-
+15	.	O	-	-
+
+# sent_id = wiki-test-0080
+# text = Dënimi u reduktua sepse gjykatat menduan se ajo nuk kishte asnjë qëllim kriminal në veprimet e saj.
+1	Dënimi	O	-	-
+2	u	O	-	-
+3	reduktua	O	-	-
+4	sepse	O	-	-
+5	gjykatat	O	-	-
+6	menduan	O	-	-
+7	se	O	-	-
+8	ajo	O	-	-
+9	nuk	O	-	-
+10	kishte	O	-	-
+11	asnjë	O	-	-
+12	qëllim	O	-	-
+13	kriminal	O	-	-
+14	në	O	-	-
+15	veprimet	O	-	-
+16	e	O	-	-
+17	saj	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0081
+# text = Ajo nuk e apeloi dënimin.
+1	Ajo	O	-	-
+2	nuk	O	-	-
+3	e	O	-	-
+4	apeloi	O	-	-
+5	dënimin	O	-	-
+6	.	O	-	-
+
+# newdoc id = sqwiki-0028
+# sent_id = wiki-test-0082
+# text = Plitkoviq është një vendbanim në komunën e Lipjanit, Kosovë.
+1	Plitkoviq	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	vendbanim	O	-	-
+5	në	O	-	-
+6	komunën	O	-	-
+7	e	O	-	-
+8	Lipjanit	B-LOC	-	both
+9	,	O	-	-
+10	Kosovë	B-LOC	-	both
+11	.	O	-	-
+
+# sent_id = wiki-test-0083
+# text = Pas vitit 1999 fshati është i njohur edhe me emrin Bjeshkas.
+1	Pas	O	-	-
+2	vitit	O	-	-
+3	1999	O	-	-
+4	fshati	O	-	-
+5	është	O	-	-
+6	i	O	-	-
+7	njohur	O	-	-
+8	edhe	O	-	-
+9	me	O	-	-
+10	emrin	O	-	-
+11	Bjeshkas	B-LOC	-	both
+12	.	O	-	-
+
+# newdoc id = sqwiki-0029
+# sent_id = wiki-test-0084
+# text = Ai kontribuoi në kulturën e përgjithshme në Gjakovë.
+1	Ai	O	-	-
+2	kontribuoi	O	-	-
+3	në	O	-	-
+4	kulturën	O	-	-
+5	e	O	-	-
+6	përgjithshme	O	-	-
+7	në	O	-	-
+8	Gjakovë	B-LOC	-	both
+9	.	O	-	-
+
+# sent_id = wiki-test-0085
+# text = Këtë e dëshmoi edhe në prezencën e tij si anëtar i orkestrës së parë të muzikës argëtuese në Kosovë.
+1	Këtë	O	-	-
+2	e	O	-	-
+3	dëshmoi	O	-	-
+4	edhe	O	-	-
+5	në	O	-	-
+6	prezencën	O	-	-
+7	e	O	-	-
+8	tij	O	-	-
+9	si	O	-	-
+10	anëtar	O	-	-
+11	i	O	-	-
+12	orkestrës	O	-	-
+13	së	O	-	-
+14	parë	O	-	-
+15	të	O	-	-
+16	muzikës	O	-	-
+17	argëtuese	O	-	-
+18	në	O	-	-
+19	Kosovë	B-LOC	-	both
+20	.	O	-	-
+
+# sent_id = wiki-test-0086
+# text = Si kitarist dhe si solist vokal i talentuar.
+1	Si	O	-	-
+2	kitarist	O	-	-
+3	dhe	O	-	-
+4	si	O	-	-
+5	solist	O	-	-
+6	vokal	O	-	-
+7	i	O	-	-
+8	talentuar	O	-	-
+9	.	O	-	-
+
+# newdoc id = sqwiki-0030
+# sent_id = wiki-test-0087
+# text = Ekspozitën e parë vetjake Mili e ka hapur me 1934, ndërsa të fundit, më të zgjedhurat e gjithë krijimtarisë me 140 foto, më 1980 në Nju Jork me rastin e 75-vjetorit të lindjes.
+1	Ekspozitën	O	-	-
+2	e	O	-	-
+3	parë	O	-	-
+4	vetjake	O	-	-
+5	Mili	B-PER	-	both
+6	e	O	-	-
+7	ka	O	-	-
+8	hapur	O	-	-
+9	me	O	-	-
+10	1934	O	-	-
+11	,	O	-	-
+12	ndërsa	O	-	-
+13	të	O	-	-
+14	fundit	O	-	-
+15	,	O	-	-
+16	më	O	-	-
+17	të	O	-	-
+18	zgjedhurat	O	-	-
+19	e	O	-	-
+20	gjithë	O	-	-
+21	krijimtarisë	O	-	-
+22	me	O	-	-
+23	140	O	-	-
+24	foto	O	-	-
+25	,	O	-	-
+26	më	O	-	-
+27	1980	O	-	-
+28	në	O	-	-
+29	Nju	B-LOC	-	both
+30	Jork	I-LOC	-	both
+31	me	O	-	-
+32	rastin	O	-	-
+33	e	O	-	-
+34	75-vjetorit	O	-	-
+35	të	O	-	-
+36	lindjes	O	-	-
+37	.	O	-	-
+
+# sent_id = wiki-test-0088
+# text = Për nder të tij, dhjetë vjet pas vdekjes, në fund të vitit 1994, në Haward Greenberg Gallery të Nju Jorkut u paraqiten punë të bëra prej tij në harkun kohor 1930-1970, si dhe objekte nga jeta dhe vepra e Milit në lëmë të fotografisë dhe filmit.
+1	Për	O	-	-
+2	nder	O	-	-
+3	të	O	-	-
+4	tij	O	-	-
+5	,	O	-	-
+6	dhjetë	O	-	-
+7	vjet	O	-	-
+8	pas	O	-	-
+9	vdekjes	O	-	-
+10	,	O	-	-
+11	në	O	-	-
+12	fund	O	-	-
+13	të	O	-	-
+14	vitit	O	-	-
+15	1994	O	-	-
+16	,	O	-	-
+17	në	O	-	-
+18	Haward	B-LOC	-	megi
+19	Greenberg	I-LOC	-	megi
+20	Gallery	I-LOC	-	megi
+21	të	O	-	-
+22	Nju	B-LOC	-	both
+23	Jorkut	I-LOC	-	both
+24	u	O	-	-
+25	paraqiten	O	-	-
+26	punë	O	-	-
+27	të	O	-	-
+28	bëra	O	-	-
+29	prej	O	-	-
+30	tij	O	-	-
+31	në	O	-	-
+32	harkun	O	-	-
+33	kohor	O	-	-
+34	1930-1970	O	-	-
+35	,	O	-	-
+36	si	O	-	-
+37	dhe	O	-	-
+38	objekte	O	-	-
+39	nga	O	-	-
+40	jeta	O	-	-
+41	dhe	O	-	-
+42	vepra	O	-	-
+43	e	O	-	-
+44	Milit	B-PER	-	both
+45	në	O	-	-
+46	lëmë	O	-	-
+47	të	O	-	-
+48	fotografisë	O	-	-
+49	dhe	O	-	-
+50	filmit	O	-	-
+51	.	O	-	-
+
+# newdoc id = sqwiki-0031
+# sent_id = wiki-test-0089
+# text = Oli Rehn mori detyrën si Komisioner për Zgjerimin e BE-së më 22 nëntor të vitit 2004, katër ditë pasi Parlamenti Evropian (PE) miratoi ekipin prej 24 anëtarësh të Presidentit të ri të Komisionit Evropian Hose Manuel Barroso.
+1	Oli	B-PER	-	both
+2	Rehn	I-PER	-	both
+3	mori	O	-	-
+4	detyrën	O	-	-
+5	si	O	-	-
+6	Komisioner	O	-	-
+7	për	O	-	-
+8	Zgjerimin	O	-	-
+9	e	O	-	-
+10	BE-së	B-ORG	-	both
+11	më	O	-	-
+12	22	O	-	-
+13	nëntor	O	-	-
+14	të	O	-	-
+15	vitit	O	-	-
+16	2004	O	-	-
+17	,	O	-	-
+18	katër	O	-	-
+19	ditë	O	-	-
+20	pasi	O	-	-
+21	Parlamenti	B-ORG	-	both
+22	Evropian	I-ORG	-	both
+23	(	O	-	-
+24	PE	B-ORG	-	both
+25	)	O	-	-
+26	miratoi	O	-	-
+27	ekipin	O	-	-
+28	prej	O	-	-
+29	24	O	-	-
+30	anëtarësh	O	-	-
+31	të	O	-	-
+32	Presidentit	O	-	-
+33	të	O	-	-
+34	ri	O	-	-
+35	të	O	-	-
+36	Komisionit	B-ORG	-	both
+37	Evropian	I-ORG	-	both
+38	Hose	B-PER	-	both
+39	Manuel	I-PER	-	both
+40	Barroso	I-PER	-	both
+41	.	O	-	-
+
+# sent_id = wiki-test-0090
+# text = Duke përfaqësuar Finlandën në komisionin ekzekutiv të BE-së, ai zëvendësoi Guenter Verheugen të Gjermanisë në këtë funksion.
+1	Duke	O	-	-
+2	përfaqësuar	O	-	-
+3	Finlandën	B-LOC	-	both
+4	në	O	-	-
+5	komisionin	O	-	-
+6	ekzekutiv	O	-	-
+7	të	O	-	-
+8	BE-së	B-ORG	-	both
+9	,	O	-	-
+10	ai	O	-	-
+11	zëvendësoi	O	-	-
+12	Guenter	B-PER	-	both
+13	Verheugen	I-PER	-	both
+14	të	O	-	-
+15	Gjermanisë	B-LOC	-	both
+16	në	O	-	-
+17	këtë	O	-	-
+18	funksion	O	-	-
+19	.	O	-	-
+
+# newdoc id = sqwiki-0032
+# sent_id = wiki-test-0091
+# text = Alegoria e Shpellës, ose Shpella e Platonit, është një alegori e paraqitur nga filozofi grek Platoni në veprën e tij Republic (514a–520a, Libri VII) për të krahasuar "efektin e edukimit (παιδεία) dhe mungesën e tij në natyrën tonë". .
+1	Alegoria	O	-	-
+2	e	O	-	-
+3	Shpellës	O	-	-
+4	,	O	-	-
+5	ose	O	-	-
+6	Shpella	O	-	-
+7	e	O	-	-
+8	Platonit	O	-	-
+9	,	O	-	-
+10	është	O	-	-
+11	një	O	-	-
+12	alegori	O	-	-
+13	e	O	-	-
+14	paraqitur	O	-	-
+15	nga	O	-	-
+16	filozofi	O	-	-
+17	grek	O	-	-
+18	Platoni	B-PER	-	both
+19	në	O	-	-
+20	veprën	O	-	-
+21	e	O	-	-
+22	tij	O	-	-
+23	Republic	O	-	-
+24	(	O	-	-
+25	514a	O	-	-
+26	–	O	-	-
+27	520a	O	-	-
+28	,	O	-	-
+29	Libri	O	-	-
+30	VII	O	-	-
+31	)	O	-	-
+32	për	O	-	-
+33	të	O	-	-
+34	krahasuar	O	-	-
+35	"	O	-	-
+36	efektin	O	-	-
+37	e	O	-	-
+38	edukimit	O	-	-
+39	(	O	-	-
+40	παιδεία	O	-	-
+41	)	O	-	-
+42	dhe	O	-	-
+43	mungesën	O	-	-
+44	e	O	-	-
+45	tij	O	-	-
+46	në	O	-	-
+47	natyrën	O	-	-
+48	tonë	O	-	-
+49	"	O	-	-
+50	.	O	-	-
+51	.	O	-	-
+
+# sent_id = wiki-test-0092
+# text = Është shkruar si një dialog midis vëllait të Platonit, Glaukonit dhe mentorit të tij Sokratit, i rrëfyer nga ky i fundit.
+1	Është	O	-	-
+2	shkruar	O	-	-
+3	si	O	-	-
+4	një	O	-	-
+5	dialog	O	-	-
+6	midis	O	-	-
+7	vëllait	O	-	-
+8	të	O	-	-
+9	Platonit	B-PER	-	both
+10	,	O	-	-
+11	Glaukonit	B-PER	-	both
+12	dhe	O	-	-
+13	mentorit	O	-	-
+14	të	O	-	-
+15	tij	O	-	-
+16	Sokratit	B-PER	-	both
+17	,	O	-	-
+18	i	O	-	-
+19	rrëfyer	O	-	-
+20	nga	O	-	-
+21	ky	O	-	-
+22	i	O	-	-
+23	fundit	O	-	-
+24	.	O	-	-
+
+# newdoc id = sqwiki-0033
+# sent_id = wiki-test-0093
+# text = Për të mundësuar lokalizimin e ndonjë pajisje në sipërfaqen e Tokës nevojiten 3 satelitë, ndërsa një i katërt zakonisht përdoret për të verifikuar informacionin të cilin e sigurojnë tre të tjerët.
+1	Për	O	-	-
+2	të	O	-	-
+3	mundësuar	O	-	-
+4	lokalizimin	O	-	-
+5	e	O	-	-
+6	ndonjë	O	-	-
+7	pajisje	O	-	-
+8	në	O	-	-
+9	sipërfaqen	O	-	-
+10	e	O	-	-
+11	Tokës	B-LOC	-	both
+12	nevojiten	O	-	-
+13	3	O	-	-
+14	satelitë	O	-	-
+15	,	O	-	-
+16	ndërsa	O	-	-
+17	një	O	-	-
+18	i	O	-	-
+19	katërt	O	-	-
+20	zakonisht	O	-	-
+21	përdoret	O	-	-
+22	për	O	-	-
+23	të	O	-	-
+24	verifikuar	O	-	-
+25	informacionin	O	-	-
+26	të	O	-	-
+27	cilin	O	-	-
+28	e	O	-	-
+29	sigurojnë	O	-	-
+30	tre	O	-	-
+31	të	O	-	-
+32	tjerët	O	-	-
+33	.	O	-	-
+
+# sent_id = wiki-test-0094
+# text = Sateliti i katërt poashtu ndihmon të llogaritet lartësia e pajisjes.
+1	Sateliti	O	-	-
+2	i	O	-	-
+3	katërt	O	-	-
+4	poashtu	O	-	-
+5	ndihmon	O	-	-
+6	të	O	-	-
+7	llogaritet	O	-	-
+8	lartësia	O	-	-
+9	e	O	-	-
+10	pajisjes	O	-	-
+11	.	O	-	-
+
+# newdoc id = sqwiki-0034
+# sent_id = wiki-test-0095
+# text = Lokalitet arkeologjik Kalaja e Syriganës është një monument i trashëgimisë kulturore në Syriganë, Skenderaj, Kosovë.
+1	Lokalitet	O	-	-
+2	arkeologjik	O	-	-
+3	Kalaja	B-LOC	-	both
+4	e	I-LOC	-	both
+5	Syriganës	I-LOC	-	both
+6	është	O	-	-
+7	një	O	-	-
+8	monument	O	-	-
+9	i	O	-	-
+10	trashëgimisë	O	-	-
+11	kulturore	O	-	-
+12	në	O	-	-
+13	Syriganë	B-LOC	-	both
+14	,	O	-	-
+15	Skenderaj	B-LOC	-	both
+16	,	O	-	-
+17	Kosovë	B-LOC	-	both
+18	.	O	-	-
+
+# sent_id = wiki-test-0096
+# text = Ky monument është i kategorisë "Arkeologjik", i miratuar me numër.
+1	Ky	O	-	-
+2	monument	O	-	-
+3	është	O	-	-
+4	i	O	-	-
+5	kategorisë	O	-	-
+6	"	O	-	-
+7	Arkeologjik	O	-	-
+8	"	O	-	-
+9	,	O	-	-
+10	i	O	-	-
+11	miratuar	O	-	-
+12	me	O	-	-
+13	numër	O	-	-
+14	.	O	-	-
+
+# newdoc id = sqwiki-0035
+# sent_id = wiki-test-0097
+# text = Saskatchewan është një provincë në Kanada.
+1	Saskatchewan	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	provincë	O	-	-
+5	në	O	-	-
+6	Kanada	B-LOC	-	both
+7	.	O	-	-
+
+# sent_id = wiki-test-0098
+# text = Provinca ka një sipërfaqe 651900 km² dhe popullsi 1023810 banorë. dhe është themeluar më 1 shtator 1905.
+1	Provinca	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	sipërfaqe	O	-	-
+5	651900	O	-	-
+6	km²	O	-	-
+7	dhe	O	-	-
+8	popullsi	O	-	-
+9	1023810	O	-	-
+10	banorë	O	-	-
+11	.	O	-	-
+12	dhe	O	-	-
+13	është	O	-	-
+14	themeluar	O	-	-
+15	më	O	-	-
+16	1	O	-	-
+17	shtator	O	-	-
+18	1905	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0099
+# text = Regina është kryeqëndra e provincës.
+1	Regina	B-LOC	-	both
+2	është	O	-	-
+3	kryeqëndra	O	-	-
+4	e	O	-	-
+5	provincës	O	-	-
+6	.	O	-	-
+
+# newdoc id = sqwiki-0036
+# sent_id = wiki-test-0100
+# text = Kjo nganjëherë quhet "veprim hark".
+1	Kjo	O	-	-
+2	nganjëherë	O	-	-
+3	quhet	O	-	-
+4	"	O	-	-
+5	veprim	O	-	-
+6	hark	O	-	-
+7	"	O	-	-
+8	.	O	-	-
+
+# sent_id = wiki-test-0101
+# text = Ndërsa forcat në hark transferohen në bazën e tij, harku shtyhet nga jashtë në bazën e tij, të emërtuar "thrust".
+1	Ndërsa	O	-	-
+2	forcat	O	-	-
+3	në	O	-	-
+4	hark	O	-	-
+5	transferohen	O	-	-
+6	në	O	-	-
+7	bazën	O	-	-
+8	e	O	-	-
+9	tij	O	-	-
+10	,	O	-	-
+11	harku	O	-	-
+12	shtyhet	O	-	-
+13	nga	O	-	-
+14	jashtë	O	-	-
+15	në	O	-	-
+16	bazën	O	-	-
+17	e	O	-	-
+18	tij	O	-	-
+19	,	O	-	-
+20	të	O	-	-
+21	emërtuar	O	-	-
+22	"	O	-	-
+23	thrust	O	-	-
+24	"	O	-	-
+25	.	O	-	-
+
+# sent_id = wiki-test-0102
+# text = Me zvogëlimin e rritjes, dmth. lartësisë së harkut, shtytja e jashtme rritet.
+1	Me	O	-	-
+2	zvogëlimin	O	-	-
+3	e	O	-	-
+4	rritjes	O	-	-
+5	,	O	-	-
+6	dmth	O	-	-
+7	.	O	-	-
+8	lartësisë	O	-	-
+9	së	O	-	-
+10	harkut	O	-	-
+11	,	O	-	-
+12	shtytja	O	-	-
+13	e	O	-	-
+14	jashtme	O	-	-
+15	rritet	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0103
+# text = Për të ruajtur veprimin e harkut dhe për të parandaluar kolapsin e harkut, shtytja duhet të frenohet, qoftë me lidhje të brendshme ose me mbajtëse të jashtme, të tilla si mbështetëse.
+1	Për	O	-	-
+2	të	O	-	-
+3	ruajtur	O	-	-
+4	veprimin	O	-	-
+5	e	O	-	-
+6	harkut	O	-	-
+7	dhe	O	-	-
+8	për	O	-	-
+9	të	O	-	-
+10	parandaluar	O	-	-
+11	kolapsin	O	-	-
+12	e	O	-	-
+13	harkut	O	-	-
+14	,	O	-	-
+15	shtytja	O	-	-
+16	duhet	O	-	-
+17	të	O	-	-
+18	frenohet	O	-	-
+19	,	O	-	-
+20	qoftë	O	-	-
+21	me	O	-	-
+22	lidhje	O	-	-
+23	të	O	-	-
+24	brendshme	O	-	-
+25	ose	O	-	-
+26	me	O	-	-
+27	mbajtëse	O	-	-
+28	të	O	-	-
+29	jashtme	O	-	-
+30	,	O	-	-
+31	të	O	-	-
+32	tilla	O	-	-
+33	si	O	-	-
+34	mbështetëse	O	-	-
+35	.	O	-	-
+
+# newdoc id = sqwiki-0037
+# sent_id = wiki-test-0104
+# text = Punë armiqësore kishin kryer F. Paçrami e T. Lubonja me grupin e tyre antiparti, të cilët shtrembëronin e sabotonin vijën e Partisë në këta sektorë.
+1	Punë	O	-	-
+2	armiqësore	O	-	-
+3	kishin	O	-	-
+4	kryer	O	-	-
+5	F.	B-PER	-	both
+6	Paçrami	I-PER	-	both
+7	e	O	-	-
+8	T.	B-PER	-	both
+9	Lubonja	I-PER	-	both
+10	me	O	-	-
+11	grupin	O	-	-
+12	e	O	-	-
+13	tyre	O	-	-
+14	antiparti	O	-	-
+15	,	O	-	-
+16	të	O	-	-
+17	cilët	O	-	-
+18	shtrembëronin	O	-	-
+19	e	O	-	-
+20	sabotonin	O	-	-
+21	vijën	O	-	-
+22	e	O	-	-
+23	Partisë	B-ORG	-	megi
+24	në	O	-	-
+25	këta	O	-	-
+26	sektorë	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0105
+# text = P. u vuri si detyrë organizatave dhe organeve të Partisë të forconin udhëheqjen e Partisë në fushën e letërsisë e të arteve, punën ideologjike me punonjësit e këtyre sektorëve për armatosjen e tyre akoma më mirë me teorinë marksiste-leniniste, me vijën dhe mësimet e Partisë e të shokut Enver Hoxha.
+1	P.	O	-	-
+2	u	O	-	-
+3	vuri	O	-	-
+4	si	O	-	-
+5	detyrë	O	-	-
+6	organizatave	O	-	-
+7	dhe	O	-	-
+8	organeve	O	-	-
+9	të	O	-	-
+10	Partisë	B-ORG	-	both
+11	të	O	-	-
+12	forconin	O	-	-
+13	udhëheqjen	O	-	-
+14	e	O	-	-
+15	Partisë	B-ORG	-	both
+16	në	O	-	-
+17	fushën	O	-	-
+18	e	O	-	-
+19	letërsisë	O	-	-
+20	e	O	-	-
+21	të	O	-	-
+22	arteve	O	-	-
+23	,	O	-	-
+24	punën	O	-	-
+25	ideologjike	O	-	-
+26	me	O	-	-
+27	punonjësit	O	-	-
+28	e	O	-	-
+29	këtyre	O	-	-
+30	sektorëve	O	-	-
+31	për	O	-	-
+32	armatosjen	O	-	-
+33	e	O	-	-
+34	tyre	O	-	-
+35	akoma	O	-	-
+36	më	O	-	-
+37	mirë	O	-	-
+38	me	O	-	-
+39	teorinë	O	-	-
+40	marksiste-leniniste	O	-	-
+41	,	O	-	-
+42	me	O	-	-
+43	vijën	O	-	-
+44	dhe	O	-	-
+45	mësimet	O	-	-
+46	e	O	-	-
+47	Partisë	B-ORG	-	both
+48	e	O	-	-
+49	të	O	-	-
+50	shokut	O	-	-
+51	Enver	B-PER	-	both
+52	Hoxha	I-PER	-	both
+53	.	O	-	-
+
+# sent_id = wiki-test-0106
+# text = P. trajtoi në mënyrë më të thellë problemet e edukimit etikomoral e qytetar të masave e në mënyrë të veçantë të rinisë, edukimin e tyre me shije estetike proletare dhe mënyrën socialiste të jetesës.
+1	P.	O	-	-
+2	trajtoi	O	-	-
+3	në	O	-	-
+4	mënyrë	O	-	-
+5	më	O	-	-
+6	të	O	-	-
+7	thellë	O	-	-
+8	problemet	O	-	-
+9	e	O	-	-
+10	edukimit	O	-	-
+11	etikomoral	O	-	-
+12	e	O	-	-
+13	qytetar	O	-	-
+14	të	O	-	-
+15	masave	O	-	-
+16	e	O	-	-
+17	në	O	-	-
+18	mënyrë	O	-	-
+19	të	O	-	-
+20	veçantë	O	-	-
+21	të	O	-	-
+22	rinisë	O	-	-
+23	,	O	-	-
+24	edukimin	O	-	-
+25	e	O	-	-
+26	tyre	O	-	-
+27	me	O	-	-
+28	shije	O	-	-
+29	estetike	O	-	-
+30	proletare	O	-	-
+31	dhe	O	-	-
+32	mënyrën	O	-	-
+33	socialiste	O	-	-
+34	të	O	-	-
+35	jetesës	O	-	-
+36	.	O	-	-
+
+# sent_id = wiki-test-0107
+# text = Edhe në këtë fushë ishte e domosdoshme të thellohej lufta kundër liberalizmit pa Iënë pas dore luftën kundër konservatorizmit.
+1	Edhe	O	-	-
+2	në	O	-	-
+3	këtë	O	-	-
+4	fushë	O	-	-
+5	ishte	O	-	-
+6	e	O	-	-
+7	domosdoshme	O	-	-
+8	të	O	-	-
+9	thellohej	O	-	-
+10	lufta	O	-	-
+11	kundër	O	-	-
+12	liberalizmit	O	-	-
+13	pa	O	-	-
+14	Iënë	O	-	-
+15	pas	O	-	-
+16	dore	O	-	-
+17	luftën	O	-	-
+18	kundër	O	-	-
+19	konservatorizmit	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0038
+# sent_id = wiki-test-0108
+# text = Popullsia e saj që nga viti 2018 është vlerësuar në më shumë se 423 milionë.
+1	Popullsia	O	-	-
+2	e	O	-	-
+3	saj	O	-	-
+4	që	O	-	-
+5	nga	O	-	-
+6	viti	O	-	-
+7	2018	O	-	-
+8	është	O	-	-
+9	vlerësuar	O	-	-
+10	në	O	-	-
+11	më	O	-	-
+12	shumë	O	-	-
+13	se	O	-	-
+14	423	O	-	-
+15	milionë	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0109
+# text = Amerika Jugore renditet e katërta për nga sipërfaqja (pas Azisë, Afrikës dhe Amerikës së Veriut) dhe e pesta për nga popullsia (pas Azisë, Afrikës, Evropës dhe Amerikës së Veriut).
+1	Amerika	B-LOC	-	both
+2	Jugore	I-LOC	-	both
+3	renditet	O	-	-
+4	e	O	-	-
+5	katërta	O	-	-
+6	për	O	-	-
+7	nga	O	-	-
+8	sipërfaqja	O	-	-
+9	(	O	-	-
+10	pas	O	-	-
+11	Azisë	B-LOC	-	both
+12	,	O	-	-
+13	Afrikës	B-LOC	-	both
+14	dhe	O	-	-
+15	Amerikës	B-LOC	-	both
+16	së	I-LOC	-	both
+17	Veriut	I-LOC	-	both
+18	)	O	-	-
+19	dhe	O	-	-
+20	e	O	-	-
+21	pesta	O	-	-
+22	për	O	-	-
+23	nga	O	-	-
+24	popullsia	O	-	-
+25	(	O	-	-
+26	pas	O	-	-
+27	Azisë	B-LOC	-	both
+28	,	O	-	-
+29	Afrikës	B-LOC	-	both
+30	,	O	-	-
+31	Evropës	B-LOC	-	both
+32	dhe	O	-	-
+33	Amerikës	B-LOC	-	both
+34	së	I-LOC	-	both
+35	Veriut	I-LOC	-	both
+36	)	O	-	-
+37	.	O	-	-
+
+# sent_id = wiki-test-0110
+# text = Brazili është deri tani vendi më i populluar i Amerikës së Jugut, me më shumë se gjysmën e popullsisë së kontinentit, i ndjekur nga Kolumbia, Argjentina, Venezuela dhe Peruja.
+1	Brazili	B-LOC	-	both
+2	është	O	-	-
+3	deri	O	-	-
+4	tani	O	-	-
+5	vendi	O	-	-
+6	më	O	-	-
+7	i	O	-	-
+8	populluar	O	-	-
+9	i	O	-	-
+10	Amerikës	B-LOC	-	megi
+11	së	I-LOC	-	megi
+12	Jugut	I-LOC	-	megi
+13	,	O	-	-
+14	me	O	-	-
+15	më	O	-	-
+16	shumë	O	-	-
+17	se	O	-	-
+18	gjysmën	O	-	-
+19	e	O	-	-
+20	popullsisë	O	-	-
+21	së	O	-	-
+22	kontinentit	O	-	-
+23	,	O	-	-
+24	i	O	-	-
+25	ndjekur	O	-	-
+26	nga	O	-	-
+27	Kolumbia	B-LOC	-	both
+28	,	O	-	-
+29	Argjentina	B-LOC	-	both
+30	,	O	-	-
+31	Venezuela	B-LOC	-	both
+32	dhe	O	-	-
+33	Peruja	B-LOC	-	both
+34	.	O	-	-
+
+# sent_id = wiki-test-0111
+# text = Në dekadat e fundit, Brazili ka gjeneruar gjithashtu gjysmën e PBB-së së kontinentit dhe është bërë fuqia e parë rajonale e kontinentit.
+1	Në	O	-	-
+2	dekadat	O	-	-
+3	e	O	-	-
+4	fundit	O	-	-
+5	,	O	-	-
+6	Brazili	B-LOC	-	both
+7	ka	O	-	-
+8	gjeneruar	O	-	-
+9	gjithashtu	O	-	-
+10	gjysmën	O	-	-
+11	e	O	-	-
+12	PBB-së	O	-	-
+13	së	O	-	-
+14	kontinentit	O	-	-
+15	dhe	O	-	-
+16	është	O	-	-
+17	bërë	O	-	-
+18	fuqia	O	-	-
+19	e	O	-	-
+20	parë	O	-	-
+21	rajonale	O	-	-
+22	e	O	-	-
+23	kontinentit	O	-	-
+24	.	O	-	-
+
+# newdoc id = sqwiki-0039
+# sent_id = wiki-test-0112
+# text = Kantoni Vayrac (frëngjisht: Canton de Vayrac) është një kanton në departamentin Lot, rajonin Midi-Pyrénées në Francë.
+1	Kantoni	O	-	-
+2	Vayrac	B-LOC	-	both
+3	(	O	-	-
+4	frëngjisht	O	-	-
+5	:	O	-	-
+6	Canton	O	-	-
+7	de	O	-	-
+8	Vayrac	B-LOC	-	both
+9	)	O	-	-
+10	është	O	-	-
+11	një	O	-	-
+12	kanton	O	-	-
+13	në	O	-	-
+14	departamentin	O	-	-
+15	Lot	B-LOC	-	both
+16	,	O	-	-
+17	rajonin	O	-	-
+18	Midi-Pyrénées	B-LOC	-	both
+19	në	O	-	-
+20	Francë	B-LOC	-	both
+21	.	O	-	-
+
+# sent_id = wiki-test-0113
+# text = Kryeqëndra e kantonit është Vayrac.
+1	Kryeqëndra	O	-	-
+2	e	O	-	-
+3	kantonit	O	-	-
+4	është	O	-	-
+5	Vayrac	B-LOC	-	both
+6	.	O	-	-
+
+# newdoc id = sqwiki-0040
+# sent_id = wiki-test-0114
+# text = Manifestimi i cili tani mban emrin Festivali i poezisë "Takimet e Poeteshave Shqiptare" ka një traditë relativisht të gjatë.
+1	Manifestimi	O	-	-
+2	i	O	-	-
+3	cili	O	-	-
+4	tani	O	-	-
+5	mban	O	-	-
+6	emrin	O	-	-
+7	Festivali	O	-	-
+8	i	O	-	-
+9	poezisë	O	-	-
+10	"	O	-	-
+11	Takimet	O	-	-
+12	e	O	-	-
+13	Poeteshave	O	-	-
+14	Shqiptare	O	-	-
+15	"	O	-	-
+16	ka	O	-	-
+17	një	O	-	-
+18	traditë	O	-	-
+19	relativisht	O	-	-
+20	të	O	-	-
+21	gjatë	O	-	-
+22	.	O	-	-
+
+# sent_id = wiki-test-0115
+# text = Takimet kanë filluar të mbahen për nder të Ditës Ndërkombëtare të Gruas, më 8 mars të vitit 1979.
+1	Takimet	O	-	-
+2	kanë	O	-	-
+3	filluar	O	-	-
+4	të	O	-	-
+5	mbahen	O	-	-
+6	për	O	-	-
+7	nder	O	-	-
+8	të	O	-	-
+9	Ditës	O	-	-
+10	Ndërkombëtare	O	-	-
+11	të	O	-	-
+12	Gruas	O	-	-
+13	,	O	-	-
+14	më	O	-	-
+15	8	O	-	-
+16	mars	O	-	-
+17	të	O	-	-
+18	vitit	O	-	-
+19	1979	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0116
+# text = Në kuadër të këtij manifestimi janë mbajtur edhe tribunat letrare dhe diskutime për letërsinë dhe është dhënë çmimi për poezinë më të mirë të lexuar në manifestim.
+1	Në	O	-	-
+2	kuadër	O	-	-
+3	të	O	-	-
+4	këtij	O	-	-
+5	manifestimi	O	-	-
+6	janë	O	-	-
+7	mbajtur	O	-	-
+8	edhe	O	-	-
+9	tribunat	O	-	-
+10	letrare	O	-	-
+11	dhe	O	-	-
+12	diskutime	O	-	-
+13	për	O	-	-
+14	letërsinë	O	-	-
+15	dhe	O	-	-
+16	është	O	-	-
+17	dhënë	O	-	-
+18	çmimi	O	-	-
+19	për	O	-	-
+20	poezinë	O	-	-
+21	më	O	-	-
+22	të	O	-	-
+23	mirë	O	-	-
+24	të	O	-	-
+25	lexuar	O	-	-
+26	në	O	-	-
+27	manifestim	O	-	-
+28	.	O	-	-
+
+# sent_id = wiki-test-0117
+# text = Takimet janë mbajtur në vazhdimësi, me qëllim të nxitjes së krijimtarisë letrare të femrave kosovare dhe të afirmimit të femrave poete.
+1	Takimet	O	-	-
+2	janë	O	-	-
+3	mbajtur	O	-	-
+4	në	O	-	-
+5	vazhdimësi	O	-	-
+6	,	O	-	-
+7	me	O	-	-
+8	qëllim	O	-	-
+9	të	O	-	-
+10	nxitjes	O	-	-
+11	së	O	-	-
+12	krijimtarisë	O	-	-
+13	letrare	O	-	-
+14	të	O	-	-
+15	femrave	O	-	-
+16	kosovare	O	-	-
+17	dhe	O	-	-
+18	të	O	-	-
+19	afirmimit	O	-	-
+20	të	O	-	-
+21	femrave	O	-	-
+22	poete	O	-	-
+23	.	O	-	-
+
+# newdoc id = sqwiki-0041
+# sent_id = wiki-test-0118
+# text = Jung_E (Koreanisht: 정이), i stilizuar si JUNG_E, është një film fantastiko-shkencor i Koresë së Jugut i vitit 2023, i shkruar dhe drejtuar nga Yeon Sang-ho, me aktorë Kang Soo-yeon, Kim Hyun-joo dhe Ryu Kyung-soo.
+1	Jung	O	-	-
+2	_	O	-	-
+3	E	O	-	-
+4	(	O	-	-
+5	Koreanisht	O	-	-
+6	:	O	-	-
+7	정이	O	-	-
+8	)	O	-	-
+9	,	O	-	-
+10	i	O	-	-
+11	stilizuar	O	-	-
+12	si	O	-	-
+13	JUNG	O	-	-
+14	_	O	-	-
+15	E	O	-	-
+16	,	O	-	-
+17	është	O	-	-
+18	një	O	-	-
+19	film	O	-	-
+20	fantastiko-shkencor	O	-	-
+21	i	O	-	-
+22	Koresë	B-LOC	-	both
+23	së	I-LOC	-	both
+24	Jugut	I-LOC	-	both
+25	i	O	-	-
+26	vitit	O	-	-
+27	2023	O	-	-
+28	,	O	-	-
+29	i	O	-	-
+30	shkruar	O	-	-
+31	dhe	O	-	-
+32	drejtuar	O	-	-
+33	nga	O	-	-
+34	Yeon	B-PER	-	both
+35	Sang-ho	I-PER	-	both
+36	,	O	-	-
+37	me	O	-	-
+38	aktorë	O	-	-
+39	Kang	B-PER	-	both
+40	Soo-yeon	I-PER	-	both
+41	,	O	-	-
+42	Kim	B-PER	-	both
+43	Hyun-joo	I-PER	-	both
+44	dhe	O	-	-
+45	Ryu	B-PER	-	both
+46	Kyung-soo	I-PER	-	both
+47	.	O	-	-
+
+# sent_id = wiki-test-0119
+# text = Filmi paraqet paraqitjen e fundit filmike të Kang Soo-yeon i cili vdiq përpara publikimit të tij.
+1	Filmi	O	-	-
+2	paraqet	O	-	-
+3	paraqitjen	O	-	-
+4	e	O	-	-
+5	fundit	O	-	-
+6	filmike	O	-	-
+7	të	O	-	-
+8	Kang	B-PER	-	both
+9	Soo-yeon	I-PER	-	both
+10	i	O	-	-
+11	cili	O	-	-
+12	vdiq	O	-	-
+13	përpara	O	-	-
+14	publikimit	O	-	-
+15	të	O	-	-
+16	tij	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0120
+# text = Premiera u shfaq më 20 janar 2023 në Netflix.
+1	Premiera	O	-	-
+2	u	O	-	-
+3	shfaq	O	-	-
+4	më	O	-	-
+5	20	O	-	-
+6	janar	O	-	-
+7	2023	O	-	-
+8	në	O	-	-
+9	Netflix	B-ORG	-	both
+10	.	O	-	-
+
+# newdoc id = sqwiki-0042
+# sent_id = wiki-test-0121
+# text = Dorotea Dragoviq ka lindur në Split, Kroaci, atëherë pjesë e Jugosllavisë, dhe ka pasur interes për të kënduar që nga fëmijëria e saj.
+1	Dorotea	B-PER	-	both
+2	Dragoviq	I-PER	-	both
+3	ka	O	-	-
+4	lindur	O	-	-
+5	në	O	-	-
+6	Split	B-LOC	-	both
+7	,	O	-	-
+8	Kroaci	B-LOC	-	both
+9	,	O	-	-
+10	atëherë	O	-	-
+11	pjesë	O	-	-
+12	e	O	-	-
+13	Jugosllavisë	B-LOC	-	both
+14	,	O	-	-
+15	dhe	O	-	-
+16	ka	O	-	-
+17	pasur	O	-	-
+18	interes	O	-	-
+19	për	O	-	-
+20	të	O	-	-
+21	kënduar	O	-	-
+22	që	O	-	-
+23	nga	O	-	-
+24	fëmijëria	O	-	-
+25	e	O	-	-
+26	saj	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0122
+# text = Ajo përmend Arsen Dediq, Gabi Novak dhe Tereza Kesovija si ndikimet e saj më të mëdha dhe idhujt e fëmijërisë.
+1	Ajo	O	-	-
+2	përmend	O	-	-
+3	Arsen	B-PER	-	both
+4	Dediq	I-PER	-	both
+5	,	O	-	-
+6	Gabi	B-PER	-	both
+7	Novak	I-PER	-	both
+8	dhe	O	-	-
+9	Tereza	B-PER	-	both
+10	Kesovija	I-PER	-	both
+11	si	O	-	-
+12	ndikimet	O	-	-
+13	e	O	-	-
+14	saj	O	-	-
+15	më	O	-	-
+16	të	O	-	-
+17	mëdha	O	-	-
+18	dhe	O	-	-
+19	idhujt	O	-	-
+20	e	O	-	-
+21	fëmijërisë	O	-	-
+22	.	O	-	-
+
+# sent_id = wiki-test-0123
+# text = Ajo u bë e njohur në fillim të viteve 1980 si anëtare e grupit muzikor More, dhe filloi karrierën e saj solo në 1986.
+1	Ajo	O	-	-
+2	u	O	-	-
+3	bë	O	-	-
+4	e	O	-	-
+5	njohur	O	-	-
+6	në	O	-	-
+7	fillim	O	-	-
+8	të	O	-	-
+9	viteve	O	-	-
+10	1980	O	-	-
+11	si	O	-	-
+12	anëtare	O	-	-
+13	e	O	-	-
+14	grupit	O	-	-
+15	muzikor	O	-	-
+16	More	B-ORG	-	both
+17	,	O	-	-
+18	dhe	O	-	-
+19	filloi	O	-	-
+20	karrierën	O	-	-
+21	e	O	-	-
+22	saj	O	-	-
+23	solo	O	-	-
+24	në	O	-	-
+25	1986	O	-	-
+26	.	O	-	-
+
+# sent_id = wiki-test-0124
+# text = Në të njëjtin vit, ajo përfaqësoi Jugosllavinë në Festivalin Evropian të Këngës 1986 në Bergen me këngën "Zeljo moja", dhe përfundoi e 11-ta me 49 pikë.
+1	Në	O	-	-
+2	të	O	-	-
+3	njëjtin	O	-	-
+4	vit	O	-	-
+5	,	O	-	-
+6	ajo	O	-	-
+7	përfaqësoi	O	-	-
+8	Jugosllavinë	B-LOC	-	both
+9	në	O	-	-
+10	Festivalin	O	-	-
+11	Evropian	O	-	-
+12	të	O	-	-
+13	Këngës	O	-	-
+14	1986	O	-	-
+15	në	O	-	-
+16	Bergen	B-LOC	-	both
+17	me	O	-	-
+18	këngën	O	-	-
+19	"	O	-	-
+20	Zeljo	O	-	-
+21	moja	O	-	-
+22	"	O	-	-
+23	,	O	-	-
+24	dhe	O	-	-
+25	përfundoi	O	-	-
+26	e	O	-	-
+27	11-ta	O	-	-
+28	me	O	-	-
+29	49	O	-	-
+30	pikë	O	-	-
+31	.	O	-	-
+
+# newdoc id = sqwiki-0043
+# sent_id = wiki-test-0125
+# text = Portugalia filloi fushatën kualifikuese të Euro 2016 me një humbje 1–0 në shtëpi nga Shqipëria, që solli dhe shkarkimin e trajnerit Bento që u zëvëndësua nga Fernando Santos në shtator 2014.
+1	Portugalia	B-ORG	-	both
+2	filloi	O	-	-
+3	fushatën	O	-	-
+4	kualifikuese	O	-	-
+5	të	O	-	-
+6	Euro	O	-	-
+7	2016	O	-	-
+8	me	O	-	-
+9	një	O	-	-
+10	humbje	O	-	-
+11	1	O	-	-
+12	–	O	-	-
+13	0	O	-	-
+14	në	O	-	-
+15	shtëpi	O	-	-
+16	nga	O	-	-
+17	Shqipëria	B-ORG	-	both
+18	,	O	-	-
+19	që	O	-	-
+20	solli	O	-	-
+21	dhe	O	-	-
+22	shkarkimin	O	-	-
+23	e	O	-	-
+24	trajnerit	O	-	-
+25	Bento	B-PER	-	both
+26	që	O	-	-
+27	u	O	-	-
+28	zëvëndësua	O	-	-
+29	nga	O	-	-
+30	Fernando	B-PER	-	both
+31	Santos	I-PER	-	both
+32	në	O	-	-
+33	shtator	O	-	-
+34	2014	O	-	-
+35	.	O	-	-
+
+# sent_id = wiki-test-0126
+# text = Megjithatë, ekipi u kualifikua dhe u vendos në Grupin F sëbashku me ekipin debutues Islanda, Austrinë dhe Hungarinë; ekipi i barazoi të tre ndeshjet në grup, por u kualifikua si ekipi i tretë më i mirë i ekipeve të vendeve të treta.
+1	Megjithatë	O	-	-
+2	,	O	-	-
+3	ekipi	O	-	-
+4	u	O	-	-
+5	kualifikua	O	-	-
+6	dhe	O	-	-
+7	u	O	-	-
+8	vendos	O	-	-
+9	në	O	-	-
+10	Grupin	O	-	-
+11	F	O	-	-
+12	sëbashku	O	-	-
+13	me	O	-	-
+14	ekipin	O	-	-
+15	debutues	O	-	-
+16	Islanda	B-ORG	-	both
+17	,	O	-	-
+18	Austrinë	B-ORG	-	both
+19	dhe	O	-	-
+20	Hungarinë	B-ORG	-	both
+21	;	O	-	-
+22	ekipi	O	-	-
+23	i	O	-	-
+24	barazoi	O	-	-
+25	të	O	-	-
+26	tre	O	-	-
+27	ndeshjet	O	-	-
+28	në	O	-	-
+29	grup	O	-	-
+30	,	O	-	-
+31	por	O	-	-
+32	u	O	-	-
+33	kualifikua	O	-	-
+34	si	O	-	-
+35	ekipi	O	-	-
+36	i	O	-	-
+37	tretë	O	-	-
+38	më	O	-	-
+39	i	O	-	-
+40	mirë	O	-	-
+41	i	O	-	-
+42	ekipeve	O	-	-
+43	të	O	-	-
+44	vendeve	O	-	-
+45	të	O	-	-
+46	treta	O	-	-
+47	.	O	-	-
+
+# sent_id = wiki-test-0127
+# text = Portugalia mposhti Kroacinë në raundin e 16-tave me një gol të Ricardo Quaresma në kohën shtesë.
+1	Portugalia	B-ORG	-	both
+2	mposhti	O	-	-
+3	Kroacinë	B-ORG	-	both
+4	në	O	-	-
+5	raundin	O	-	-
+6	e	O	-	-
+7	16-tave	O	-	-
+8	me	O	-	-
+9	një	O	-	-
+10	gol	O	-	-
+11	të	O	-	-
+12	Ricardo	B-PER	-	both
+13	Quaresma	I-PER	-	both
+14	në	O	-	-
+15	kohën	O	-	-
+16	shtesë	O	-	-
+17	.	O	-	-
+
+# newdoc id = sqwiki-0044
+# sent_id = wiki-test-0128
+# text = Emri Leptailurus mund të jetë ndërtuar nga 'λεπταλέος' greke mesjetare ose 'λεπτός' që do të thotë "Delikate".
+1	Emri	O	-	-
+2	Leptailurus	O	-	-
+3	mund	O	-	-
+4	të	O	-	-
+5	jetë	O	-	-
+6	ndërtuar	O	-	-
+7	nga	O	-	-
+8	'	O	-	-
+9	λεπταλέος	O	-	-
+10	'	O	-	-
+11	greke	O	-	-
+12	mesjetare	O	-	-
+13	ose	O	-	-
+14	'	O	-	-
+15	λεπτός	O	-	-
+16	'	O	-	-
+17	që	O	-	-
+18	do	O	-	-
+19	të	O	-	-
+20	thotë	O	-	-
+21	"	O	-	-
+22	Delikate	O	-	-
+23	"	O	-	-
+24	.	O	-	-
+
+# sent_id = wiki-test-0129
+# text = Emri "Serval" mund të jetë nxjerrë nga fjalët latine mesjetare Lupus cervalis ("ujku dre-si ujku") ose nga ekuivalenti portugalisht i tij lobo-cerval (duke iu referuar rrëqebullit iberik).
+1	Emri	O	-	-
+2	"	O	-	-
+3	Serval	O	-	-
+4	"	O	-	-
+5	mund	O	-	-
+6	të	O	-	-
+7	jetë	O	-	-
+8	nxjerrë	O	-	-
+9	nga	O	-	-
+10	fjalët	O	-	-
+11	latine	O	-	-
+12	mesjetare	O	-	-
+13	Lupus	O	-	-
+14	cervalis	O	-	-
+15	(	O	-	-
+16	"	O	-	-
+17	ujku	O	-	-
+18	dre-si	O	-	-
+19	ujku	O	-	-
+20	"	O	-	-
+21	)	O	-	-
+22	ose	O	-	-
+23	nga	O	-	-
+24	ekuivalenti	O	-	-
+25	portugalisht	O	-	-
+26	i	O	-	-
+27	tij	O	-	-
+28	lobo-cerval	O	-	-
+29	(	O	-	-
+30	duke	O	-	-
+31	iu	O	-	-
+32	referuar	O	-	-
+33	rrëqebullit	O	-	-
+34	iberik	O	-	-
+35	)	O	-	-
+36	.	O	-	-
+
+# sent_id = wiki-test-0130
+# text = Përdorimi i parë i regjistruar i këtij emri daton në 1771.
+1	Përdorimi	O	-	-
+2	i	O	-	-
+3	parë	O	-	-
+4	i	O	-	-
+5	regjistruar	O	-	-
+6	i	O	-	-
+7	këtij	O	-	-
+8	emri	O	-	-
+9	daton	O	-	-
+10	në	O	-	-
+11	1771	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0131
+# text = Një tjetër emër për servalin është "tierboskat" ose "Macja tigër e pyjeve afrikane".
+1	Një	O	-	-
+2	tjetër	O	-	-
+3	emër	O	-	-
+4	për	O	-	-
+5	servalin	O	-	-
+6	është	O	-	-
+7	"	O	-	-
+8	tierboskat	O	-	-
+9	"	O	-	-
+10	ose	O	-	-
+11	"	O	-	-
+12	Macja	O	-	-
+13	tigër	O	-	-
+14	e	O	-	-
+15	pyjeve	O	-	-
+16	afrikane	O	-	-
+17	"	O	-	-
+18	.	O	-	-
+
+# newdoc id = sqwiki-0045
+# sent_id = wiki-test-0132
+# text = Me kalimin e viteve, ajo ka përjetuar ndryshime dhe dëmtime të shumta.
+1	Me	O	-	-
+2	kalimin	O	-	-
+3	e	O	-	-
+4	viteve	O	-	-
+5	,	O	-	-
+6	ajo	O	-	-
+7	ka	O	-	-
+8	përjetuar	O	-	-
+9	ndryshime	O	-	-
+10	dhe	O	-	-
+11	dëmtime	O	-	-
+12	të	O	-	-
+13	shumta	O	-	-
+14	.	O	-	-
+
+# sent_id = wiki-test-0133
+# text = Gjatë rregullimeve të shtratit të Lumbardhit në vitet 1960, ura u dëmtua rëndë, duke humbur njërin nga harqet e saj.
+1	Gjatë	O	-	-
+2	rregullimeve	O	-	-
+3	të	O	-	-
+4	shtratit	O	-	-
+5	të	O	-	-
+6	Lumbardhit	B-LOC	-	both
+7	në	O	-	-
+8	vitet	O	-	-
+9	1960	O	-	-
+10	,	O	-	-
+11	ura	O	-	-
+12	u	O	-	-
+13	dëmtua	O	-	-
+14	rëndë	O	-	-
+15	,	O	-	-
+16	duke	O	-	-
+17	humbur	O	-	-
+18	njërin	O	-	-
+19	nga	O	-	-
+20	harqet	O	-	-
+21	e	O	-	-
+22	saj	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0134
+# text = Më 17 nëntor 1979, vërshimet e lumit shkaktuan shkatërrimin e plotë të urës.
+1	Më	O	-	-
+2	17	O	-	-
+3	nëntor	O	-	-
+4	1979	O	-	-
+5	,	O	-	-
+6	vërshimet	O	-	-
+7	e	O	-	-
+8	lumit	O	-	-
+9	shkaktuan	O	-	-
+10	shkatërrimin	O	-	-
+11	e	O	-	-
+12	plotë	O	-	-
+13	të	O	-	-
+14	urës	O	-	-
+15	.	O	-	-
+
+# sent_id = wiki-test-0135
+# text = Ajo u rindërtua dhe u përurua më 17 nëntor 1982, duke ruajtur besnikërisht stilin dhe materialet origjinale.
+1	Ajo	O	-	-
+2	u	O	-	-
+3	rindërtua	O	-	-
+4	dhe	O	-	-
+5	u	O	-	-
+6	përurua	O	-	-
+7	më	O	-	-
+8	17	O	-	-
+9	nëntor	O	-	-
+10	1982	O	-	-
+11	,	O	-	-
+12	duke	O	-	-
+13	ruajtur	O	-	-
+14	besnikërisht	O	-	-
+15	stilin	O	-	-
+16	dhe	O	-	-
+17	materialet	O	-	-
+18	origjinale	O	-	-
+19	.	O	-	-
+
+# newdoc id = sqwiki-0046
+# sent_id = wiki-test-0136
+# text = Bledi LLangozi lindi në Korçë me 14 shkurt 1979 në një familje intelektuale.
+1	Bledi	B-PER	-	both
+2	LLangozi	I-PER	-	both
+3	lindi	O	-	-
+4	në	O	-	-
+5	Korçë	B-LOC	-	both
+6	me	O	-	-
+7	14	O	-	-
+8	shkurt	O	-	-
+9	1979	O	-	-
+10	në	O	-	-
+11	një	O	-	-
+12	familje	O	-	-
+13	intelektuale	O	-	-
+14	.	O	-	-
+
+# sent_id = wiki-test-0137
+# text = Që në vogëli pasioni i tij ka qënë piktura dhe poezia.
+1	Që	O	-	-
+2	në	O	-	-
+3	vogëli	O	-	-
+4	pasioni	O	-	-
+5	i	O	-	-
+6	tij	O	-	-
+7	ka	O	-	-
+8	qënë	O	-	-
+9	piktura	O	-	-
+10	dhe	O	-	-
+11	poezia	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0138
+# text = Ishte ne vazhdim te studimeve për pikturë në shkollën e mesme artistike “Tefta Tashko” kur në vitin 1993 së toku me familjen emigruan në Selanik të Greqisë.
+1	Ishte	O	-	-
+2	ne	O	-	-
+3	vazhdim	O	-	-
+4	te	O	-	-
+5	studimeve	O	-	-
+6	për	O	-	-
+7	pikturë	O	-	-
+8	në	O	-	-
+9	shkollën	O	-	-
+10	e	O	-	-
+11	mesme	O	-	-
+12	artistike	O	-	-
+13	“	O	-	-
+14	Tefta	B-ORG	-	notes
+15	Tashko	I-ORG	-	notes
+16	”	O	-	-
+17	kur	O	-	-
+18	në	O	-	-
+19	vitin	O	-	-
+20	1993	O	-	-
+21	së	O	-	-
+22	toku	O	-	-
+23	me	O	-	-
+24	familjen	O	-	-
+25	emigruan	O	-	-
+26	në	O	-	-
+27	Selanik	B-LOC	-	both
+28	të	O	-	-
+29	Greqisë	B-LOC	-	both
+30	.	O	-	-
+
+# sent_id = wiki-test-0139
+# text = Këtu krahas studimeve në shkollën e mesme, vazhdoi studimet në një shkollë private për pikturë.
+1	Këtu	O	-	-
+2	krahas	O	-	-
+3	studimeve	O	-	-
+4	në	O	-	-
+5	shkollën	O	-	-
+6	e	O	-	-
+7	mesme	O	-	-
+8	,	O	-	-
+9	vazhdoi	O	-	-
+10	studimet	O	-	-
+11	në	O	-	-
+12	një	O	-	-
+13	shkollë	O	-	-
+14	private	O	-	-
+15	për	O	-	-
+16	pikturë	O	-	-
+17	.	O	-	-
+
+# newdoc id = sqwiki-0047
+# sent_id = wiki-test-0140
+# text = Në kimi, termi substrat është shumë i varur nga konteksti.
+1	Në	O	-	-
+2	kimi	O	-	-
+3	,	O	-	-
+4	termi	O	-	-
+5	substrat	O	-	-
+6	është	O	-	-
+7	shumë	O	-	-
+8	i	O	-	-
+9	varur	O	-	-
+10	nga	O	-	-
+11	konteksti	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0141
+# text = Në përgjithësi, mund t'i referohet ose një specie kimike që vëzhgohet në një reaksion kimik, ose një sipërfaqe në të cilën kryhen reaksione të tjera kimike ose mikroskopi .
+1	Në	O	-	-
+2	përgjithësi	O	-	-
+3	,	O	-	-
+4	mund	O	-	-
+5	t'i	O	-	-
+6	referohet	O	-	-
+7	ose	O	-	-
+8	një	O	-	-
+9	specie	O	-	-
+10	kimike	O	-	-
+11	që	O	-	-
+12	vëzhgohet	O	-	-
+13	në	O	-	-
+14	një	O	-	-
+15	reaksion	O	-	-
+16	kimik	O	-	-
+17	,	O	-	-
+18	ose	O	-	-
+19	një	O	-	-
+20	sipërfaqe	O	-	-
+21	në	O	-	-
+22	të	O	-	-
+23	cilën	O	-	-
+24	kryhen	O	-	-
+25	reaksione	O	-	-
+26	të	O	-	-
+27	tjera	O	-	-
+28	kimike	O	-	-
+29	ose	O	-	-
+30	mikroskopi	O	-	-
+31	.	O	-	-
+
+# newdoc id = sqwiki-0048
+# sent_id = wiki-test-0142
+# text = Gazetë e përditshme politike : organ i grupimit politik PAD e PSD dhe gazetave Aleanca e Alternativa SD.
+1	Gazetë	O	-	-
+2	e	O	-	-
+3	përditshme	O	-	-
+4	politike	O	-	-
+5	:	O	-	-
+6	organ	O	-	-
+7	i	O	-	-
+8	grupimit	O	-	-
+9	politik	O	-	-
+10	PAD	B-ORG	-	both
+11	e	O	-	-
+12	PSD	B-ORG	-	both
+13	dhe	O	-	-
+14	gazetave	O	-	-
+15	Aleanca	O	-	-
+16	e	O	-	-
+17	Alternativa	O	-	-
+18	SD	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0143
+# text = Mbulon gjithë politikën e Partisë Socialdemokrate në Shqipëri dhe grupimit politik të saj.
+1	Mbulon	O	-	-
+2	gjithë	O	-	-
+3	politikën	O	-	-
+4	e	O	-	-
+5	Partisë	B-ORG	-	both
+6	Socialdemokrate	I-ORG	-	both
+7	në	O	-	-
+8	Shqipëri	B-LOC	-	both
+9	dhe	O	-	-
+10	grupimit	O	-	-
+11	politik	O	-	-
+12	të	O	-	-
+13	saj	O	-	-
+14	.	O	-	-
+
+# newdoc id = sqwiki-0049
+# sent_id = wiki-test-0144
+# text = Prej Epirit kanë dalë pothuajse të gjitha mitet dhe legjendat e antikitetit, përfshi këtu edhe kryeveprat botërore "Iliada" dhe "Odiseja".
+1	Prej	O	-	-
+2	Epirit	B-LOC	-	both
+3	kanë	O	-	-
+4	dalë	O	-	-
+5	pothuajse	O	-	-
+6	të	O	-	-
+7	gjitha	O	-	-
+8	mitet	O	-	-
+9	dhe	O	-	-
+10	legjendat	O	-	-
+11	e	O	-	-
+12	antikitetit	O	-	-
+13	,	O	-	-
+14	përfshi	O	-	-
+15	këtu	O	-	-
+16	edhe	O	-	-
+17	kryeveprat	O	-	-
+18	botërore	O	-	-
+19	"	O	-	-
+20	Iliada	O	-	-
+21	"	O	-	-
+22	dhe	O	-	-
+23	"	O	-	-
+24	Odiseja	O	-	-
+25	"	O	-	-
+26	.	O	-	-
+
+# sent_id = wiki-test-0145
+# text = Mbi këto është ndërtuar e gjithë ideologjia e helenizmit për 2500 vjet rrjesht; ndërkohë që ka rreth 300 vjet që po ngre kokë dhe fuqizohet edhe pellazgologjia, e cila po i tregon qytetërimit të sotëm se qytetërimi pellazg është shtrati mbi të cilin u ngrit qytetërimi grek dhe më pas ai romak.
+1	Mbi	O	-	-
+2	këto	O	-	-
+3	është	O	-	-
+4	ndërtuar	O	-	-
+5	e	O	-	-
+6	gjithë	O	-	-
+7	ideologjia	O	-	-
+8	e	O	-	-
+9	helenizmit	O	-	-
+10	për	O	-	-
+11	2500	O	-	-
+12	vjet	O	-	-
+13	rrjesht	O	-	-
+14	;	O	-	-
+15	ndërkohë	O	-	-
+16	që	O	-	-
+17	ka	O	-	-
+18	rreth	O	-	-
+19	300	O	-	-
+20	vjet	O	-	-
+21	që	O	-	-
+22	po	O	-	-
+23	ngre	O	-	-
+24	kokë	O	-	-
+25	dhe	O	-	-
+26	fuqizohet	O	-	-
+27	edhe	O	-	-
+28	pellazgologjia	O	-	-
+29	,	O	-	-
+30	e	O	-	-
+31	cila	O	-	-
+32	po	O	-	-
+33	i	O	-	-
+34	tregon	O	-	-
+35	qytetërimit	O	-	-
+36	të	O	-	-
+37	sotëm	O	-	-
+38	se	O	-	-
+39	qytetërimi	O	-	-
+40	pellazg	O	-	-
+41	është	O	-	-
+42	shtrati	O	-	-
+43	mbi	O	-	-
+44	të	O	-	-
+45	cilin	O	-	-
+46	u	O	-	-
+47	ngrit	O	-	-
+48	qytetërimi	O	-	-
+49	grek	O	-	-
+50	dhe	O	-	-
+51	më	O	-	-
+52	pas	O	-	-
+53	ai	O	-	-
+54	romak	O	-	-
+55	.	O	-	-
+
+# newdoc id = sqwiki-0050
+# sent_id = wiki-test-0146
+# text = Shkolla e re ,e ndertuar prane se vjetres, shkollon te ashtuquajturin cikel te larte nente-vjecar ,pra klasat e 7-8-9.Per shkak,kjo shkolle shfaq mjaft probleme persa i perket infrastruktutes.Shkolla e re nuk ka nje oborr ,por nje vend me zhavorr dhe balte.
+1	Shkolla	O	-	-
+2	e	O	-	-
+3	re	O	-	-
+4	,	O	-	-
+5	e	O	-	-
+6	ndertuar	O	-	-
+7	prane	O	-	-
+8	se	O	-	-
+9	vjetres	O	-	-
+10	,	O	-	-
+11	shkollon	O	-	-
+12	te	O	-	-
+13	ashtuquajturin	O	-	-
+14	cikel	O	-	-
+15	te	O	-	-
+16	larte	O	-	-
+17	nente-vjecar	O	-	-
+18	,	O	-	-
+19	pra	O	-	-
+20	klasat	O	-	-
+21	e	O	-	-
+22	7-8-9	O	-	-
+23	.	O	-	-
+24	Per	O	-	-
+25	shkak	O	-	-
+26	,	O	-	-
+27	kjo	O	-	-
+28	shkolle	O	-	-
+29	shfaq	O	-	-
+30	mjaft	O	-	-
+31	probleme	O	-	-
+32	persa	O	-	-
+33	i	O	-	-
+34	perket	O	-	-
+35	infrastruktutes	O	-	-
+36	.	O	-	-
+37	Shkolla	O	-	-
+38	e	O	-	-
+39	re	O	-	-
+40	nuk	O	-	-
+41	ka	O	-	-
+42	nje	O	-	-
+43	oborr	O	-	-
+44	,	O	-	-
+45	por	O	-	-
+46	nje	O	-	-
+47	vend	O	-	-
+48	me	O	-	-
+49	zhavorr	O	-	-
+50	dhe	O	-	-
+51	balte	O	-	-
+52	.	O	-	-
+
+# sent_id = wiki-test-0147
+# text = Shkolla nuk permban nje palester ,aq e nevojshme per nxenesit e kesaj shkolle.
+1	Shkolla	O	-	-
+2	nuk	O	-	-
+3	permban	O	-	-
+4	nje	O	-	-
+5	palester	O	-	-
+6	,	O	-	-
+7	aq	O	-	-
+8	e	O	-	-
+9	nevojshme	O	-	-
+10	per	O	-	-
+11	nxenesit	O	-	-
+12	e	O	-	-
+13	kesaj	O	-	-
+14	shkolle	O	-	-
+15	.	O	-	-
+
+# sent_id = wiki-test-0148
+# text = Vajzat,deri diku arrijne te kryejne lenden e Aftesimit Fizik.
+1	Vajzat	O	-	-
+2	,	O	-	-
+3	deri	O	-	-
+4	diku	O	-	-
+5	arrijne	O	-	-
+6	te	O	-	-
+7	kryejne	O	-	-
+8	lenden	O	-	-
+9	e	O	-	-
+10	Aftesimit	O	-	-
+11	Fizik	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0051
+# sent_id = wiki-test-0149
+# text = Libri është i ndarë në disa pjesë, secila prej të cilave trajton periudha të ndryshme të historisë së Kosovës, ku shqiptarët përballen me deportime masive, dëbime dhe ndryshime të dhunshme në strukturat e shoqërisë dhe shtetit.
+1	Libri	O	-	-
+2	është	O	-	-
+3	i	O	-	-
+4	ndarë	O	-	-
+5	në	O	-	-
+6	disa	O	-	-
+7	pjesë	O	-	-
+8	,	O	-	-
+9	secila	O	-	-
+10	prej	O	-	-
+11	të	O	-	-
+12	cilave	O	-	-
+13	trajton	O	-	-
+14	periudha	O	-	-
+15	të	O	-	-
+16	ndryshme	O	-	-
+17	të	O	-	-
+18	historisë	O	-	-
+19	së	O	-	-
+20	Kosovës	B-LOC	-	both
+21	,	O	-	-
+22	ku	O	-	-
+23	shqiptarët	O	-	-
+24	përballen	O	-	-
+25	me	O	-	-
+26	deportime	O	-	-
+27	masive	O	-	-
+28	,	O	-	-
+29	dëbime	O	-	-
+30	dhe	O	-	-
+31	ndryshime	O	-	-
+32	të	O	-	-
+33	dhunshme	O	-	-
+34	në	O	-	-
+35	strukturat	O	-	-
+36	e	O	-	-
+37	shoqërisë	O	-	-
+38	dhe	O	-	-
+39	shtetit	O	-	-
+40	.	O	-	-
+
+# sent_id = wiki-test-0150
+# text = Autori thekson proceset e kolonizimit të Kosovës nga forcat dhe shtetet e huaja, duke vënë në dukje ndikimin e fuqive të ndryshme ndërkombëtare, si Perandoria Osmane, Serbia, dhe Jugosllavia, të cilat kanë ushtruar një ndikim të madh dhe shpesh të dhunshëm në popullatën shqiptare.
+1	Autori	O	-	-
+2	thekson	O	-	-
+3	proceset	O	-	-
+4	e	O	-	-
+5	kolonizimit	O	-	-
+6	të	O	-	-
+7	Kosovës	B-LOC	-	both
+8	nga	O	-	-
+9	forcat	O	-	-
+10	dhe	O	-	-
+11	shtetet	O	-	-
+12	e	O	-	-
+13	huaja	O	-	-
+14	,	O	-	-
+15	duke	O	-	-
+16	vënë	O	-	-
+17	në	O	-	-
+18	dukje	O	-	-
+19	ndikimin	O	-	-
+20	e	O	-	-
+21	fuqive	O	-	-
+22	të	O	-	-
+23	ndryshme	O	-	-
+24	ndërkombëtare	O	-	-
+25	,	O	-	-
+26	si	O	-	-
+27	Perandoria	B-ORG	-	both
+28	Osmane	I-ORG	-	both
+29	,	O	-	-
+30	Serbia	B-ORG	-	both
+31	,	O	-	-
+32	dhe	O	-	-
+33	Jugosllavia	B-ORG	-	both
+34	,	O	-	-
+35	të	O	-	-
+36	cilat	O	-	-
+37	kanë	O	-	-
+38	ushtruar	O	-	-
+39	një	O	-	-
+40	ndikim	O	-	-
+41	të	O	-	-
+42	madh	O	-	-
+43	dhe	O	-	-
+44	shpesh	O	-	-
+45	të	O	-	-
+46	dhunshëm	O	-	-
+47	në	O	-	-
+48	popullatën	O	-	-
+49	shqiptare	O	-	-
+50	.	O	-	-
+
+# newdoc id = sqwiki-0052
+# sent_id = wiki-test-0151
+# text = Papa Viktori III (lindur si Dauferio Epifani Del Zotto i quajtur Desiderio da Montecassino rreth vitit 1027 në Benevento - vdekur në 16 shtator 1087 në Montekazino) ishte papa i 158-të i Kishës Katolike.
+1	Papa	O	-	-
+2	Viktori	B-PER	-	both
+3	III	I-PER	-	both
+4	(	O	-	-
+5	lindur	O	-	-
+6	si	O	-	-
+7	Dauferio	B-PER	-	both
+8	Epifani	I-PER	-	both
+9	Del	I-PER	-	both
+10	Zotto	I-PER	-	both
+11	i	O	-	-
+12	quajtur	O	-	-
+13	Desiderio	B-PER	-	both
+14	da	I-PER	-	both
+15	Montecassino	I-PER	-	both
+16	rreth	O	-	-
+17	vitit	O	-	-
+18	1027	O	-	-
+19	në	O	-	-
+20	Benevento	B-LOC	-	both
+21	-	O	-	-
+22	vdekur	O	-	-
+23	në	O	-	-
+24	16	O	-	-
+25	shtator	O	-	-
+26	1087	O	-	-
+27	në	O	-	-
+28	Montekazino	B-LOC	-	both
+29	)	O	-	-
+30	ishte	O	-	-
+31	papa	O	-	-
+32	i	O	-	-
+33	158-të	O	-	-
+34	i	O	-	-
+35	Kishës	B-ORG	-	both
+36	Katolike	I-ORG	-	both
+37	.	O	-	-
+
+# sent_id = wiki-test-0152
+# text = Shërbeu si papë që nga zgjedhja e tij më 24 maj 1086 dhe deri më 16 shtator 1087.
+1	Shërbeu	O	-	-
+2	si	O	-	-
+3	papë	O	-	-
+4	që	O	-	-
+5	nga	O	-	-
+6	zgjedhja	O	-	-
+7	e	O	-	-
+8	tij	O	-	-
+9	më	O	-	-
+10	24	O	-	-
+11	maj	O	-	-
+12	1086	O	-	-
+13	dhe	O	-	-
+14	deri	O	-	-
+15	më	O	-	-
+16	16	O	-	-
+17	shtator	O	-	-
+18	1087	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0153
+# text = Paraardhës i tij ishte papa Gregori VII, ndërsa pasardhësi papa Urbani II.
+1	Paraardhës	O	-	-
+2	i	O	-	-
+3	tij	O	-	-
+4	ishte	O	-	-
+5	papa	O	-	-
+6	Gregori	B-PER	-	both
+7	VII	I-PER	-	both
+8	,	O	-	-
+9	ndërsa	O	-	-
+10	pasardhësi	O	-	-
+11	papa	O	-	-
+12	Urbani	B-PER	-	both
+13	II	I-PER	-	both
+14	.	O	-	-
+
+# newdoc id = sqwiki-0053
+# sent_id = wiki-test-0154
+# text = Ndue Jaku u dorëhoq nga posti i tij, në datën 27 shkurt 1991, për arsye të kundërshtimit të tij me sjelljen që Shtabi i Përgjthshëm i Ushtrisë, në lidhje me eksodin e shqiptarëve të kësaj kohe drejt Italisë.
+1	Ndue	B-PER	-	both
+2	Jaku	I-PER	-	both
+3	u	O	-	-
+4	dorëhoq	O	-	-
+5	nga	O	-	-
+6	posti	O	-	-
+7	i	O	-	-
+8	tij	O	-	-
+9	,	O	-	-
+10	në	O	-	-
+11	datën	O	-	-
+12	27	O	-	-
+13	shkurt	O	-	-
+14	1991	O	-	-
+15	,	O	-	-
+16	për	O	-	-
+17	arsye	O	-	-
+18	të	O	-	-
+19	kundërshtimit	O	-	-
+20	të	O	-	-
+21	tij	O	-	-
+22	me	O	-	-
+23	sjelljen	O	-	-
+24	që	O	-	-
+25	Shtabi	B-ORG	-	both
+26	i	I-ORG	-	both
+27	Përgjthshëm	I-ORG	-	both
+28	i	I-ORG	-	both
+29	Ushtrisë	I-ORG	-	both
+30	,	O	-	-
+31	në	O	-	-
+32	lidhje	O	-	-
+33	me	O	-	-
+34	eksodin	O	-	-
+35	e	O	-	-
+36	shqiptarëve	O	-	-
+37	të	O	-	-
+38	kësaj	O	-	-
+39	kohe	O	-	-
+40	drejt	O	-	-
+41	Italisë	B-LOC	-	both
+42	.	O	-	-
+
+# sent_id = wiki-test-0155
+# text = Ai nuk pranoi që FLD të përdorej si forcë policore kundër popullit që kërkonte të largohej.
+1	Ai	O	-	-
+2	nuk	O	-	-
+3	pranoi	O	-	-
+4	që	O	-	-
+5	FLD	B-ORG	-	both
+6	të	O	-	-
+7	përdorej	O	-	-
+8	si	O	-	-
+9	forcë	O	-	-
+10	policore	O	-	-
+11	kundër	O	-	-
+12	popullit	O	-	-
+13	që	O	-	-
+14	kërkonte	O	-	-
+15	të	O	-	-
+16	largohej	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0156
+# text = Ai mendonte se FLD si pjesë e Ushtrisë Popullore duhet ti shërbente popullit dhe jo të përleshej me të.
+1	Ai	O	-	-
+2	mendonte	O	-	-
+3	se	O	-	-
+4	FLD	B-ORG	-	both
+5	si	O	-	-
+6	pjesë	O	-	-
+7	e	O	-	-
+8	Ushtrisë	B-ORG	-	both
+9	Popullore	I-ORG	-	both
+10	duhet	O	-	-
+11	ti	O	-	-
+12	shërbente	O	-	-
+13	popullit	O	-	-
+14	dhe	O	-	-
+15	jo	O	-	-
+16	të	O	-	-
+17	përleshej	O	-	-
+18	me	O	-	-
+19	të	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0054
+# sent_id = wiki-test-0157
+# text = Pas reniës së mbretërisë dhe ardhjes së fashistëve, shumë prej 73 të dënuarve u arratisën dhe nisën luften e organizuar ndaj okupatoreve nazi-fashistë.
+1	Pas	O	-	-
+2	reniës	O	-	-
+3	së	O	-	-
+4	mbretërisë	O	-	-
+5	dhe	O	-	-
+6	ardhjes	O	-	-
+7	së	O	-	-
+8	fashistëve	O	-	-
+9	,	O	-	-
+10	shumë	O	-	-
+11	prej	O	-	-
+12	73	O	-	-
+13	të	O	-	-
+14	dënuarve	O	-	-
+15	u	O	-	-
+16	arratisën	O	-	-
+17	dhe	O	-	-
+18	nisën	O	-	-
+19	luften	O	-	-
+20	e	O	-	-
+21	organizuar	O	-	-
+22	ndaj	O	-	-
+23	okupatoreve	O	-	-
+24	nazi-fashistë	O	-	-
+25	.	O	-	-
+
+# sent_id = wiki-test-0158
+# text = Gjatë viteve të luftës Ilo ishte pjesë e Brigadës së XXII të Pezës ku sherbeu kryesisht si pergjegjes pranë repartit te ndërlidhjes.
+1	Gjatë	O	-	-
+2	viteve	O	-	-
+3	të	O	-	-
+4	luftës	O	-	-
+5	Ilo	B-PER	-	both
+6	ishte	O	-	-
+7	pjesë	O	-	-
+8	e	O	-	-
+9	Brigadës	B-ORG	-	both
+10	së	I-ORG	-	both
+11	XXII	I-ORG	-	both
+12	të	I-ORG	-	both
+13	Pezës	I-ORG	-	both
+14	ku	O	-	-
+15	sherbeu	O	-	-
+16	kryesisht	O	-	-
+17	si	O	-	-
+18	pergjegjes	O	-	-
+19	pranë	O	-	-
+20	repartit	O	-	-
+21	te	O	-	-
+22	ndërlidhjes	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0159
+# text = Pas çlirimit ai u emërua në pozicione të ndryshme pranë PTT, ku ndër te me te dallueshmet ishin postet e Drejtorit të PTT për Qarkun e Tiranës dhe Nen Drejtorit të Pergjithshëm të PTT.
+1	Pas	O	-	-
+2	çlirimit	O	-	-
+3	ai	O	-	-
+4	u	O	-	-
+5	emërua	O	-	-
+6	në	O	-	-
+7	pozicione	O	-	-
+8	të	O	-	-
+9	ndryshme	O	-	-
+10	pranë	O	-	-
+11	PTT	B-ORG	-	both
+12	,	O	-	-
+13	ku	O	-	-
+14	ndër	O	-	-
+15	te	O	-	-
+16	me	O	-	-
+17	te	O	-	-
+18	dallueshmet	O	-	-
+19	ishin	O	-	-
+20	postet	O	-	-
+21	e	O	-	-
+22	Drejtorit	O	-	-
+23	të	O	-	-
+24	PTT	B-ORG	-	both
+25	për	O	-	-
+26	Qarkun	O	-	-
+27	e	O	-	-
+28	Tiranës	B-LOC	-	both
+29	dhe	O	-	-
+30	Nen	O	-	-
+31	Drejtorit	O	-	-
+32	të	O	-	-
+33	Pergjithshëm	O	-	-
+34	të	O	-	-
+35	PTT	B-ORG	-	both
+36	.	O	-	-
+
+# newdoc id = sqwiki-0055
+# sent_id = wiki-test-0160
+# text = Balaguier-sur-Rance është një komunë në Francë.
+1	Balaguier-sur-Rance	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	komunë	O	-	-
+5	në	O	-	-
+6	Francë	B-LOC	-	both
+7	.	O	-	-
+
+# sent_id = wiki-test-0161
+# text = Balaguier-sur-Rancebën pjesë në departamentin Aveyron të rajonit Midi-Pyrénées.
+1	Balaguier-sur-Rancebën	B-LOC	-	megi
+2	pjesë	O	-	-
+3	në	O	-	-
+4	departamentin	O	-	-
+5	Aveyron	B-LOC	-	both
+6	të	O	-	-
+7	rajonit	O	-	-
+8	Midi-Pyrénées	B-LOC	-	both
+9	.	O	-	-
+
+# sent_id = wiki-test-0162
+# text = Komuna ka një popullsi prej 104 banorë dhe sipërfaqe 9.8 km².
+1	Komuna	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	popullsi	O	-	-
+5	prej	O	-	-
+6	104	O	-	-
+7	banorë	O	-	-
+8	dhe	O	-	-
+9	sipërfaqe	O	-	-
+10	9.8	O	-	-
+11	km²	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0056
+# sent_id = wiki-test-0163
+# text = Gërmimet e mëparshme kishin zbuluar kocka kafshësh dhe madje mbetje njerëzore që mund të kenë qenë aty nëse vendi do të ishte në fakt një tempull.
+1	Gërmimet	O	-	-
+2	e	O	-	-
+3	mëparshme	O	-	-
+4	kishin	O	-	-
+5	zbuluar	O	-	-
+6	kocka	O	-	-
+7	kafshësh	O	-	-
+8	dhe	O	-	-
+9	madje	O	-	-
+10	mbetje	O	-	-
+11	njerëzore	O	-	-
+12	që	O	-	-
+13	mund	O	-	-
+14	të	O	-	-
+15	kenë	O	-	-
+16	qenë	O	-	-
+17	aty	O	-	-
+18	nëse	O	-	-
+19	vendi	O	-	-
+20	do	O	-	-
+21	të	O	-	-
+22	ishte	O	-	-
+23	në	O	-	-
+24	fakt	O	-	-
+25	një	O	-	-
+26	tempull	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0164
+# text = Prania e kockave kafshërore nënkuptonte se ishte një zonë rezidenciale (dhe jo një faltore) e banuar nga një bashkësi jo-vegjetariane.
+1	Prania	O	-	-
+2	e	O	-	-
+3	kockave	O	-	-
+4	kafshërore	O	-	-
+5	nënkuptonte	O	-	-
+6	se	O	-	-
+7	ishte	O	-	-
+8	një	O	-	-
+9	zonë	O	-	-
+10	rezidenciale	O	-	-
+11	(	O	-	-
+12	dhe	O	-	-
+13	jo	O	-	-
+14	një	O	-	-
+15	faltore	O	-	-
+16	)	O	-	-
+17	e	O	-	-
+18	banuar	O	-	-
+19	nga	O	-	-
+20	një	O	-	-
+21	bashkësi	O	-	-
+22	jo-vegjetariane	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0165
+# text = Dhe se ishte në atë habitat mysliman që një xhami u ngrit në vitin 1528 ose më pas.
+1	Dhe	O	-	-
+2	se	O	-	-
+3	ishte	O	-	-
+4	në	O	-	-
+5	atë	O	-	-
+6	habitat	O	-	-
+7	mysliman	O	-	-
+8	që	O	-	-
+9	një	O	-	-
+10	xhami	O	-	-
+11	u	O	-	-
+12	ngrit	O	-	-
+13	në	O	-	-
+14	vitin	O	-	-
+15	1528	O	-	-
+16	ose	O	-	-
+17	më	O	-	-
+18	pas	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0166
+# text = Raporti i ASI-t i përmend kocakt, por nuk shpjegon se si ato gjendeshin aty.
+1	Raporti	O	-	-
+2	i	O	-	-
+3	ASI-t	B-ORG	-	both
+4	i	O	-	-
+5	përmend	O	-	-
+6	kocakt	O	-	-
+7	,	O	-	-
+8	por	O	-	-
+9	nuk	O	-	-
+10	shpjegon	O	-	-
+11	se	O	-	-
+12	si	O	-	-
+13	ato	O	-	-
+14	gjendeshin	O	-	-
+15	aty	O	-	-
+16	.	O	-	-
+
+# newdoc id = sqwiki-0057
+# sent_id = wiki-test-0167
+# text = Gjatë Luftërave Ballkanike osmanët u mposhtën dhe ushtria greke hyri në qytet në 3 Mars 1913.
+1	Gjatë	O	-	-
+2	Luftërave	O	-	-
+3	Ballkanike	O	-	-
+4	osmanët	O	-	-
+5	u	O	-	-
+6	mposhtën	O	-	-
+7	dhe	O	-	-
+8	ushtria	O	-	-
+9	greke	O	-	-
+10	hyri	O	-	-
+11	në	O	-	-
+12	qytet	O	-	-
+13	në	O	-	-
+14	3	O	-	-
+15	Mars	O	-	-
+16	1913	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0168
+# text = Në qershor 1914 qyteti priti kuvendin e  përfaqësuesve të Epirit të Veriut që u diskutua dhe më në fund miratoi Protokollin e Korfuzit, më korrik 26, 1914.
+1	Në	O	-	-
+2	qershor	O	-	-
+3	1914	O	-	-
+4	qyteti	O	-	-
+5	priti	O	-	-
+6	kuvendin	O	-	-
+7	e	O	-	-
+8	përfaqësuesve	O	-	-
+9	të	O	-	-
+10	Epirit	B-LOC	-	megi
+11	të	I-LOC	-	megi
+12	Veriut	I-LOC	-	megi
+13	që	O	-	-
+14	u	O	-	-
+15	diskutua	O	-	-
+16	dhe	O	-	-
+17	më	O	-	-
+18	në	O	-	-
+19	fund	O	-	-
+20	miratoi	O	-	-
+21	Protokollin	O	-	-
+22	e	O	-	-
+23	Korfuzit	B-LOC	-	both
+24	,	O	-	-
+25	më	O	-	-
+26	korrik	O	-	-
+27	26	O	-	-
+28	,	O	-	-
+29	1914	O	-	-
+30	.	O	-	-
+
+# sent_id = wiki-test-0169
+# text = Si rrjedhim Delvina pastaj u bë per pak muaj pjesë e Republikës Autonome të Epirit të Veriut, dhe më vonë e Principatës së Shqipërisë.
+1	Si	O	-	-
+2	rrjedhim	O	-	-
+3	Delvina	B-LOC	-	both
+4	pastaj	O	-	-
+5	u	O	-	-
+6	bë	O	-	-
+7	per	O	-	-
+8	pak	O	-	-
+9	muaj	O	-	-
+10	pjesë	O	-	-
+11	e	O	-	-
+12	Republikës	B-LOC	-	both
+13	Autonome	I-LOC	-	both
+14	të	I-LOC	-	both
+15	Epirit	I-LOC	-	both
+16	të	I-LOC	-	both
+17	Veriut	I-LOC	-	both
+18	,	O	-	-
+19	dhe	O	-	-
+20	më	O	-	-
+21	vonë	O	-	-
+22	e	O	-	-
+23	Principatës	B-LOC	-	both
+24	së	I-LOC	-	both
+25	Shqipërisë	I-LOC	-	both
+26	.	O	-	-
+
+# newdoc id = sqwiki-0058
+# sent_id = wiki-test-0170
+# text = Komuna ndodhet në bregun e djathtë të Gélise dhe në bregun e majtë të Osse në rajoni historik i Albret.
+1	Komuna	O	-	-
+2	ndodhet	O	-	-
+3	në	O	-	-
+4	bregun	O	-	-
+5	e	O	-	-
+6	djathtë	O	-	-
+7	të	O	-	-
+8	Gélise	B-LOC	-	both
+9	dhe	O	-	-
+10	në	O	-	-
+11	bregun	O	-	-
+12	e	O	-	-
+13	majtë	O	-	-
+14	të	O	-	-
+15	Osse	B-LOC	-	both
+16	në	O	-	-
+17	rajoni	O	-	-
+18	historik	O	-	-
+19	i	O	-	-
+20	Albret	B-LOC	-	both
+21	.	O	-	-
+
+# sent_id = wiki-test-0171
+# text = Bashkia nuk i përket asnjë zone urbane dhe I përket zonës mbuluese të qytetit të Nérac.
+1	Bashkia	O	-	-
+2	nuk	O	-	-
+3	i	O	-	-
+4	përket	O	-	-
+5	asnjë	O	-	-
+6	zone	O	-	-
+7	urbane	O	-	-
+8	dhe	O	-	-
+9	I	O	-	-
+10	përket	O	-	-
+11	zonës	O	-	-
+12	mbuluese	O	-	-
+13	të	O	-	-
+14	qytetit	O	-	-
+15	të	O	-	-
+16	Nérac	B-LOC	-	both
+17	.	O	-	-
+
+# newdoc id = sqwiki-0059
+# sent_id = wiki-test-0172
+# text = Santamental është solo albumi i katërt i kitaristit Steve Lukather.
+1	Santamental	O	-	-
+2	është	O	-	-
+3	solo	O	-	-
+4	albumi	O	-	-
+5	i	O	-	-
+6	katërt	O	-	-
+7	i	O	-	-
+8	kitaristit	O	-	-
+9	Steve	B-PER	-	both
+10	Lukather	I-PER	-	both
+11	.	O	-	-
+
+# sent_id = wiki-test-0173
+# text = Albumi është inçizuar veçanërisht për sezonën e Krishtlindjes, dhe përmban verzione të mbuluara të këngëve klasike të saj.
+1	Albumi	O	-	-
+2	është	O	-	-
+3	inçizuar	O	-	-
+4	veçanërisht	O	-	-
+5	për	O	-	-
+6	sezonën	O	-	-
+7	e	O	-	-
+8	Krishtlindjes	O	-	-
+9	,	O	-	-
+10	dhe	O	-	-
+11	përmban	O	-	-
+12	verzione	O	-	-
+13	të	O	-	-
+14	mbuluara	O	-	-
+15	të	O	-	-
+16	këngëve	O	-	-
+17	klasike	O	-	-
+18	të	O	-	-
+19	saj	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0174
+# text = Është interesante të ceket se albumi është inçizuar në qershor, në stinën e verës.
+1	Është	O	-	-
+2	interesante	O	-	-
+3	të	O	-	-
+4	ceket	O	-	-
+5	se	O	-	-
+6	albumi	O	-	-
+7	është	O	-	-
+8	inçizuar	O	-	-
+9	në	O	-	-
+10	qershor	O	-	-
+11	,	O	-	-
+12	në	O	-	-
+13	stinën	O	-	-
+14	e	O	-	-
+15	verës	O	-	-
+16	.	O	-	-
+
+# newdoc id = sqwiki-0060
+# sent_id = wiki-test-0175
+# text = Në fushën e kulturës dhe trashëgimisë kulturore, ministria bashkëpunon dhe mbikëqyr institucione kombëtare si teatrot, muzetë dhe qendrat kulturore, si dhe struktura të specializuara për ruajtjen dhe administrimin e pasurive kulturore.
+1	Në	O	-	-
+2	fushën	O	-	-
+3	e	O	-	-
+4	kulturës	O	-	-
+5	dhe	O	-	-
+6	trashëgimisë	O	-	-
+7	kulturore	O	-	-
+8	,	O	-	-
+9	ministria	O	-	-
+10	bashkëpunon	O	-	-
+11	dhe	O	-	-
+12	mbikëqyr	O	-	-
+13	institucione	O	-	-
+14	kombëtare	O	-	-
+15	si	O	-	-
+16	teatrot	O	-	-
+17	,	O	-	-
+18	muzetë	O	-	-
+19	dhe	O	-	-
+20	qendrat	O	-	-
+21	kulturore	O	-	-
+22	,	O	-	-
+23	si	O	-	-
+24	dhe	O	-	-
+25	struktura	O	-	-
+26	të	O	-	-
+27	specializuara	O	-	-
+28	për	O	-	-
+29	ruajtjen	O	-	-
+30	dhe	O	-	-
+31	administrimin	O	-	-
+32	e	O	-	-
+33	pasurive	O	-	-
+34	kulturore	O	-	-
+35	.	O	-	-
+
+# sent_id = wiki-test-0176
+# text = Këto institucione përfshijnë organizma kombëtarë të trashëgimisë dhe arkiva kulturore që kontribuojnë në ruajtjen e identitetit kulturor të vendit.
+1	Këto	O	-	-
+2	institucione	O	-	-
+3	përfshijnë	O	-	-
+4	organizma	O	-	-
+5	kombëtarë	O	-	-
+6	të	O	-	-
+7	trashëgimisë	O	-	-
+8	dhe	O	-	-
+9	arkiva	O	-	-
+10	kulturore	O	-	-
+11	që	O	-	-
+12	kontribuojnë	O	-	-
+13	në	O	-	-
+14	ruajtjen	O	-	-
+15	e	O	-	-
+16	identitetit	O	-	-
+17	kulturor	O	-	-
+18	të	O	-	-
+19	vendit	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0061
+# sent_id = wiki-test-0177
+# text = Drejtoria është me sa duket agjencia më e madhe ruse e inteligjencës së jashtme dhe dallohet midis homologëve të saj për gatishmërinë e saj për të ekzekutuar "operacione të ndërlikuara dhe të larta" më të rrezikshme.
+1	Drejtoria	O	-	-
+2	është	O	-	-
+3	me	O	-	-
+4	sa	O	-	-
+5	duket	O	-	-
+6	agjencia	O	-	-
+7	më	O	-	-
+8	e	O	-	-
+9	madhe	O	-	-
+10	ruse	O	-	-
+11	e	O	-	-
+12	inteligjencës	O	-	-
+13	së	O	-	-
+14	jashtme	O	-	-
+15	dhe	O	-	-
+16	dallohet	O	-	-
+17	midis	O	-	-
+18	homologëve	O	-	-
+19	të	O	-	-
+20	saj	O	-	-
+21	për	O	-	-
+22	gatishmërinë	O	-	-
+23	e	O	-	-
+24	saj	O	-	-
+25	për	O	-	-
+26	të	O	-	-
+27	ekzekutuar	O	-	-
+28	"	O	-	-
+29	operacione	O	-	-
+30	të	O	-	-
+31	ndërlikuara	O	-	-
+32	dhe	O	-	-
+33	të	O	-	-
+34	larta	O	-	-
+35	"	O	-	-
+36	më	O	-	-
+37	të	O	-	-
+38	rrezikshme	O	-	-
+39	.	O	-	-
+
+# sent_id = wiki-test-0178
+# text = Sipas deklaratave të paverifikuara nga Stanislav Lunev, një dezertor nga GRU, në vitin 1997 agjencia dislokoi gjashtë herë më shumë agjentë në vendet e huaja sesa SVR dhe komandonte rreth 25.000 trupa Spetsnaz.
+1	Sipas	O	-	-
+2	deklaratave	O	-	-
+3	të	O	-	-
+4	paverifikuara	O	-	-
+5	nga	O	-	-
+6	Stanislav	B-PER	-	both
+7	Lunev	I-PER	-	both
+8	,	O	-	-
+9	një	O	-	-
+10	dezertor	O	-	-
+11	nga	O	-	-
+12	GRU	B-ORG	-	both
+13	,	O	-	-
+14	në	O	-	-
+15	vitin	O	-	-
+16	1997	O	-	-
+17	agjencia	O	-	-
+18	dislokoi	O	-	-
+19	gjashtë	O	-	-
+20	herë	O	-	-
+21	më	O	-	-
+22	shumë	O	-	-
+23	agjentë	O	-	-
+24	në	O	-	-
+25	vendet	O	-	-
+26	e	O	-	-
+27	huaja	O	-	-
+28	sesa	O	-	-
+29	SVR	B-ORG	-	both
+30	dhe	O	-	-
+31	komandonte	O	-	-
+32	rreth	O	-	-
+33	25.000	O	-	-
+34	trupa	O	-	-
+35	Spetsnaz	O	-	-
+36	.	O	-	-
+
+# newdoc id = sqwiki-0062
+# sent_id = wiki-test-0179
+# text = Beaufour-Druval është një komunë në Francë.
+1	Beaufour-Druval	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	komunë	O	-	-
+5	në	O	-	-
+6	Francë	B-LOC	-	both
+7	.	O	-	-
+
+# sent_id = wiki-test-0180
+# text = Beaufour-Druval bën pjesë në departamentin Calvados të rajonit Basse-Normandie.
+1	Beaufour-Druval	B-LOC	-	both
+2	bën	O	-	-
+3	pjesë	O	-	-
+4	në	O	-	-
+5	departamentin	O	-	-
+6	Calvados	B-LOC	-	both
+7	të	O	-	-
+8	rajonit	O	-	-
+9	Basse-Normandie	B-LOC	-	both
+10	.	O	-	-
+
+# sent_id = wiki-test-0181
+# text = Komuna ka një popullsi prej 432 banorë dhe sipërfaqe 11.34 km².
+1	Komuna	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	popullsi	O	-	-
+5	prej	O	-	-
+6	432	O	-	-
+7	banorë	O	-	-
+8	dhe	O	-	-
+9	sipërfaqe	O	-	-
+10	11.34	O	-	-
+11	km²	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0063
+# sent_id = wiki-test-0182
+# text = Midis 1781 dhe 1792 ai ndoqi shkollën Lutheran ose Burgschule, ku ai ka bërë përparim të mirë në klasike.
+1	Midis	O	-	-
+2	1781	O	-	-
+3	dhe	O	-	-
+4	1792	O	-	-
+5	ai	O	-	-
+6	ndoqi	O	-	-
+7	shkollën	O	-	-
+8	Lutheran	O	-	-
+9	ose	O	-	-
+10	Burgschule	B-ORG	-	both
+11	,	O	-	-
+12	ku	O	-	-
+13	ai	O	-	-
+14	ka	O	-	-
+15	bërë	O	-	-
+16	përparim	O	-	-
+17	të	O	-	-
+18	mirë	O	-	-
+19	në	O	-	-
+20	klasike	O	-	-
+21	.	O	-	-
+
+# sent_id = wiki-test-0183
+# text = Ai u mësoi vizatim nga një Saemann, dhe kontrapunkt nga një organist polak me emrin Podbileski, i cili do të ishte prototipi i Abrahamit Liscot në Kater Murr.
+1	Ai	O	-	-
+2	u	O	-	-
+3	mësoi	O	-	-
+4	vizatim	O	-	-
+5	nga	O	-	-
+6	një	O	-	-
+7	Saemann	B-PER	-	both
+8	,	O	-	-
+9	dhe	O	-	-
+10	kontrapunkt	O	-	-
+11	nga	O	-	-
+12	një	O	-	-
+13	organist	O	-	-
+14	polak	O	-	-
+15	me	O	-	-
+16	emrin	O	-	-
+17	Podbileski	B-PER	-	both
+18	,	O	-	-
+19	i	O	-	-
+20	cili	O	-	-
+21	do	O	-	-
+22	të	O	-	-
+23	ishte	O	-	-
+24	prototipi	O	-	-
+25	i	O	-	-
+26	Abrahamit	B-PER	-	both
+27	Liscot	I-PER	-	both
+28	në	O	-	-
+29	Kater	O	-	-
+30	Murr	O	-	-
+31	.	O	-	-
+
+# sent_id = wiki-test-0184
+# text = Ernst tregoi talent të madh për piano-luajtur, dhe busied veten me shkrim dhe vizatim.Vendosjen provinciale nuk ishte, megjithatë, të favorshme për progresin teknik, dhe përkundër shumë-njëanshme talentin e tij ai mbeti në vend injorant e të dy format klasike dhe i ideve të reja artistike që janë në zhvillim në Gjermani.
+1	Ernst	B-PER	-	both
+2	tregoi	O	-	-
+3	talent	O	-	-
+4	të	O	-	-
+5	madh	O	-	-
+6	për	O	-	-
+7	piano-luajtur	O	-	-
+8	,	O	-	-
+9	dhe	O	-	-
+10	busied	O	-	-
+11	veten	O	-	-
+12	me	O	-	-
+13	shkrim	O	-	-
+14	dhe	O	-	-
+15	vizatim	O	-	-
+16	.	O	-	-
+17	Vendosjen	O	-	-
+18	provinciale	O	-	-
+19	nuk	O	-	-
+20	ishte	O	-	-
+21	,	O	-	-
+22	megjithatë	O	-	-
+23	,	O	-	-
+24	të	O	-	-
+25	favorshme	O	-	-
+26	për	O	-	-
+27	progresin	O	-	-
+28	teknik	O	-	-
+29	,	O	-	-
+30	dhe	O	-	-
+31	përkundër	O	-	-
+32	shumë-njëanshme	O	-	-
+33	talentin	O	-	-
+34	e	O	-	-
+35	tij	O	-	-
+36	ai	O	-	-
+37	mbeti	O	-	-
+38	në	O	-	-
+39	vend	O	-	-
+40	injorant	O	-	-
+41	e	O	-	-
+42	të	O	-	-
+43	dy	O	-	-
+44	format	O	-	-
+45	klasike	O	-	-
+46	dhe	O	-	-
+47	i	O	-	-
+48	ideve	O	-	-
+49	të	O	-	-
+50	reja	O	-	-
+51	artistike	O	-	-
+52	që	O	-	-
+53	janë	O	-	-
+54	në	O	-	-
+55	zhvillim	O	-	-
+56	në	O	-	-
+57	Gjermani	B-LOC	-	both
+58	.	O	-	-
+
+# sent_id = wiki-test-0185
+# text = Megjithatë ai kishte lexuar Schiller, Goethe, Swift, Sterne, Rousseau dhe Jean Palin, dhe shkroi një pjesë të një romani të titulluar Der Geheimnisvolle.
+1	Megjithatë	O	-	-
+2	ai	O	-	-
+3	kishte	O	-	-
+4	lexuar	O	-	-
+5	Schiller	B-PER	-	both
+6	,	O	-	-
+7	Goethe	B-PER	-	both
+8	,	O	-	-
+9	Swift	B-PER	-	both
+10	,	O	-	-
+11	Sterne	B-PER	-	both
+12	,	O	-	-
+13	Rousseau	B-PER	-	both
+14	dhe	O	-	-
+15	Jean	B-PER	-	both
+16	Palin	I-PER	-	both
+17	,	O	-	-
+18	dhe	O	-	-
+19	shkroi	O	-	-
+20	një	O	-	-
+21	pjesë	O	-	-
+22	të	O	-	-
+23	një	O	-	-
+24	romani	O	-	-
+25	të	O	-	-
+26	titulluar	O	-	-
+27	Der	O	-	-
+28	Geheimnisvolle	O	-	-
+29	.	O	-	-
+
+# newdoc id = sqwiki-0064
+# sent_id = wiki-test-0186
+# text = Ishte një ditë para Festës së Falënderimeve, 24 nëntor 1971.
+1	Ishte	O	-	-
+2	një	O	-	-
+3	ditë	O	-	-
+4	para	O	-	-
+5	Festës	O	-	-
+6	së	O	-	-
+7	Falënderimeve	O	-	-
+8	,	O	-	-
+9	24	O	-	-
+10	nëntor	O	-	-
+11	1971	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0187
+# text = Teksa avioni i Northwest Airlines Nr. 305, nga Portland, Oregon në drejtim të Seattle mori shpejtësi përgjatë pistës dhe përgatitej të ngrihej, një burrë në vendin nr. 18C, me syze të errëta dhe një kostum po të errët, i dorëzoi një copë letër stjuardesës.
+1	Teksa	O	-	-
+2	avioni	O	-	-
+3	i	O	-	-
+4	Northwest	B-ORG	-	both
+5	Airlines	I-ORG	-	both
+6	Nr.	O	-	-
+7	305	O	-	-
+8	,	O	-	-
+9	nga	O	-	-
+10	Portland	B-LOC	-	both
+11	,	O	-	-
+12	Oregon	B-LOC	-	both
+13	në	O	-	-
+14	drejtim	O	-	-
+15	të	O	-	-
+16	Seattle	B-LOC	-	both
+17	mori	O	-	-
+18	shpejtësi	O	-	-
+19	përgjatë	O	-	-
+20	pistës	O	-	-
+21	dhe	O	-	-
+22	përgatitej	O	-	-
+23	të	O	-	-
+24	ngrihej	O	-	-
+25	,	O	-	-
+26	një	O	-	-
+27	burrë	O	-	-
+28	në	O	-	-
+29	vendin	O	-	-
+30	nr.	O	-	-
+31	18C	O	-	-
+32	,	O	-	-
+33	me	O	-	-
+34	syze	O	-	-
+35	të	O	-	-
+36	errëta	O	-	-
+37	dhe	O	-	-
+38	një	O	-	-
+39	kostum	O	-	-
+40	po	O	-	-
+41	të	O	-	-
+42	errët	O	-	-
+43	,	O	-	-
+44	i	O	-	-
+45	dorëzoi	O	-	-
+46	një	O	-	-
+47	copë	O	-	-
+48	letër	O	-	-
+49	stjuardesës	O	-	-
+50	.	O	-	-
+
+# sent_id = wiki-test-0188
+# text = Në të thuhej se ai kish një bombë dhe kërcënonte se do të hidhte në erë Boeingun 727, nëse nuk i jepnin 200 000 dollarë dhe katër parashuta, pasi avioni të ulej.
+1	Në	O	-	-
+2	të	O	-	-
+3	thuhej	O	-	-
+4	se	O	-	-
+5	ai	O	-	-
+6	kish	O	-	-
+7	një	O	-	-
+8	bombë	O	-	-
+9	dhe	O	-	-
+10	kërcënonte	O	-	-
+11	se	O	-	-
+12	do	O	-	-
+13	të	O	-	-
+14	hidhte	O	-	-
+15	në	O	-	-
+16	erë	O	-	-
+17	Boeingun	O	-	-
+18	727	O	-	-
+19	,	O	-	-
+20	nëse	O	-	-
+21	nuk	O	-	-
+22	i	O	-	-
+23	jepnin	O	-	-
+24	200	O	-	-
+25	000	O	-	-
+26	dollarë	O	-	-
+27	dhe	O	-	-
+28	katër	O	-	-
+29	parashuta	O	-	-
+30	,	O	-	-
+31	pasi	O	-	-
+32	avioni	O	-	-
+33	të	O	-	-
+34	ulej	O	-	-
+35	.	O	-	-
+
+# sent_id = wiki-test-0189
+# text = Burri në sediljen 18 C e kish prerë biletën nën emrin “Dan Cooper”.
+1	Burri	O	-	-
+2	në	O	-	-
+3	sediljen	O	-	-
+4	18	O	-	-
+5	C	O	-	-
+6	e	O	-	-
+7	kish	O	-	-
+8	prerë	O	-	-
+9	biletën	O	-	-
+10	nën	O	-	-
+11	emrin	O	-	-
+12	“	O	-	-
+13	Dan	B-PER	-	both
+14	Cooper	I-PER	-	both
+15	”	O	-	-
+16	.	O	-	-
+
+# newdoc id = sqwiki-0065
+# sent_id = wiki-test-0190
+# text = Përmbajtja e librit: Libri “Avni Rustemi” i autorit Lefter Dilo është një punë monografike që trajton jetën dhe aktivitetin e figurës së njohur patriotike dhe revolucionare shqiptare, Avni Rustemit.
+1	Përmbajtja	O	-	-
+2	e	O	-	-
+3	librit	O	-	-
+4	:	O	-	-
+5	Libri	O	-	-
+6	“	O	-	-
+7	Avni	B-PER	-	both
+8	Rustemi	I-PER	-	both
+9	”	O	-	-
+10	i	O	-	-
+11	autorit	O	-	-
+12	Lefter	B-PER	-	both
+13	Dilo	I-PER	-	both
+14	është	O	-	-
+15	një	O	-	-
+16	punë	O	-	-
+17	monografike	O	-	-
+18	që	O	-	-
+19	trajton	O	-	-
+20	jetën	O	-	-
+21	dhe	O	-	-
+22	aktivitetin	O	-	-
+23	e	O	-	-
+24	figurës	O	-	-
+25	së	O	-	-
+26	njohur	O	-	-
+27	patriotike	O	-	-
+28	dhe	O	-	-
+29	revolucionare	O	-	-
+30	shqiptare	O	-	-
+31	,	O	-	-
+32	Avni	B-PER	-	both
+33	Rustemit	I-PER	-	both
+34	.	O	-	-
+
+# sent_id = wiki-test-0191
+# text = Në këtë libër, Dilo i kushton një vëmendje të veçantë periudhës kur Rustemi luajti rol të rëndësishëm në formësimin e ndërgjegjes kombëtare dhe në përpjekjet për rimëkëmbjen e shtetit shqiptar pas shpalljes së Pavarësisë më 1912 dhe gjatë periudhës 1920-1924.
+1	Në	O	-	-
+2	këtë	O	-	-
+3	libër	O	-	-
+4	,	O	-	-
+5	Dilo	B-PER	-	both
+6	i	O	-	-
+7	kushton	O	-	-
+8	një	O	-	-
+9	vëmendje	O	-	-
+10	të	O	-	-
+11	veçantë	O	-	-
+12	periudhës	O	-	-
+13	kur	O	-	-
+14	Rustemi	B-PER	-	both
+15	luajti	O	-	-
+16	rol	O	-	-
+17	të	O	-	-
+18	rëndësishëm	O	-	-
+19	në	O	-	-
+20	formësimin	O	-	-
+21	e	O	-	-
+22	ndërgjegjes	O	-	-
+23	kombëtare	O	-	-
+24	dhe	O	-	-
+25	në	O	-	-
+26	përpjekjet	O	-	-
+27	për	O	-	-
+28	rimëkëmbjen	O	-	-
+29	e	O	-	-
+30	shtetit	O	-	-
+31	shqiptar	O	-	-
+32	pas	O	-	-
+33	shpalljes	O	-	-
+34	së	O	-	-
+35	Pavarësisë	O	-	-
+36	më	O	-	-
+37	1912	O	-	-
+38	dhe	O	-	-
+39	gjatë	O	-	-
+40	periudhës	O	-	-
+41	1920-1924	O	-	-
+42	.	O	-	-
+
+# sent_id = wiki-test-0192
+# text = Botimi i parë i këtij libri u publikua më 1960 nga shtëpia botuese “Mihal Duri” në Tiranë, ndërsa botimi i zgjeruar dhe më i detajuar u publikua më 1978 nga shtëpia botuese “8 Nëntori”.
+1	Botimi	O	-	-
+2	i	O	-	-
+3	parë	O	-	-
+4	i	O	-	-
+5	këtij	O	-	-
+6	libri	O	-	-
+7	u	O	-	-
+8	publikua	O	-	-
+9	më	O	-	-
+10	1960	O	-	-
+11	nga	O	-	-
+12	shtëpia	O	-	-
+13	botuese	O	-	-
+14	“	O	-	-
+15	Mihal	B-ORG	-	alex
+16	Duri	I-ORG	-	alex
+17	”	O	-	-
+18	në	O	-	-
+19	Tiranë	B-LOC	-	both
+20	,	O	-	-
+21	ndërsa	O	-	-
+22	botimi	O	-	-
+23	i	O	-	-
+24	zgjeruar	O	-	-
+25	dhe	O	-	-
+26	më	O	-	-
+27	i	O	-	-
+28	detajuar	O	-	-
+29	u	O	-	-
+30	publikua	O	-	-
+31	më	O	-	-
+32	1978	O	-	-
+33	nga	O	-	-
+34	shtëpia	O	-	-
+35	botuese	O	-	-
+36	“	O	-	-
+37	8	B-ORG	-	notes
+38	Nëntori	I-ORG	-	notes
+39	”	O	-	-
+40	.	O	-	-
+
+# newdoc id = sqwiki-0066
+# sent_id = wiki-test-0193
+# text = LDK-ja përjetoi një sërë ndarjesh pas vdekjes së themeluesit të saj Ibrahim Rugova në vitin 2006; Shabani ishte ndër ata që u larguan nga partia.
+1	LDK-ja	B-ORG	-	both
+2	përjetoi	O	-	-
+3	një	O	-	-
+4	sërë	O	-	-
+5	ndarjesh	O	-	-
+6	pas	O	-	-
+7	vdekjes	O	-	-
+8	së	O	-	-
+9	themeluesit	O	-	-
+10	të	O	-	-
+11	saj	O	-	-
+12	Ibrahim	B-PER	-	both
+13	Rugova	I-PER	-	both
+14	në	O	-	-
+15	vitin	O	-	-
+16	2006	O	-	-
+17	;	O	-	-
+18	Shabani	B-PER	-	both
+19	ishte	O	-	-
+20	ndër	O	-	-
+21	ata	O	-	-
+22	që	O	-	-
+23	u	O	-	-
+24	larguan	O	-	-
+25	nga	O	-	-
+26	partia	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0194
+# text = Kosova prezantoi zgjedhjet e drejtpërdrejta të kryetarëve të komunave në zgjedhjet lokale të vitit 2007 dhe Shabani kërkoi rizgjedhjen si udhëheqës i grupit të tij "Bashkimi Demokratik".
+1	Kosova	B-ORG	-	megi
+2	prezantoi	O	-	-
+3	zgjedhjet	O	-	-
+4	e	O	-	-
+5	drejtpërdrejta	O	-	-
+6	të	O	-	-
+7	kryetarëve	O	-	-
+8	të	O	-	-
+9	komunave	O	-	-
+10	në	O	-	-
+11	zgjedhjet	O	-	-
+12	lokale	O	-	-
+13	të	O	-	-
+14	vitit	O	-	-
+15	2007	O	-	-
+16	dhe	O	-	-
+17	Shabani	B-PER	-	both
+18	kërkoi	O	-	-
+19	rizgjedhjen	O	-	-
+20	si	O	-	-
+21	udhëheqës	O	-	-
+22	i	O	-	-
+23	grupit	O	-	-
+24	të	O	-	-
+25	tij	O	-	-
+26	"	O	-	-
+27	Bashkimi	B-ORG	-	both
+28	Demokratik	I-ORG	-	both
+29	"	O	-	-
+30	.	O	-	-
+
+# sent_id = wiki-test-0195
+# text = Ai u mund në raundin e dytë të votimit nga Bajram Mulaku nga Partia Demokratike e Kosovës (PDK).
+1	Ai	O	-	-
+2	u	O	-	-
+3	mund	O	-	-
+4	në	O	-	-
+5	raundin	O	-	-
+6	e	O	-	-
+7	dytë	O	-	-
+8	të	O	-	-
+9	votimit	O	-	-
+10	nga	O	-	-
+11	Bajram	B-PER	-	both
+12	Mulaku	I-PER	-	both
+13	nga	O	-	-
+14	Partia	B-ORG	-	both
+15	Demokratike	I-ORG	-	both
+16	e	I-ORG	-	both
+17	Kosovës	I-ORG	-	both
+18	(	O	-	-
+19	PDK	B-ORG	-	both
+20	)	O	-	-
+21	.	O	-	-
+
+# sent_id = wiki-test-0196
+# text = Ai më vonë iu bashkua Aleancës për Ardhmërinë e Kosovës ( AAK) dhe kandidoi për kryetar komune nën flamurin e saj në zgjedhjet lokale të vitit 2009 .
+1	Ai	O	-	-
+2	më	O	-	-
+3	vonë	O	-	-
+4	iu	O	-	-
+5	bashkua	O	-	-
+6	Aleancës	B-ORG	-	both
+7	për	I-ORG	-	both
+8	Ardhmërinë	I-ORG	-	both
+9	e	I-ORG	-	both
+10	Kosovës	I-ORG	-	both
+11	(	O	-	-
+12	AAK	B-ORG	-	both
+13	)	O	-	-
+14	dhe	O	-	-
+15	kandidoi	O	-	-
+16	për	O	-	-
+17	kryetar	O	-	-
+18	komune	O	-	-
+19	nën	O	-	-
+20	flamurin	O	-	-
+21	e	O	-	-
+22	saj	O	-	-
+23	në	O	-	-
+24	zgjedhjet	O	-	-
+25	lokale	O	-	-
+26	të	O	-	-
+27	vitit	O	-	-
+28	2009	O	-	-
+29	.	O	-	-
+
+# newdoc id = sqwiki-0067
+# sent_id = wiki-test-0197
+# text = Kompania mban emrin e themeluesit të saj, Shōzō Kawasaki.
+1	Kompania	O	-	-
+2	mban	O	-	-
+3	emrin	O	-	-
+4	e	O	-	-
+5	themeluesit	O	-	-
+6	të	O	-	-
+7	saj	O	-	-
+8	,	O	-	-
+9	Shōzō	B-PER	-	both
+10	Kawasaki	I-PER	-	both
+11	.	O	-	-
+
+# sent_id = wiki-test-0198
+# text = KHI njihet si një nga tre prodhuesit kryesorë të industrisë së rëndë të Japonisë, së bashku me Mitsubishi Heavy Industries dhe IHI.
+1	KHI	B-ORG	-	both
+2	njihet	O	-	-
+3	si	O	-	-
+4	një	O	-	-
+5	nga	O	-	-
+6	tre	O	-	-
+7	prodhuesit	O	-	-
+8	kryesorë	O	-	-
+9	të	O	-	-
+10	industrisë	O	-	-
+11	së	O	-	-
+12	rëndë	O	-	-
+13	të	O	-	-
+14	Japonisë	B-LOC	-	both
+15	,	O	-	-
+16	së	O	-	-
+17	bashku	O	-	-
+18	me	O	-	-
+19	Mitsubishi	B-ORG	-	both
+20	Heavy	I-ORG	-	both
+21	Industries	I-ORG	-	both
+22	dhe	O	-	-
+23	IHI	B-ORG	-	both
+24	.	O	-	-
+
+# sent_id = wiki-test-0199
+# text = Para Luftës së Dytë Botërore, KHI ishte pjesë e Zaibatsu-së Kobe Kawasaki, e cila përfshinte Kawasaki Steel dhe Kawasaki Kisen.
+1	Para	O	-	-
+2	Luftës	O	-	-
+3	së	O	-	-
+4	Dytë	O	-	-
+5	Botërore	O	-	-
+6	,	O	-	-
+7	KHI	B-ORG	-	both
+8	ishte	O	-	-
+9	pjesë	O	-	-
+10	e	O	-	-
+11	Zaibatsu-së	B-ORG	-	both
+12	Kobe	I-ORG	-	both
+13	Kawasaki	I-ORG	-	both
+14	,	O	-	-
+15	e	O	-	-
+16	cila	O	-	-
+17	përfshinte	O	-	-
+18	Kawasaki	B-ORG	-	both
+19	Steel	I-ORG	-	both
+20	dhe	O	-	-
+21	Kawasaki	B-ORG	-	both
+22	Kisen	I-ORG	-	both
+23	.	O	-	-
+
+# sent_id = wiki-test-0200
+# text = Pas konfliktit, KHI u bë pjesë e Grupit DKB (keiretsu).
+1	Pas	O	-	-
+2	konfliktit	O	-	-
+3	,	O	-	-
+4	KHI	B-ORG	-	both
+5	u	O	-	-
+6	bë	O	-	-
+7	pjesë	O	-	-
+8	e	O	-	-
+9	Grupit	B-ORG	-	both
+10	DKB	I-ORG	-	both
+11	(	O	-	-
+12	keiretsu	O	-	-
+13	)	O	-	-
+14	.	O	-	-
+
+# newdoc id = sqwiki-0068
+# sent_id = wiki-test-0201
+# text = Vepra është botuar në Bukuresht nga Shtepia Botuese Polirom,  2003.
+1	Vepra	O	-	-
+2	është	O	-	-
+3	botuar	O	-	-
+4	në	O	-	-
+5	Bukuresht	B-LOC	-	both
+6	nga	O	-	-
+7	Shtepia	B-ORG	-	both
+8	Botuese	I-ORG	-	both
+9	Polirom	I-ORG	-	both
+10	,	O	-	-
+11	2003	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0202
+# text = Fjalori eshte i tipit akademik, i pari fjalor shkencor i ketyre permasave.
+1	Fjalori	O	-	-
+2	eshte	O	-	-
+3	i	O	-	-
+4	tipit	O	-	-
+5	akademik	O	-	-
+6	,	O	-	-
+7	i	O	-	-
+8	pari	O	-	-
+9	fjalor	O	-	-
+10	shkencor	O	-	-
+11	i	O	-	-
+12	ketyre	O	-	-
+13	permasave	O	-	-
+14	.	O	-	-
+
+# sent_id = wiki-test-0203
+# text = Ai pėrmban mbi 41 mijė fjalė tituj dhe mbi 60 mijė shprehje, idioma e proverba.
+1	Ai	O	-	-
+2	pėrmban	O	-	-
+3	mbi	O	-	-
+4	41	O	-	-
+5	mijė	O	-	-
+6	fjalė	O	-	-
+7	tituj	O	-	-
+8	dhe	O	-	-
+9	mbi	O	-	-
+10	60	O	-	-
+11	mijė	O	-	-
+12	shprehje	O	-	-
+13	,	O	-	-
+14	idioma	O	-	-
+15	e	O	-	-
+16	proverba	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0204
+# text = Vepra vendos një gur themeli në gjuhësinë ballkanike, duke pasur parasysh marrëdhëniet intime të të dy gjuhëve dhe interesin që ka zgjuar në radhën e gjuhëtarëve më të rëndësishëm europianë marrëdhënia midis këtyre gjuhëve të vjetra të Gadishullit Ballkanik dhe Europës.
+1	Vepra	O	-	-
+2	vendos	O	-	-
+3	një	O	-	-
+4	gur	O	-	-
+5	themeli	O	-	-
+6	në	O	-	-
+7	gjuhësinë	O	-	-
+8	ballkanike	O	-	-
+9	,	O	-	-
+10	duke	O	-	-
+11	pasur	O	-	-
+12	parasysh	O	-	-
+13	marrëdhëniet	O	-	-
+14	intime	O	-	-
+15	të	O	-	-
+16	të	O	-	-
+17	dy	O	-	-
+18	gjuhëve	O	-	-
+19	dhe	O	-	-
+20	interesin	O	-	-
+21	që	O	-	-
+22	ka	O	-	-
+23	zgjuar	O	-	-
+24	në	O	-	-
+25	radhën	O	-	-
+26	e	O	-	-
+27	gjuhëtarëve	O	-	-
+28	më	O	-	-
+29	të	O	-	-
+30	rëndësishëm	O	-	-
+31	europianë	O	-	-
+32	marrëdhënia	O	-	-
+33	midis	O	-	-
+34	këtyre	O	-	-
+35	gjuhëve	O	-	-
+36	të	O	-	-
+37	vjetra	O	-	-
+38	të	O	-	-
+39	Gadishullit	B-LOC	-	both
+40	Ballkanik	I-LOC	-	both
+41	dhe	O	-	-
+42	Europës	B-LOC	-	both
+43	.	O	-	-
+
+# newdoc id = sqwiki-0069
+# sent_id = wiki-test-0205
+# text = Lumi Niger është lumi kryesor i Afrikës Perëndimore, që shtrihet rreth 4,180 km (2,600 mi).
+1	Lumi	O	-	-
+2	Niger	B-LOC	-	both
+3	është	O	-	-
+4	lumi	O	-	-
+5	kryesor	O	-	-
+6	i	O	-	-
+7	Afrikës	B-LOC	-	both
+8	Perëndimore	I-LOC	-	both
+9	,	O	-	-
+10	që	O	-	-
+11	shtrihet	O	-	-
+12	rreth	O	-	-
+13	4,180	O	-	-
+14	km	O	-	-
+15	(	O	-	-
+16	2,600	O	-	-
+17	mi	O	-	-
+18	)	O	-	-
+19	.	O	-	-
+
+# sent_id = wiki-test-0206
+# text = Pellgu i kullimit të saj është 2,117,700 km2 (817,600 sq mi) në zonë.
+1	Pellgu	O	-	-
+2	i	O	-	-
+3	kullimit	O	-	-
+4	të	O	-	-
+5	saj	O	-	-
+6	është	O	-	-
+7	2,117,700	O	-	-
+8	km2	O	-	-
+9	(	O	-	-
+10	817,600	O	-	-
+11	sq	O	-	-
+12	mi	O	-	-
+13	)	O	-	-
+14	në	O	-	-
+15	zonë	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0207
+# text = Burimi i saj është në malësitë e Guinesë në Guinea juglindore.
+1	Burimi	O	-	-
+2	i	O	-	-
+3	saj	O	-	-
+4	është	O	-	-
+5	në	O	-	-
+6	malësitë	O	-	-
+7	e	O	-	-
+8	Guinesë	B-LOC	-	both
+9	në	O	-	-
+10	Guinea	B-LOC	-	both
+11	juglindore	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0208
+# text = Ajo shkon në një gjysmëhyrje nëpër Mali, Niger, në kufirin me Benin dhe më pas përmes Nigerisë, duke kaluar nëpër një delta masive, të njohur si Delta e Nigerit ose Lumenjve, në Gjirin e Guinesë në Oqeanin Atlantik.
+1	Ajo	O	-	-
+2	shkon	O	-	-
+3	në	O	-	-
+4	një	O	-	-
+5	gjysmëhyrje	O	-	-
+6	nëpër	O	-	-
+7	Mali	B-LOC	-	both
+8	,	O	-	-
+9	Niger	B-LOC	-	both
+10	,	O	-	-
+11	në	O	-	-
+12	kufirin	O	-	-
+13	me	O	-	-
+14	Benin	B-LOC	-	both
+15	dhe	O	-	-
+16	më	O	-	-
+17	pas	O	-	-
+18	përmes	O	-	-
+19	Nigerisë	B-LOC	-	both
+20	,	O	-	-
+21	duke	O	-	-
+22	kaluar	O	-	-
+23	nëpër	O	-	-
+24	një	O	-	-
+25	delta	O	-	-
+26	masive	O	-	-
+27	,	O	-	-
+28	të	O	-	-
+29	njohur	O	-	-
+30	si	O	-	-
+31	Delta	B-LOC	-	both
+32	e	I-LOC	-	both
+33	Nigerit	I-LOC	-	both
+34	ose	O	-	-
+35	Lumenjve	O	-	-
+36	,	O	-	-
+37	në	O	-	-
+38	Gjirin	B-LOC	-	both
+39	e	I-LOC	-	both
+40	Guinesë	I-LOC	-	both
+41	në	O	-	-
+42	Oqeanin	B-LOC	-	both
+43	Atlantik	I-LOC	-	both
+44	.	O	-	-
+
+# newdoc id = sqwiki-0070
+# sent_id = wiki-test-0209
+# text = Ky ishte edicioni i 57të i Kupës në Shqipëri.
+1	Ky	O	-	-
+2	ishte	O	-	-
+3	edicioni	O	-	-
+4	i	O	-	-
+5	57të	O	-	-
+6	i	O	-	-
+7	Kupës	O	-	-
+8	në	O	-	-
+9	Shqipëri	B-LOC	-	both
+10	.	O	-	-
+
+# sent_id = wiki-test-0210
+# text = Nisi në 24 shtator, 2008 me Turin e Parë dhe përfundoi në 6 maj, 2009 me ndeshjen Finale.
+1	Nisi	O	-	-
+2	në	O	-	-
+3	24	O	-	-
+4	shtator	O	-	-
+5	,	O	-	-
+6	2008	O	-	-
+7	me	O	-	-
+8	Turin	O	-	-
+9	e	O	-	-
+10	Parë	O	-	-
+11	dhe	O	-	-
+12	përfundoi	O	-	-
+13	në	O	-	-
+14	6	O	-	-
+15	maj	O	-	-
+16	,	O	-	-
+17	2009	O	-	-
+18	me	O	-	-
+19	ndeshjen	O	-	-
+20	Finale	O	-	-
+21	.	O	-	-
+
+# newdoc id = sqwiki-0071
+# sent_id = wiki-test-0211
+# text = Zëri i Pensionistit është gazetë periodike e Shoqatës "Bashkimi i Përgjithshëm i Pensionistëve të Shqipërisë".
+1	Zëri	O	-	-
+2	i	O	-	-
+3	Pensionistit	O	-	-
+4	është	O	-	-
+5	gazetë	O	-	-
+6	periodike	O	-	-
+7	e	O	-	-
+8	Shoqatës	O	-	-
+9	"	O	-	-
+10	Bashkimi	B-ORG	-	both
+11	i	I-ORG	-	both
+12	Përgjithshëm	I-ORG	-	both
+13	i	I-ORG	-	both
+14	Pensionistëve	I-ORG	-	both
+15	të	I-ORG	-	both
+16	Shqipërisë	I-ORG	-	both
+17	"	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0212
+# text = Drejtor dhe kryeredaktor:Bektash Zite.
+1	Drejtor	O	-	-
+2	dhe	O	-	-
+3	kryeredaktor	O	-	-
+4	:	O	-	-
+5	Bektash	B-PER	-	both
+6	Zite	I-PER	-	both
+7	.	O	-	-
+
+# newdoc id = sqwiki-0072
+# sent_id = wiki-test-0213
+# text = Në literaturë bashkekzistojnë mjaft përkufizime të portolanëve.
+1	Në	O	-	-
+2	literaturë	O	-	-
+3	bashkekzistojnë	O	-	-
+4	mjaft	O	-	-
+5	përkufizime	O	-	-
+6	të	O	-	-
+7	portolanëve	O	-	-
+8	.	O	-	-
+
+# sent_id = wiki-test-0214
+# text = Një përkufizim i ngusht përfshin vetëm ata mesjetarë ose, së fundmi, hartat e hershme moderne nautike që përfshijnë një rrjetin e vijave rombike dhe nuk tregojnë ndonjë të dhënë për përdorimin e koordinatave të gjerësisë apo gjatësisë gjeografike.
+1	Një	O	-	-
+2	përkufizim	O	-	-
+3	i	O	-	-
+4	ngusht	O	-	-
+5	përfshin	O	-	-
+6	vetëm	O	-	-
+7	ata	O	-	-
+8	mesjetarë	O	-	-
+9	ose	O	-	-
+10	,	O	-	-
+11	së	O	-	-
+12	fundmi	O	-	-
+13	,	O	-	-
+14	hartat	O	-	-
+15	e	O	-	-
+16	hershme	O	-	-
+17	moderne	O	-	-
+18	nautike	O	-	-
+19	që	O	-	-
+20	përfshijnë	O	-	-
+21	një	O	-	-
+22	rrjetin	O	-	-
+23	e	O	-	-
+24	vijave	O	-	-
+25	rombike	O	-	-
+26	dhe	O	-	-
+27	nuk	O	-	-
+28	tregojnë	O	-	-
+29	ndonjë	O	-	-
+30	të	O	-	-
+31	dhënë	O	-	-
+32	për	O	-	-
+33	përdorimin	O	-	-
+34	e	O	-	-
+35	koordinatave	O	-	-
+36	të	O	-	-
+37	gjerësisë	O	-	-
+38	apo	O	-	-
+39	gjatësisë	O	-	-
+40	gjeografike	O	-	-
+41	.	O	-	-
+
+# sent_id = wiki-test-0215
+# text = Qëllimi gjeografik i këtyre hartave nautike kryesisht mesjetare kufizohet në Mesdhe dhe Detin e Zi me zgjatime të mundshme në brigjet e Evropës Perëndimore deri në Skandinavi dhe brigjet e afrikano-perëndimore deri në Guine.
+1	Qëllimi	O	-	-
+2	gjeografik	O	-	-
+3	i	O	-	-
+4	këtyre	O	-	-
+5	hartave	O	-	-
+6	nautike	O	-	-
+7	kryesisht	O	-	-
+8	mesjetare	O	-	-
+9	kufizohet	O	-	-
+10	në	O	-	-
+11	Mesdhe	B-LOC	-	both
+12	dhe	O	-	-
+13	Detin	B-LOC	-	both
+14	e	I-LOC	-	both
+15	Zi	I-LOC	-	both
+16	me	O	-	-
+17	zgjatime	O	-	-
+18	të	O	-	-
+19	mundshme	O	-	-
+20	në	O	-	-
+21	brigjet	O	-	-
+22	e	O	-	-
+23	Evropës	B-LOC	-	both
+24	Perëndimore	I-LOC	-	both
+25	deri	O	-	-
+26	në	O	-	-
+27	Skandinavi	B-LOC	-	both
+28	dhe	O	-	-
+29	brigjet	O	-	-
+30	e	O	-	-
+31	afrikano-perëndimore	O	-	-
+32	deri	O	-	-
+33	në	O	-	-
+34	Guine	B-LOC	-	megi
+35	.	O	-	-
+
+# sent_id = wiki-test-0216
+# text = Disa autorë e kufizojnë më tej përdorimin e termit portolan në harta një-fletëshe të projektuara në pergamenë, ndërsa librat që përmbajnë shumë harta nautike quhen atlase nautike.
+1	Disa	O	-	-
+2	autorë	O	-	-
+3	e	O	-	-
+4	kufizojnë	O	-	-
+5	më	O	-	-
+6	tej	O	-	-
+7	përdorimin	O	-	-
+8	e	O	-	-
+9	termit	O	-	-
+10	portolan	O	-	-
+11	në	O	-	-
+12	harta	O	-	-
+13	një-fletëshe	O	-	-
+14	të	O	-	-
+15	projektuara	O	-	-
+16	në	O	-	-
+17	pergamenë	O	-	-
+18	,	O	-	-
+19	ndërsa	O	-	-
+20	librat	O	-	-
+21	që	O	-	-
+22	përmbajnë	O	-	-
+23	shumë	O	-	-
+24	harta	O	-	-
+25	nautike	O	-	-
+26	quhen	O	-	-
+27	atlase	O	-	-
+28	nautike	O	-	-
+29	.	O	-	-
+
+# newdoc id = sqwiki-0073
+# sent_id = wiki-test-0217
+# text = Generalplan Ost u zbatua vetëm pjesërisht gjatë luftës në territoret e pushtuara nga Gjermania në Frontin Lindor gjatë Luftës së Dytë Botërore, duke rezultuar jodrejtpërdrejt dhe drejtpërdrejt në vdekjen e miliona njerëzve nga pushkatimet, uria, sëmundjet, shfarosja përmes punës dhe gjenocidi.
+1	Generalplan	O	-	-
+2	Ost	O	-	-
+3	u	O	-	-
+4	zbatua	O	-	-
+5	vetëm	O	-	-
+6	pjesërisht	O	-	-
+7	gjatë	O	-	-
+8	luftës	O	-	-
+9	në	O	-	-
+10	territoret	O	-	-
+11	e	O	-	-
+12	pushtuara	O	-	-
+13	nga	O	-	-
+14	Gjermania	B-ORG	-	megi
+15	në	O	-	-
+16	Frontin	B-LOC	-	alex
+17	Lindor	I-LOC	-	alex
+18	gjatë	O	-	-
+19	Luftës	O	-	-
+20	së	O	-	-
+21	Dytë	O	-	-
+22	Botërore	O	-	-
+23	,	O	-	-
+24	duke	O	-	-
+25	rezultuar	O	-	-
+26	jodrejtpërdrejt	O	-	-
+27	dhe	O	-	-
+28	drejtpërdrejt	O	-	-
+29	në	O	-	-
+30	vdekjen	O	-	-
+31	e	O	-	-
+32	miliona	O	-	-
+33	njerëzve	O	-	-
+34	nga	O	-	-
+35	pushkatimet	O	-	-
+36	,	O	-	-
+37	uria	O	-	-
+38	,	O	-	-
+39	sëmundjet	O	-	-
+40	,	O	-	-
+41	shfarosja	O	-	-
+42	përmes	O	-	-
+43	punës	O	-	-
+44	dhe	O	-	-
+45	gjenocidi	O	-	-
+46	.	O	-	-
+
+# sent_id = wiki-test-0218
+# text = Megjithatë, zbatimi i plotë i tij nuk u konsiderua i praktikueshëm gjatë operacioneve të mëdha ushtarake dhe nuk u materializua kurrë për shkak të disfatës së Gjermanisë.
+1	Megjithatë	O	-	-
+2	,	O	-	-
+3	zbatimi	O	-	-
+4	i	O	-	-
+5	plotë	O	-	-
+6	i	O	-	-
+7	tij	O	-	-
+8	nuk	O	-	-
+9	u	O	-	-
+10	konsiderua	O	-	-
+11	i	O	-	-
+12	praktikueshëm	O	-	-
+13	gjatë	O	-	-
+14	operacioneve	O	-	-
+15	të	O	-	-
+16	mëdha	O	-	-
+17	ushtarake	O	-	-
+18	dhe	O	-	-
+19	nuk	O	-	-
+20	u	O	-	-
+21	materializua	O	-	-
+22	kurrë	O	-	-
+23	për	O	-	-
+24	shkak	O	-	-
+25	të	O	-	-
+26	disfatës	O	-	-
+27	së	O	-	-
+28	Gjermanisë	B-ORG	-	megi
+29	.	O	-	-
+
+# sent_id = wiki-test-0219
+# text = Nën urdhrat e drejtpërdrejtë të udhëheqjes naziste, rreth 11 milionë sllavë u vranë në dhunën sistematike dhe terrorizmin shtetëror të kryer si pjesë e GPO-së.
+1	Nën	O	-	-
+2	urdhrat	O	-	-
+3	e	O	-	-
+4	drejtpërdrejtë	O	-	-
+5	të	O	-	-
+6	udhëheqjes	O	-	-
+7	naziste	O	-	-
+8	,	O	-	-
+9	rreth	O	-	-
+10	11	O	-	-
+11	milionë	O	-	-
+12	sllavë	O	-	-
+13	u	O	-	-
+14	vranë	O	-	-
+15	në	O	-	-
+16	dhunën	O	-	-
+17	sistematike	O	-	-
+18	dhe	O	-	-
+19	terrorizmin	O	-	-
+20	shtetëror	O	-	-
+21	të	O	-	-
+22	kryer	O	-	-
+23	si	O	-	-
+24	pjesë	O	-	-
+25	e	O	-	-
+26	GPO-së	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0220
+# text = Përveç gjenocidit, miliona të tjerë u detyruan të punonin si skllevër për t'i shërbyer ekonomisë gjermane të luftës.
+1	Përveç	O	-	-
+2	gjenocidit	O	-	-
+3	,	O	-	-
+4	miliona	O	-	-
+5	të	O	-	-
+6	tjerë	O	-	-
+7	u	O	-	-
+8	detyruan	O	-	-
+9	të	O	-	-
+10	punonin	O	-	-
+11	si	O	-	-
+12	skllevër	O	-	-
+13	për	O	-	-
+14	t'i	O	-	-
+15	shërbyer	O	-	-
+16	ekonomisë	O	-	-
+17	gjermane	O	-	-
+18	të	O	-	-
+19	luftës	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0074
+# sent_id = wiki-test-0221
+# text = Kantoni Maubeuge-Sud (frëngjisht: Canton de Maubeuge-Sud) është një kanton në departamentin Nord, rajonin Nord-Pas-de-Calais në Francë.
+1	Kantoni	O	-	-
+2	Maubeuge-Sud	B-LOC	-	both
+3	(	O	-	-
+4	frëngjisht	O	-	-
+5	:	O	-	-
+6	Canton	O	-	-
+7	de	O	-	-
+8	Maubeuge-Sud	B-LOC	-	both
+9	)	O	-	-
+10	është	O	-	-
+11	një	O	-	-
+12	kanton	O	-	-
+13	në	O	-	-
+14	departamentin	O	-	-
+15	Nord	B-LOC	-	both
+16	,	O	-	-
+17	rajonin	O	-	-
+18	Nord-Pas-de-Calais	B-LOC	-	both
+19	në	O	-	-
+20	Francë	B-LOC	-	both
+21	.	O	-	-
+
+# sent_id = wiki-test-0222
+# text = Kryeqëndra e kantonit është Maubeuge.
+1	Kryeqëndra	O	-	-
+2	e	O	-	-
+3	kantonit	O	-	-
+4	është	O	-	-
+5	Maubeuge	B-LOC	-	both
+6	.	O	-	-
+
+# sent_id = wiki-test-0223
+# text = Ka sipërfaqe km2 dhe popullsi 36595 banorë.
+1	Ka	O	-	-
+2	sipërfaqe	O	-	-
+3	km2	O	-	-
+4	dhe	O	-	-
+5	popullsi	O	-	-
+6	36595	O	-	-
+7	banorë	O	-	-
+8	.	O	-	-
+
+# newdoc id = sqwiki-0075
+# sent_id = wiki-test-0224
+# text = Kantoni Évrecy (frëngjisht: Canton d'Évrecy) është një kanton në departamentin Calvados, rajonin Basse-Normandie në Francë.
+1	Kantoni	O	-	-
+2	Évrecy	B-LOC	-	both
+3	(	O	-	-
+4	frëngjisht	O	-	-
+5	:	O	-	-
+6	Canton	O	-	-
+7	d'Évrecy	B-LOC	-	megi
+8	)	O	-	-
+9	është	O	-	-
+10	një	O	-	-
+11	kanton	O	-	-
+12	në	O	-	-
+13	departamentin	O	-	-
+14	Calvados	B-LOC	-	both
+15	,	O	-	-
+16	rajonin	O	-	-
+17	Basse-Normandie	B-LOC	-	both
+18	në	O	-	-
+19	Francë	B-LOC	-	both
+20	.	O	-	-
+
+# sent_id = wiki-test-0225
+# text = Kryeqëndra e kantonit është Évrecy.
+1	Kryeqëndra	O	-	-
+2	e	O	-	-
+3	kantonit	O	-	-
+4	është	O	-	-
+5	Évrecy	B-LOC	-	both
+6	.	O	-	-
+
+# newdoc id = sqwiki-0076
+# sent_id = wiki-test-0226
+# text = Romët besojnë në mulo ose mullo, që do të thotë "ai që ka vdekur".
+1	Romët	O	-	-
+2	besojnë	O	-	-
+3	në	O	-	-
+4	mulo	O	-	-
+5	ose	O	-	-
+6	mullo	O	-	-
+7	,	O	-	-
+8	që	O	-	-
+9	do	O	-	-
+10	të	O	-	-
+11	thotë	O	-	-
+12	"	O	-	-
+13	ai	O	-	-
+14	që	O	-	-
+15	ka	O	-	-
+16	vdekur	O	-	-
+17	"	O	-	-
+18	.	O	-	-
+
+# sent_id = wiki-test-0227
+# text = Këto qenie janë versioni rom i vampirit.
+1	Këto	O	-	-
+2	qenie	O	-	-
+3	janë	O	-	-
+4	versioni	O	-	-
+5	rom	O	-	-
+6	i	O	-	-
+7	vampirit	O	-	-
+8	.	O	-	-
+
+# newdoc id = sqwiki-0077
+# sent_id = wiki-test-0228
+# text = Rruga Trans-kanadeze kalon përmes parkut kombëtar të Banffit duke shkuar për në Canmore në lindje deri ne parkun kombëtar Yoho në Kolombinë-Britanike në perëndim, duke kaluar përmes Banffit , Lake Louise dhe Kicking Horse Pass.
+1	Rruga	B-LOC	-	both
+2	Trans-kanadeze	I-LOC	-	both
+3	kalon	O	-	-
+4	përmes	O	-	-
+5	parkut	O	-	-
+6	kombëtar	O	-	-
+7	të	O	-	-
+8	Banffit	B-LOC	-	both
+9	duke	O	-	-
+10	shkuar	O	-	-
+11	për	O	-	-
+12	në	O	-	-
+13	Canmore	B-LOC	-	both
+14	në	O	-	-
+15	lindje	O	-	-
+16	deri	O	-	-
+17	ne	O	-	-
+18	parkun	O	-	-
+19	kombëtar	O	-	-
+20	Yoho	B-LOC	-	both
+21	në	O	-	-
+22	Kolombinë-Britanike	B-LOC	-	both
+23	në	O	-	-
+24	perëndim	O	-	-
+25	,	O	-	-
+26	duke	O	-	-
+27	kaluar	O	-	-
+28	përmes	O	-	-
+29	Banffit	B-LOC	-	both
+30	,	O	-	-
+31	Lake	B-LOC	-	both
+32	Louise	I-LOC	-	both
+33	dhe	O	-	-
+34	Kicking	B-LOC	-	both
+35	Horse	I-LOC	-	both
+36	Pass	I-LOC	-	both
+37	.	O	-	-
+
+# sent_id = wiki-test-0229
+# text = Fshati Lake Louise ndodhet në udhëkryqin e autostradës së rrugës Trans-kanadeze dhe Icefields Parkway.
+1	Fshati	O	-	-
+2	Lake	B-LOC	-	both
+3	Louise	I-LOC	-	both
+4	ndodhet	O	-	-
+5	në	O	-	-
+6	udhëkryqin	O	-	-
+7	e	O	-	-
+8	autostradës	O	-	-
+9	së	O	-	-
+10	rrugës	O	-	-
+11	Trans-kanadeze	B-LOC	-	alex
+12	dhe	O	-	-
+13	Icefields	B-LOC	-	both
+14	Parkway	I-LOC	-	both
+15	.	O	-	-
+
+# sent_id = wiki-test-0230
+# text = Ndërsa veriu i parkut, është i arritshëm përmes  Icefields Parkway, një rrugë 230 km  e cila lidhë Lake Louise me Jasper duke kaluar përmes luginës Bow.
+1	Ndërsa	O	-	-
+2	veriu	O	-	-
+3	i	O	-	-
+4	parkut	O	-	-
+5	,	O	-	-
+6	është	O	-	-
+7	i	O	-	-
+8	arritshëm	O	-	-
+9	përmes	O	-	-
+10	Icefields	B-LOC	-	both
+11	Parkway	I-LOC	-	both
+12	,	O	-	-
+13	një	O	-	-
+14	rrugë	O	-	-
+15	230	O	-	-
+16	km	O	-	-
+17	e	O	-	-
+18	cila	O	-	-
+19	lidhë	O	-	-
+20	Lake	B-LOC	-	both
+21	Louise	I-LOC	-	both
+22	me	O	-	-
+23	Jasper	B-LOC	-	both
+24	duke	O	-	-
+25	kaluar	O	-	-
+26	përmes	O	-	-
+27	luginës	O	-	-
+28	Bow	B-LOC	-	both
+29	.	O	-	-
+
+# sent_id = wiki-test-0231
+# text = Ajo pastaj ndjek përroin Mistaya deri në Saskatchewan Crossing ku kryqëzohet me rrugën David Thompson.
+1	Ajo	O	-	-
+2	pastaj	O	-	-
+3	ndjek	O	-	-
+4	përroin	O	-	-
+5	Mistaya	B-LOC	-	both
+6	deri	O	-	-
+7	në	O	-	-
+8	Saskatchewan	B-LOC	-	both
+9	Crossing	I-LOC	-	both
+10	ku	O	-	-
+11	kryqëzohet	O	-	-
+12	me	O	-	-
+13	rrugën	O	-	-
+14	David	B-LOC	-	both
+15	Thompson	I-LOC	-	both
+16	.	O	-	-
+
+# newdoc id = sqwiki-0078
+# sent_id = wiki-test-0232
+# text = Si mund të ndërhyjë qeveria?
+1	Si	O	-	-
+2	mund	O	-	-
+3	të	O	-	-
+4	ndërhyjë	O	-	-
+5	qeveria	O	-	-
+6	?	O	-	-
+
+# sent_id = wiki-test-0233
+# text = Pasi të merret vendimi për të ndërhyrë, qeveria duhet të zgjedhë mjetin specifik ose zgjedhjen e politikës për të kryer ndërhyrjen (për shembull sigurimi publik, taksimi ose subvencionimi).
+1	Pasi	O	-	-
+2	të	O	-	-
+3	merret	O	-	-
+4	vendimi	O	-	-
+5	për	O	-	-
+6	të	O	-	-
+7	ndërhyrë	O	-	-
+8	,	O	-	-
+9	qeveria	O	-	-
+10	duhet	O	-	-
+11	të	O	-	-
+12	zgjedhë	O	-	-
+13	mjetin	O	-	-
+14	specifik	O	-	-
+15	ose	O	-	-
+16	zgjedhjen	O	-	-
+17	e	O	-	-
+18	politikës	O	-	-
+19	për	O	-	-
+20	të	O	-	-
+21	kryer	O	-	-
+22	ndërhyrjen	O	-	-
+23	(	O	-	-
+24	për	O	-	-
+25	shembull	O	-	-
+26	sigurimi	O	-	-
+27	publik	O	-	-
+28	,	O	-	-
+29	taksimi	O	-	-
+30	ose	O	-	-
+31	subvencionimi	O	-	-
+32	)	O	-	-
+33	.	O	-	-
+
+# newdoc id = sqwiki-0079
+# sent_id = wiki-test-0234
+# text = Morën pjesë çeta partizane «Plakë» e Mallakastrës dhe çeta partizane «Plakë» e Vlorës.
+1	Morën	O	-	-
+2	pjesë	O	-	-
+3	çeta	O	-	-
+4	partizane	O	-	-
+5	«	O	-	-
+6	Plakë	B-ORG	-	notes
+7	»	O	-	-
+8	e	O	-	-
+9	Mallakastrës	B-LOC	-	both
+10	dhe	O	-	-
+11	çeta	O	-	-
+12	partizane	O	-	-
+13	«	O	-	-
+14	Plakë	B-ORG	-	notes
+15	»	O	-	-
+16	e	O	-	-
+17	Vlorës	B-LOC	-	both
+18	.	O	-	-
+
+# sent_id = wiki-test-0235
+# text = Garnizoni armik i Patosit përbëhej nga një kompani mitraliere e një postë karabinierie dhe mbrohej në pozicione të fortifikuara.
+1	Garnizoni	O	-	-
+2	armik	O	-	-
+3	i	O	-	-
+4	Patosit	B-LOC	-	both
+5	përbëhej	O	-	-
+6	nga	O	-	-
+7	një	O	-	-
+8	kompani	O	-	-
+9	mitraliere	O	-	-
+10	e	O	-	-
+11	një	O	-	-
+12	postë	O	-	-
+13	karabinierie	O	-	-
+14	dhe	O	-	-
+15	mbrohej	O	-	-
+16	në	O	-	-
+17	pozicione	O	-	-
+18	të	O	-	-
+19	fortifikuara	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0236
+# text = Forcat partizane u ndanë në pesë grupe sulmi dhe një grup për sigurimin e krahëve.
+1	Forcat	O	-	-
+2	partizane	O	-	-
+3	u	O	-	-
+4	ndanë	O	-	-
+5	në	O	-	-
+6	pesë	O	-	-
+7	grupe	O	-	-
+8	sulmi	O	-	-
+9	dhe	O	-	-
+10	një	O	-	-
+11	grup	O	-	-
+12	për	O	-	-
+13	sigurimin	O	-	-
+14	e	O	-	-
+15	krahëve	O	-	-
+16	.	O	-	-
+
+# sent_id = wiki-test-0237
+# text = Partizanët sulmuan në befasi dhe u hodhën në llogoret e armikut.
+1	Partizanët	O	-	-
+2	sulmuan	O	-	-
+3	në	O	-	-
+4	befasi	O	-	-
+5	dhe	O	-	-
+6	u	O	-	-
+7	hodhën	O	-	-
+8	në	O	-	-
+9	llogoret	O	-	-
+10	e	O	-	-
+11	armikut	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0080
+# sent_id = wiki-test-0238
+# text = Në rrjetet kompjuterike, shkarkim do të thotë të marrësh të dhëna nga një sistem i largët, zakonisht një server si një server në internet, një server FTP, një server emaili ose sisteme të tjera të ngjashme.
+1	Në	O	-	-
+2	rrjetet	O	-	-
+3	kompjuterike	O	-	-
+4	,	O	-	-
+5	shkarkim	O	-	-
+6	do	O	-	-
+7	të	O	-	-
+8	thotë	O	-	-
+9	të	O	-	-
+10	marrësh	O	-	-
+11	të	O	-	-
+12	dhëna	O	-	-
+13	nga	O	-	-
+14	një	O	-	-
+15	sistem	O	-	-
+16	i	O	-	-
+17	largët	O	-	-
+18	,	O	-	-
+19	zakonisht	O	-	-
+20	një	O	-	-
+21	server	O	-	-
+22	si	O	-	-
+23	një	O	-	-
+24	server	O	-	-
+25	në	O	-	-
+26	internet	O	-	-
+27	,	O	-	-
+28	një	O	-	-
+29	server	O	-	-
+30	FTP	O	-	-
+31	,	O	-	-
+32	një	O	-	-
+33	server	O	-	-
+34	emaili	O	-	-
+35	ose	O	-	-
+36	sisteme	O	-	-
+37	të	O	-	-
+38	tjera	O	-	-
+39	të	O	-	-
+40	ngjashme	O	-	-
+41	.	O	-	-
+
+# sent_id = wiki-test-0239
+# text = Kjo është në kontrast me ngarkimin, ku të dhënat dërgohen në një server të largët.
+1	Kjo	O	-	-
+2	është	O	-	-
+3	në	O	-	-
+4	kontrast	O	-	-
+5	me	O	-	-
+6	ngarkimin	O	-	-
+7	,	O	-	-
+8	ku	O	-	-
+9	të	O	-	-
+10	dhënat	O	-	-
+11	dërgohen	O	-	-
+12	në	O	-	-
+13	një	O	-	-
+14	server	O	-	-
+15	të	O	-	-
+16	largët	O	-	-
+17	.	O	-	-
+
+# sent_id = wiki-test-0240
+# text = Një shkarkim është një skedar i ofruar për shkarkim ose që është shkarkuar, ose procesi i marrjes së një skedari të tillë.
+1	Një	O	-	-
+2	shkarkim	O	-	-
+3	është	O	-	-
+4	një	O	-	-
+5	skedar	O	-	-
+6	i	O	-	-
+7	ofruar	O	-	-
+8	për	O	-	-
+9	shkarkim	O	-	-
+10	ose	O	-	-
+11	që	O	-	-
+12	është	O	-	-
+13	shkarkuar	O	-	-
+14	,	O	-	-
+15	ose	O	-	-
+16	procesi	O	-	-
+17	i	O	-	-
+18	marrjes	O	-	-
+19	së	O	-	-
+20	një	O	-	-
+21	skedari	O	-	-
+22	të	O	-	-
+23	tillë	O	-	-
+24	.	O	-	-
+
+# newdoc id = sqwiki-0081
+# sent_id = wiki-test-0241
+# text = Praia është kryeqyteti dhe qyteti më i madh në Kepin e Gjelbërt.
+1	Praia	B-LOC	-	both
+2	është	O	-	-
+3	kryeqyteti	O	-	-
+4	dhe	O	-	-
+5	qyteti	O	-	-
+6	më	O	-	-
+7	i	O	-	-
+8	madh	O	-	-
+9	në	O	-	-
+10	Kepin	B-LOC	-	both
+11	e	I-LOC	-	both
+12	Gjelbërt	I-LOC	-	both
+13	.	O	-	-
+
+# sent_id = wiki-test-0242
+# text = Sipërfaqja e qytetit është 258 kilometra katrorë.
+1	Sipërfaqja	O	-	-
+2	e	O	-	-
+3	qytetit	O	-	-
+4	është	O	-	-
+5	258	O	-	-
+6	kilometra	O	-	-
+7	katrorë	O	-	-
+8	.	O	-	-
+
+# sent_id = wiki-test-0243
+# text = Popullsia e qytetit është 127 832 banorë.
+1	Popullsia	O	-	-
+2	e	O	-	-
+3	qytetit	O	-	-
+4	është	O	-	-
+5	127	O	-	-
+6	832	O	-	-
+7	banorë	O	-	-
+8	.	O	-	-
+
+# newdoc id = sqwiki-0082
+# sent_id = wiki-test-0244
+# text = Përmirësimi është procesi i kalimit të një gjëje nga një gjendje në një gjendje që konsiderohet më e mirë, zakonisht nëpërmjet një ndryshimi ose shtese që përmirëson.
+1	Përmirësimi	O	-	-
+2	është	O	-	-
+3	procesi	O	-	-
+4	i	O	-	-
+5	kalimit	O	-	-
+6	të	O	-	-
+7	një	O	-	-
+8	gjëje	O	-	-
+9	nga	O	-	-
+10	një	O	-	-
+11	gjendje	O	-	-
+12	në	O	-	-
+13	një	O	-	-
+14	gjendje	O	-	-
+15	që	O	-	-
+16	konsiderohet	O	-	-
+17	më	O	-	-
+18	e	O	-	-
+19	mirë	O	-	-
+20	,	O	-	-
+21	zakonisht	O	-	-
+22	nëpërmjet	O	-	-
+23	një	O	-	-
+24	ndryshimi	O	-	-
+25	ose	O	-	-
+26	shtese	O	-	-
+27	që	O	-	-
+28	përmirëson	O	-	-
+29	.	O	-	-
+
+# sent_id = wiki-test-0245
+# text = Koncepti i përmirësimit është i rëndësishëm për qeveritë dhe bizneset, si dhe për individët.
+1	Koncepti	O	-	-
+2	i	O	-	-
+3	përmirësimit	O	-	-
+4	është	O	-	-
+5	i	O	-	-
+6	rëndësishëm	O	-	-
+7	për	O	-	-
+8	qeveritë	O	-	-
+9	dhe	O	-	-
+10	bizneset	O	-	-
+11	,	O	-	-
+12	si	O	-	-
+13	dhe	O	-	-
+14	për	O	-	-
+15	individët	O	-	-
+16	.	O	-	-
+
+# newdoc id = sqwiki-0083
+# sent_id = wiki-test-0246
+# text = Politikë të të përbashkët të këtyre dy vendeve nuk ka.
+1	Politikë	O	-	-
+2	të	O	-	-
+3	të	O	-	-
+4	përbashkët	O	-	-
+5	të	O	-	-
+6	këtyre	O	-	-
+7	dy	O	-	-
+8	vendeve	O	-	-
+9	nuk	O	-	-
+10	ka	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0247
+# text = Në fakt duke e shikuar nga pikëpamja juridike dhe në jetën e përditëshme, marrëdhëniet politike janë të ngjashme si ato Kosovë dhe Metohi - Serbi.
+1	Në	O	-	-
+2	fakt	O	-	-
+3	duke	O	-	-
+4	e	O	-	-
+5	shikuar	O	-	-
+6	nga	O	-	-
+7	pikëpamja	O	-	-
+8	juridike	O	-	-
+9	dhe	O	-	-
+10	në	O	-	-
+11	jetën	O	-	-
+12	e	O	-	-
+13	përditëshme	O	-	-
+14	,	O	-	-
+15	marrëdhëniet	O	-	-
+16	politike	O	-	-
+17	janë	O	-	-
+18	të	O	-	-
+19	ngjashme	O	-	-
+20	si	O	-	-
+21	ato	O	-	-
+22	Kosovë	B-LOC	-	megi
+23	dhe	I-LOC	-	megi
+24	Metohi	I-LOC	-	megi
+25	-	O	-	-
+26	Serbi	B-LOC	-	both
+27	.	O	-	-
+
+# newdoc id = sqwiki-0084
+# sent_id = wiki-test-0248
+# text = Filmi "Njeriu i mirë" prodhim i vitit 1982.
+1	Filmi	O	-	-
+2	"	O	-	-
+3	Njeriu	O	-	-
+4	i	O	-	-
+5	mirë	O	-	-
+6	"	O	-	-
+7	prodhim	O	-	-
+8	i	O	-	-
+9	vitit	O	-	-
+10	1982	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0249
+# text = Regjia: Ibrahim Muço, Kristaq Mitro, Skenari:Nexhati Tafa, Producent: Shqipëria e re , Muzika: Hajg Zaharjan.
+1	Regjia	O	-	-
+2	:	O	-	-
+3	Ibrahim	B-PER	-	both
+4	Muço	I-PER	-	both
+5	,	O	-	-
+6	Kristaq	B-PER	-	both
+7	Mitro	I-PER	-	both
+8	,	O	-	-
+9	Skenari	O	-	-
+10	:	O	-	-
+11	Nexhati	B-PER	-	both
+12	Tafa	I-PER	-	both
+13	,	O	-	-
+14	Producent	O	-	-
+15	:	O	-	-
+16	Shqipëria	B-ORG	-	both
+17	e	I-ORG	-	both
+18	re	I-ORG	-	both
+19	,	O	-	-
+20	Muzika	O	-	-
+21	:	O	-	-
+22	Hajg	B-PER	-	both
+23	Zaharjan	I-PER	-	both
+24	.	O	-	-
+
+# newdoc id = sqwiki-0085
+# sent_id = wiki-test-0250
+# text = Metaksia Simonyan lindi në 1926 në Ashgabat.
+1	Metaksia	B-PER	-	both
+2	Simonyan	I-PER	-	both
+3	lindi	O	-	-
+4	në	O	-	-
+5	1926	O	-	-
+6	në	O	-	-
+7	Ashgabat	B-LOC	-	both
+8	.	O	-	-
+
+# sent_id = wiki-test-0251
+# text = Në 1933 ajo lëvizi së bashku me familjen në Jerevan.
+1	Në	O	-	-
+2	1933	O	-	-
+3	ajo	O	-	-
+4	lëvizi	O	-	-
+5	së	O	-	-
+6	bashku	O	-	-
+7	me	O	-	-
+8	familjen	O	-	-
+9	në	O	-	-
+10	Jerevan	B-LOC	-	both
+11	.	O	-	-
+
+# sent_id = wiki-test-0252
+# text = Në 1948 ajo u diplomua në Institutin Shtetëror të Teatrit dhe Kinematografisë në Jerevan.
+1	Në	O	-	-
+2	1948	O	-	-
+3	ajo	O	-	-
+4	u	O	-	-
+5	diplomua	O	-	-
+6	në	O	-	-
+7	Institutin	B-ORG	-	both
+8	Shtetëror	I-ORG	-	both
+9	të	I-ORG	-	both
+10	Teatrit	I-ORG	-	both
+11	dhe	I-ORG	-	both
+12	Kinematografisë	I-ORG	-	both
+13	në	O	-	-
+14	Jerevan	B-LOC	-	both
+15	.	O	-	-
+
+# sent_id = wiki-test-0253
+# text = Po në të njëjtin vit ajo u ftua nga Akademia e Teatrit në Sundukyan.
+1	Po	O	-	-
+2	në	O	-	-
+3	të	O	-	-
+4	njëjtin	O	-	-
+5	vit	O	-	-
+6	ajo	O	-	-
+7	u	O	-	-
+8	ftua	O	-	-
+9	nga	O	-	-
+10	Akademia	B-ORG	-	both
+11	e	I-ORG	-	both
+12	Teatrit	I-ORG	-	both
+13	në	O	-	-
+14	Sundukyan	O	-	-
+15	.	O	-	-
+
+# newdoc id = sqwiki-0086
+# sent_id = wiki-test-0254
+# text = Divizioni ka një sipërfaqe 24373.37 km² dhe popullsi 66972 banorë.
+1	Divizioni	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	sipërfaqe	O	-	-
+5	24373.37	O	-	-
+6	km²	O	-	-
+7	dhe	O	-	-
+8	popullsi	O	-	-
+9	66972	O	-	-
+10	banorë	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0255
+# text = Athabasca është kryeqëndra e divizionit.
+1	Athabasca	B-LOC	-	both
+2	është	O	-	-
+3	kryeqëndra	O	-	-
+4	e	O	-	-
+5	divizionit	O	-	-
+6	.	O	-	-
+
+# newdoc id = sqwiki-0087
+# sent_id = wiki-test-0256
+# text = Themeluar në 1908 nga një grup anëtarësh disidentë të Milanit, klubi ka luajtur vazhdimisht në kategorinë më të lartë të kampionatit italian duke filluar që nga ndeshja e parë zyrtare, në 1909, dhe është i vetmi që ka marrë pjesë në të gjitha edicionet e Serisë A, krijuar në sezonin 1929–30.
+1	Themeluar	O	-	-
+2	në	O	-	-
+3	1908	O	-	-
+4	nga	O	-	-
+5	një	O	-	-
+6	grup	O	-	-
+7	anëtarësh	O	-	-
+8	disidentë	O	-	-
+9	të	O	-	-
+10	Milanit	B-ORG	-	both
+11	,	O	-	-
+12	klubi	O	-	-
+13	ka	O	-	-
+14	luajtur	O	-	-
+15	vazhdimisht	O	-	-
+16	në	O	-	-
+17	kategorinë	O	-	-
+18	më	O	-	-
+19	të	O	-	-
+20	lartë	O	-	-
+21	të	O	-	-
+22	kampionatit	O	-	-
+23	italian	O	-	-
+24	duke	O	-	-
+25	filluar	O	-	-
+26	që	O	-	-
+27	nga	O	-	-
+28	ndeshja	O	-	-
+29	e	O	-	-
+30	parë	O	-	-
+31	zyrtare	O	-	-
+32	,	O	-	-
+33	në	O	-	-
+34	1909	O	-	-
+35	,	O	-	-
+36	dhe	O	-	-
+37	është	O	-	-
+38	i	O	-	-
+39	vetmi	O	-	-
+40	që	O	-	-
+41	ka	O	-	-
+42	marrë	O	-	-
+43	pjesë	O	-	-
+44	në	O	-	-
+45	të	O	-	-
+46	gjitha	O	-	-
+47	edicionet	O	-	-
+48	e	O	-	-
+49	Serisë	O	-	-
+50	A	O	-	-
+51	,	O	-	-
+52	krijuar	O	-	-
+53	në	O	-	-
+54	sezonin	O	-	-
+55	1929	O	-	-
+56	–	O	-	-
+57	30	O	-	-
+58	.	O	-	-
+
+# sent_id = wiki-test-0257
+# text = Që nga themelimi klubi përdor uniformë me vija vertikale zikaltër, përjashtuar një periudhë të shkurtër në 1928 kur përdori një fanellë të bardhë me kryq të kuq.
+1	Që	O	-	-
+2	nga	O	-	-
+3	themelimi	O	-	-
+4	klubi	O	-	-
+5	përdor	O	-	-
+6	uniformë	O	-	-
+7	me	O	-	-
+8	vija	O	-	-
+9	vertikale	O	-	-
+10	zikaltër	O	-	-
+11	,	O	-	-
+12	përjashtuar	O	-	-
+13	një	O	-	-
+14	periudhë	O	-	-
+15	të	O	-	-
+16	shkurtër	O	-	-
+17	në	O	-	-
+18	1928	O	-	-
+19	kur	O	-	-
+20	përdori	O	-	-
+21	një	O	-	-
+22	fanellë	O	-	-
+23	të	O	-	-
+24	bardhë	O	-	-
+25	me	O	-	-
+26	kryq	O	-	-
+27	të	O	-	-
+28	kuq	O	-	-
+29	.	O	-	-
+
+# newdoc id = sqwiki-0088
+# sent_id = wiki-test-0258
+# text = Komunitetet Haredi gjenden kryesisht në Izrael (13.3% e popullsisë së Izraelit),  Amerikën e Veriut dhe Evropën Perëndimore (më së shumti Antwerp dhe Stamford Hill në Londër).
+1	Komunitetet	O	-	-
+2	Haredi	O	-	-
+3	gjenden	O	-	-
+4	kryesisht	O	-	-
+5	në	O	-	-
+6	Izrael	B-LOC	-	both
+7	(	O	-	-
+8	13.3	O	-	-
+9	%	O	-	-
+10	e	O	-	-
+11	popullsisë	O	-	-
+12	së	O	-	-
+13	Izraelit	B-LOC	-	megi
+14	)	O	-	-
+15	,	O	-	-
+16	Amerikën	B-LOC	-	both
+17	e	I-LOC	-	both
+18	Veriut	I-LOC	-	both
+19	dhe	O	-	-
+20	Evropën	B-LOC	-	both
+21	Perëndimore	I-LOC	-	both
+22	(	O	-	-
+23	më	O	-	-
+24	së	O	-	-
+25	shumti	O	-	-
+26	Antwerp	B-LOC	-	both
+27	dhe	O	-	-
+28	Stamford	B-LOC	-	both
+29	Hill	I-LOC	-	both
+30	në	O	-	-
+31	Londër	B-LOC	-	both
+32	)	O	-	-
+33	.	O	-	-
+
+# sent_id = wiki-test-0259
+# text = Popullsia botërore e tyre është vlerësuar në mbi 1.8 milionë dhe, për shkak të mungesës pothuajse totale të martesave ndërfetare dhe një niveli të lartë të lindjeve, popullsia Haredi po rritet me shpejtësi.
+1	Popullsia	O	-	-
+2	botërore	O	-	-
+3	e	O	-	-
+4	tyre	O	-	-
+5	është	O	-	-
+6	vlerësuar	O	-	-
+7	në	O	-	-
+8	mbi	O	-	-
+9	1.8	O	-	-
+10	milionë	O	-	-
+11	dhe	O	-	-
+12	,	O	-	-
+13	për	O	-	-
+14	shkak	O	-	-
+15	të	O	-	-
+16	mungesës	O	-	-
+17	pothuajse	O	-	-
+18	totale	O	-	-
+19	të	O	-	-
+20	martesave	O	-	-
+21	ndërfetare	O	-	-
+22	dhe	O	-	-
+23	një	O	-	-
+24	niveli	O	-	-
+25	të	O	-	-
+26	lartë	O	-	-
+27	të	O	-	-
+28	lindjeve	O	-	-
+29	,	O	-	-
+30	popullsia	O	-	-
+31	Haredi	O	-	-
+32	po	O	-	-
+33	rritet	O	-	-
+34	me	O	-	-
+35	shpejtësi	O	-	-
+36	.	O	-	-
+
+# sent_id = wiki-test-0260
+# text = Numri i tyre është rritur më tej që nga vitet 1970 nga hebrenjtë laikë që adoptuan një stil jetese Haredi si pjesë e lëvizjes baal teshuva ; megjithatë, kjo është kompensuar nga ata që largohen .
+1	Numri	O	-	-
+2	i	O	-	-
+3	tyre	O	-	-
+4	është	O	-	-
+5	rritur	O	-	-
+6	më	O	-	-
+7	tej	O	-	-
+8	që	O	-	-
+9	nga	O	-	-
+10	vitet	O	-	-
+11	1970	O	-	-
+12	nga	O	-	-
+13	hebrenjtë	O	-	-
+14	laikë	O	-	-
+15	që	O	-	-
+16	adoptuan	O	-	-
+17	një	O	-	-
+18	stil	O	-	-
+19	jetese	O	-	-
+20	Haredi	O	-	-
+21	si	O	-	-
+22	pjesë	O	-	-
+23	e	O	-	-
+24	lëvizjes	O	-	-
+25	baal	O	-	-
+26	teshuva	O	-	-
+27	;	O	-	-
+28	megjithatë	O	-	-
+29	,	O	-	-
+30	kjo	O	-	-
+31	është	O	-	-
+32	kompensuar	O	-	-
+33	nga	O	-	-
+34	ata	O	-	-
+35	që	O	-	-
+36	largohen	O	-	-
+37	.	O	-	-
+
+# newdoc id = sqwiki-0089
+# sent_id = wiki-test-0261
+# text = Në të dy krahët e hyrjes shihen gjurmë të dy gjysëm-kolonave dhe është një prerje e thellë horizonta sipër të cilës tregohet se ishte një lloj portiku përball faltores.
+1	Në	O	-	-
+2	të	O	-	-
+3	dy	O	-	-
+4	krahët	O	-	-
+5	e	O	-	-
+6	hyrjes	O	-	-
+7	shihen	O	-	-
+8	gjurmë	O	-	-
+9	të	O	-	-
+10	dy	O	-	-
+11	gjysëm-kolonave	O	-	-
+12	dhe	O	-	-
+13	është	O	-	-
+14	një	O	-	-
+15	prerje	O	-	-
+16	e	O	-	-
+17	thellë	O	-	-
+18	horizonta	O	-	-
+19	sipër	O	-	-
+20	të	O	-	-
+21	cilës	O	-	-
+22	tregohet	O	-	-
+23	se	O	-	-
+24	ishte	O	-	-
+25	një	O	-	-
+26	lloj	O	-	-
+27	portiku	O	-	-
+28	përball	O	-	-
+29	faltores	O	-	-
+30	.	O	-	-
+
+# sent_id = wiki-test-0262
+# text = Brenda ndodhet një imazh i skalitur në shkëmb i Kārttikeya-s ose Skanda-s, zoti i luftës, në një plintë monolitike.
+1	Brenda	O	-	-
+2	ndodhet	O	-	-
+3	një	O	-	-
+4	imazh	O	-	-
+5	i	O	-	-
+6	skalitur	O	-	-
+7	në	O	-	-
+8	shkëmb	O	-	-
+9	i	O	-	-
+10	Kārttikeya-s	B-PER	-	both
+11	ose	O	-	-
+12	Skanda-s	B-PER	-	both
+13	,	O	-	-
+14	zoti	O	-	-
+15	i	O	-	-
+16	luftës	O	-	-
+17	,	O	-	-
+18	në	O	-	-
+19	një	O	-	-
+20	plintë	O	-	-
+21	monolitike	O	-	-
+22	.	O	-	-
+
+# sent_id = wiki-test-0263
+# text = Modelimet dhe buzët e plintës tashmë janë të dëmtuara.
+1	Modelimet	O	-	-
+2	dhe	O	-	-
+3	buzët	O	-	-
+4	e	O	-	-
+5	plintës	O	-	-
+6	tashmë	O	-	-
+7	janë	O	-	-
+8	të	O	-	-
+9	dëmtuara	O	-	-
+10	.	O	-	-
+
+# sent_id = wiki-test-0264
+# text = Figura, me një torso mbreslënëse muskulore, qëndron me peshën të vendosur në mënyrë të barabartë në të dy këmbët; njëra nga duartë mban mbetjet e një shkopi ose kopani.
+1	Figura	O	-	-
+2	,	O	-	-
+3	me	O	-	-
+4	një	O	-	-
+5	torso	O	-	-
+6	mbreslënëse	O	-	-
+7	muskulore	O	-	-
+8	,	O	-	-
+9	qëndron	O	-	-
+10	me	O	-	-
+11	peshën	O	-	-
+12	të	O	-	-
+13	vendosur	O	-	-
+14	në	O	-	-
+15	mënyrë	O	-	-
+16	të	O	-	-
+17	barabartë	O	-	-
+18	në	O	-	-
+19	të	O	-	-
+20	dy	O	-	-
+21	këmbët	O	-	-
+22	;	O	-	-
+23	njëra	O	-	-
+24	nga	O	-	-
+25	duartë	O	-	-
+26	mban	O	-	-
+27	mbetjet	O	-	-
+28	e	O	-	-
+29	një	O	-	-
+30	shkopi	O	-	-
+31	ose	O	-	-
+32	kopani	O	-	-
+33	.	O	-	-
+
+# newdoc id = sqwiki-0090
+# sent_id = wiki-test-0265
+# text = Destan Bajraktari ishte një figurë kyçe e kulturës shqiptare, që me veprimtarinë e tij si folklorist, letrar dhe atdhetar kontribuoi ndjeshëm në ruajtjen dhe zhvillimin e trashëgimisë kulturore shqiptare.
+1	Destan	B-PER	-	both
+2	Bajraktari	I-PER	-	both
+3	ishte	O	-	-
+4	një	O	-	-
+5	figurë	O	-	-
+6	kyçe	O	-	-
+7	e	O	-	-
+8	kulturës	O	-	-
+9	shqiptare	O	-	-
+10	,	O	-	-
+11	që	O	-	-
+12	me	O	-	-
+13	veprimtarinë	O	-	-
+14	e	O	-	-
+15	tij	O	-	-
+16	si	O	-	-
+17	folklorist	O	-	-
+18	,	O	-	-
+19	letrar	O	-	-
+20	dhe	O	-	-
+21	atdhetar	O	-	-
+22	kontribuoi	O	-	-
+23	ndjeshëm	O	-	-
+24	në	O	-	-
+25	ruajtjen	O	-	-
+26	dhe	O	-	-
+27	zhvillimin	O	-	-
+28	e	O	-	-
+29	trashëgimisë	O	-	-
+30	kulturore	O	-	-
+31	shqiptare	O	-	-
+32	.	O	-	-
+
+# sent_id = wiki-test-0266
+# text = Puna e tij mbetet një thesari i çmuar për brezat që do të vijnë, duke pasur gjithmonë ndikim në fushat e folklorit, letërsisë dhe arsimit në Kosovë dhe më gjerë.
+1	Puna	O	-	-
+2	e	O	-	-
+3	tij	O	-	-
+4	mbetet	O	-	-
+5	një	O	-	-
+6	thesari	O	-	-
+7	i	O	-	-
+8	çmuar	O	-	-
+9	për	O	-	-
+10	brezat	O	-	-
+11	që	O	-	-
+12	do	O	-	-
+13	të	O	-	-
+14	vijnë	O	-	-
+15	,	O	-	-
+16	duke	O	-	-
+17	pasur	O	-	-
+18	gjithmonë	O	-	-
+19	ndikim	O	-	-
+20	në	O	-	-
+21	fushat	O	-	-
+22	e	O	-	-
+23	folklorit	O	-	-
+24	,	O	-	-
+25	letërsisë	O	-	-
+26	dhe	O	-	-
+27	arsimit	O	-	-
+28	në	O	-	-
+29	Kosovë	B-LOC	-	both
+30	dhe	O	-	-
+31	më	O	-	-
+32	gjerë	O	-	-
+33	.	O	-	-
+
+# newdoc id = sqwiki-0091
+# sent_id = wiki-test-0267
+# text = Gijotina u shpik për ta bërë dënimin me vdekje më pak të dhimbshëm në përputhje me idealet e reja të iluminizmit për të drejtat e njeriut.
+1	Gijotina	O	-	-
+2	u	O	-	-
+3	shpik	O	-	-
+4	për	O	-	-
+5	ta	O	-	-
+6	bërë	O	-	-
+7	dënimin	O	-	-
+8	me	O	-	-
+9	vdekje	O	-	-
+10	më	O	-	-
+11	pak	O	-	-
+12	të	O	-	-
+13	dhimbshëm	O	-	-
+14	në	O	-	-
+15	përputhje	O	-	-
+16	me	O	-	-
+17	idealet	O	-	-
+18	e	O	-	-
+19	reja	O	-	-
+20	të	O	-	-
+21	iluminizmit	O	-	-
+22	për	O	-	-
+23	të	O	-	-
+24	drejtat	O	-	-
+25	e	O	-	-
+26	njeriut	O	-	-
+27	.	O	-	-
+
+# sent_id = wiki-test-0268
+# text = Para gijotinës, Franca kishte përdorur prerjen e kokës me dorë së bashku me një sërë metodash ekzekutimi, shumë prej të cilave ishin më të tmerrshme dhe kërkonin një nivel të lartë saktësie dhe aftësie për t'u kryer me sukses.
+1	Para	O	-	-
+2	gijotinës	O	-	-
+3	,	O	-	-
+4	Franca	B-ORG	-	megi
+5	kishte	O	-	-
+6	përdorur	O	-	-
+7	prerjen	O	-	-
+8	e	O	-	-
+9	kokës	O	-	-
+10	me	O	-	-
+11	dorë	O	-	-
+12	së	O	-	-
+13	bashku	O	-	-
+14	me	O	-	-
+15	një	O	-	-
+16	sërë	O	-	-
+17	metodash	O	-	-
+18	ekzekutimi	O	-	-
+19	,	O	-	-
+20	shumë	O	-	-
+21	prej	O	-	-
+22	të	O	-	-
+23	cilave	O	-	-
+24	ishin	O	-	-
+25	më	O	-	-
+26	të	O	-	-
+27	tmerrshme	O	-	-
+28	dhe	O	-	-
+29	kërkonin	O	-	-
+30	një	O	-	-
+31	nivel	O	-	-
+32	të	O	-	-
+33	lartë	O	-	-
+34	saktësie	O	-	-
+35	dhe	O	-	-
+36	aftësie	O	-	-
+37	për	O	-	-
+38	t'u	O	-	-
+39	kryer	O	-	-
+40	me	O	-	-
+41	sukses	O	-	-
+42	.	O	-	-
+
+# sent_id = wiki-test-0269
+# text = Pas miratimit të saj, pajisja mbeti metoda standarde e Francës për ekzekutimin gjyqësor deri në heqjen e dënimit me vdekje në vitin 1981.
+1	Pas	O	-	-
+2	miratimit	O	-	-
+3	të	O	-	-
+4	saj	O	-	-
+5	,	O	-	-
+6	pajisja	O	-	-
+7	mbeti	O	-	-
+8	metoda	O	-	-
+9	standarde	O	-	-
+10	e	O	-	-
+11	Francës	B-LOC	-	both
+12	për	O	-	-
+13	ekzekutimin	O	-	-
+14	gjyqësor	O	-	-
+15	deri	O	-	-
+16	në	O	-	-
+17	heqjen	O	-	-
+18	e	O	-	-
+19	dënimit	O	-	-
+20	me	O	-	-
+21	vdekje	O	-	-
+22	në	O	-	-
+23	vitin	O	-	-
+24	1981	O	-	-
+25	.	O	-	-
+
+# sent_id = wiki-test-0270
+# text = Personi i fundit që u ekzekutua në Francë, me gijotinë, ishte Hamida Djandoubi më 10 shtator 1977.
+1	Personi	O	-	-
+2	i	O	-	-
+3	fundit	O	-	-
+4	që	O	-	-
+5	u	O	-	-
+6	ekzekutua	O	-	-
+7	në	O	-	-
+8	Francë	B-LOC	-	both
+9	,	O	-	-
+10	me	O	-	-
+11	gijotinë	O	-	-
+12	,	O	-	-
+13	ishte	O	-	-
+14	Hamida	B-PER	-	both
+15	Djandoubi	I-PER	-	both
+16	më	O	-	-
+17	10	O	-	-
+18	shtator	O	-	-
+19	1977	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0092
+# sent_id = wiki-test-0271
+# text = Reforma në Drejtësi është një iniciativë e Qeverisë dhe e Kuvendit së Shqipërisë me qëllim rritjen e pavarësisë së sistemit të drejtësisë dhe fuqizimin e sistemit të drejtësisë në drejtim të profesionalizmit dhe efiçiencës së magjistratëve gjyqtarë e prokurorë dhe të luftës kundër korrupsionit.
+1	Reforma	O	-	-
+2	në	O	-	-
+3	Drejtësi	O	-	-
+4	është	O	-	-
+5	një	O	-	-
+6	iniciativë	O	-	-
+7	e	O	-	-
+8	Qeverisë	O	-	-
+9	dhe	O	-	-
+10	e	O	-	-
+11	Kuvendit	B-ORG	-	both
+12	së	I-ORG	-	both
+13	Shqipërisë	I-ORG	-	both
+14	me	O	-	-
+15	qëllim	O	-	-
+16	rritjen	O	-	-
+17	e	O	-	-
+18	pavarësisë	O	-	-
+19	së	O	-	-
+20	sistemit	O	-	-
+21	të	O	-	-
+22	drejtësisë	O	-	-
+23	dhe	O	-	-
+24	fuqizimin	O	-	-
+25	e	O	-	-
+26	sistemit	O	-	-
+27	të	O	-	-
+28	drejtësisë	O	-	-
+29	në	O	-	-
+30	drejtim	O	-	-
+31	të	O	-	-
+32	profesionalizmit	O	-	-
+33	dhe	O	-	-
+34	efiçiencës	O	-	-
+35	së	O	-	-
+36	magjistratëve	O	-	-
+37	gjyqtarë	O	-	-
+38	e	O	-	-
+39	prokurorë	O	-	-
+40	dhe	O	-	-
+41	të	O	-	-
+42	luftës	O	-	-
+43	kundër	O	-	-
+44	korrupsionit	O	-	-
+45	.	O	-	-
+
+# sent_id = wiki-test-0272
+# text = Reforma në Drejtësi është një reformë e thellë që prek në tërësi çdo element të sistemit aktual të drejtësisë.
+1	Reforma	O	-	-
+2	në	O	-	-
+3	Drejtësi	O	-	-
+4	është	O	-	-
+5	një	O	-	-
+6	reformë	O	-	-
+7	e	O	-	-
+8	thellë	O	-	-
+9	që	O	-	-
+10	prek	O	-	-
+11	në	O	-	-
+12	tërësi	O	-	-
+13	çdo	O	-	-
+14	element	O	-	-
+15	të	O	-	-
+16	sistemit	O	-	-
+17	aktual	O	-	-
+18	të	O	-	-
+19	drejtësisë	O	-	-
+20	.	O	-	-
+
+# newdoc id = sqwiki-0093
+# sent_id = wiki-test-0273
+# text = Dioqeza e Vanës u ngrit në shekullin e 5-të.
+1	Dioqeza	O	-	-
+2	e	O	-	-
+3	Vanës	B-LOC	-	both
+4	u	O	-	-
+5	ngrit	O	-	-
+6	në	O	-	-
+7	shekullin	O	-	-
+8	e	O	-	-
+9	5-të	O	-	-
+10	.	O	-	-
+
+# sent_id = wiki-test-0274
+# text = Këshilli i Vanës u mbajt atje në 461.
+1	Këshilli	B-ORG	-	both
+2	i	I-ORG	-	both
+3	Vanës	I-ORG	-	both
+4	u	O	-	-
+5	mbajt	O	-	-
+6	atje	O	-	-
+7	në	O	-	-
+8	461	O	-	-
+9	.	O	-	-
+
+# sent_id = wiki-test-0275
+# text = Mbretëria aneksoi Cornouaille për një kohë në fillim të shekullit të 6-të, por u bashkua përgjithmonë me Domnonia nën mbretin dhe Shenjtorin e saj, Judicaël rreth vitit 635.
+1	Mbretëria	O	-	-
+2	aneksoi	O	-	-
+3	Cornouaille	B-LOC	-	both
+4	për	O	-	-
+5	një	O	-	-
+6	kohë	O	-	-
+7	në	O	-	-
+8	fillim	O	-	-
+9	të	O	-	-
+10	shekullit	O	-	-
+11	të	O	-	-
+12	6-të	O	-	-
+13	,	O	-	-
+14	por	O	-	-
+15	u	O	-	-
+16	bashkua	O	-	-
+17	përgjithmonë	O	-	-
+18	me	O	-	-
+19	Domnonia	B-LOC	-	both
+20	nën	O	-	-
+21	mbretin	O	-	-
+22	dhe	O	-	-
+23	Shenjtorin	O	-	-
+24	e	O	-	-
+25	saj	O	-	-
+26	,	O	-	-
+27	Judicaël	B-PER	-	both
+28	rreth	O	-	-
+29	vitit	O	-	-
+30	635	O	-	-
+31	.	O	-	-
+
+# newdoc id = sqwiki-0094
+# sent_id = wiki-test-0276
+# text = Disa konsiderohen pajisje thelbësore të sigurisë dhe mund të përfshihen komplete mbijetese.
+1	Disa	O	-	-
+2	konsiderohen	O	-	-
+3	pajisje	O	-	-
+4	thelbësore	O	-	-
+5	të	O	-	-
+6	sigurisë	O	-	-
+7	dhe	O	-	-
+8	mund	O	-	-
+9	të	O	-	-
+10	përfshihen	O	-	-
+11	komplete	O	-	-
+12	mbijetese	O	-	-
+13	.	O	-	-
+
+# sent_id = wiki-test-0277
+# text = Në ushtri, personeli që kalon nëpër trupa të mëdhenj ujorë në avion mund të pajiset me një paketë mbijetese.
+1	Në	O	-	-
+2	ushtri	O	-	-
+3	,	O	-	-
+4	personeli	O	-	-
+5	që	O	-	-
+6	kalon	O	-	-
+7	nëpër	O	-	-
+8	trupa	O	-	-
+9	të	O	-	-
+10	mëdhenj	O	-	-
+11	ujorë	O	-	-
+12	në	O	-	-
+13	avion	O	-	-
+14	mund	O	-	-
+15	të	O	-	-
+16	pajiset	O	-	-
+17	me	O	-	-
+18	një	O	-	-
+19	paketë	O	-	-
+20	mbijetese	O	-	-
+21	.	O	-	-
+
+# sent_id = wiki-test-0278
+# text = Komplete të tjera, të tilla si ato për riparimin e orëve ose komponentët e veçantë të motorit, përdoren nga profesionistë.
+1	Komplete	O	-	-
+2	të	O	-	-
+3	tjera	O	-	-
+4	,	O	-	-
+5	të	O	-	-
+6	tilla	O	-	-
+7	si	O	-	-
+8	ato	O	-	-
+9	për	O	-	-
+10	riparimin	O	-	-
+11	e	O	-	-
+12	orëve	O	-	-
+13	ose	O	-	-
+14	komponentët	O	-	-
+15	e	O	-	-
+16	veçantë	O	-	-
+17	të	O	-	-
+18	motorit	O	-	-
+19	,	O	-	-
+20	përdoren	O	-	-
+21	nga	O	-	-
+22	profesionistë	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0279
+# text = Në varësi të llojit, një komplete riparimi mund të përfshihet kur blini një produkt ose mund të blihen veçmas.
+1	Në	O	-	-
+2	varësi	O	-	-
+3	të	O	-	-
+4	llojit	O	-	-
+5	,	O	-	-
+6	një	O	-	-
+7	komplete	O	-	-
+8	riparimi	O	-	-
+9	mund	O	-	-
+10	të	O	-	-
+11	përfshihet	O	-	-
+12	kur	O	-	-
+13	blini	O	-	-
+14	një	O	-	-
+15	produkt	O	-	-
+16	ose	O	-	-
+17	mund	O	-	-
+18	të	O	-	-
+19	blihen	O	-	-
+20	veçmas	O	-	-
+21	.	O	-	-
+
+# newdoc id = sqwiki-0095
+# sent_id = wiki-test-0280
+# text = Harta arkeologjike e Kosovës me Autorë: Luan Përzhita, Kemajl Luci, Gëzim Hoxha, Adem Bunguri, Fatmir Peja, Tomor Kastrati.
+1	Harta	O	-	-
+2	arkeologjike	O	-	-
+3	e	O	-	-
+4	Kosovës	B-LOC	-	both
+5	me	O	-	-
+6	Autorë	O	-	-
+7	:	O	-	-
+8	Luan	B-PER	-	both
+9	Përzhita	I-PER	-	both
+10	,	O	-	-
+11	Kemajl	B-PER	-	both
+12	Luci	I-PER	-	both
+13	,	O	-	-
+14	Gëzim	B-PER	-	both
+15	Hoxha	I-PER	-	both
+16	,	O	-	-
+17	Adem	B-PER	-	both
+18	Bunguri	I-PER	-	both
+19	,	O	-	-
+20	Fatmir	B-PER	-	both
+21	Peja	I-PER	-	both
+22	,	O	-	-
+23	Tomor	B-PER	-	both
+24	Kastrati	I-PER	-	both
+25	.	O	-	-
+
+# sent_id = wiki-test-0281
+# text = Botuesi: Akademia e shkencave dhe e Arteve e Kosovës - Akademia e shkencave e Shqipërisë.
+1	Botuesi	O	-	-
+2	:	O	-	-
+3	Akademia	B-ORG	-	both
+4	e	I-ORG	-	both
+5	shkencave	I-ORG	-	both
+6	dhe	I-ORG	-	both
+7	e	I-ORG	-	both
+8	Arteve	I-ORG	-	both
+9	e	I-ORG	-	both
+10	Kosovës	I-ORG	-	both
+11	-	O	-	-
+12	Akademia	B-ORG	-	both
+13	e	I-ORG	-	both
+14	shkencave	I-ORG	-	both
+15	e	I-ORG	-	both
+16	Shqipërisë	I-ORG	-	both
+17	.	O	-	-
+
+# sent_id = wiki-test-0282
+# text = Faqet e librit 395.
+1	Faqet	O	-	-
+2	e	O	-	-
+3	librit	O	-	-
+4	395	O	-	-
+5	.	O	-	-
+
+# newdoc id = sqwiki-0096
+# sent_id = wiki-test-0283
+# text = Côte-Nord është një rajon administrativ në Provincën Kebek, Kanada.
+1	Côte-Nord	B-LOC	-	both
+2	është	O	-	-
+3	një	O	-	-
+4	rajon	O	-	-
+5	administrativ	O	-	-
+6	në	O	-	-
+7	Provincën	O	-	-
+8	Kebek	B-LOC	-	both
+9	,	O	-	-
+10	Kanada	B-LOC	-	both
+11	.	O	-	-
+
+# sent_id = wiki-test-0284
+# text = Rajoni administrativ ka një sipërfaqe 247627.06 km² dhe popullsi 95911 banorë.
+1	Rajoni	O	-	-
+2	administrativ	O	-	-
+3	ka	O	-	-
+4	një	O	-	-
+5	sipërfaqe	O	-	-
+6	247627.06	O	-	-
+7	km²	O	-	-
+8	dhe	O	-	-
+9	popullsi	O	-	-
+10	95911	O	-	-
+11	banorë	O	-	-
+12	.	O	-	-
+
+# newdoc id = sqwiki-0097
+# sent_id = wiki-test-0285
+# text = Kisha Samtavro, një shembull tipik i një tempulli të kryqëzuar në katror, është një vend i vjetër dhe i dekoruar në qytetin e vjetër Mtskheta.
+1	Kisha	B-LOC	-	both
+2	Samtavro	I-LOC	-	both
+3	,	O	-	-
+4	një	O	-	-
+5	shembull	O	-	-
+6	tipik	O	-	-
+7	i	O	-	-
+8	një	O	-	-
+9	tempulli	O	-	-
+10	të	O	-	-
+11	kryqëzuar	O	-	-
+12	në	O	-	-
+13	katror	O	-	-
+14	,	O	-	-
+15	është	O	-	-
+16	një	O	-	-
+17	vend	O	-	-
+18	i	O	-	-
+19	vjetër	O	-	-
+20	dhe	O	-	-
+21	i	O	-	-
+22	dekoruar	O	-	-
+23	në	O	-	-
+24	qytetin	O	-	-
+25	e	O	-	-
+26	vjetër	O	-	-
+27	Mtskheta	B-LOC	-	both
+28	.	O	-	-
+
+# sent_id = wiki-test-0286
+# text = Kisha ka një strukturë të veçantë, me kupolën e saj që mbështetet në dy shtylla dhe muret dalëse të altarit absidal.
+1	Kisha	O	-	-
+2	ka	O	-	-
+3	një	O	-	-
+4	strukturë	O	-	-
+5	të	O	-	-
+6	veçantë	O	-	-
+7	,	O	-	-
+8	me	O	-	-
+9	kupolën	O	-	-
+10	e	O	-	-
+11	saj	O	-	-
+12	që	O	-	-
+13	mbështetet	O	-	-
+14	në	O	-	-
+15	dy	O	-	-
+16	shtylla	O	-	-
+17	dhe	O	-	-
+18	muret	O	-	-
+19	dalëse	O	-	-
+20	të	O	-	-
+21	altarit	O	-	-
+22	absidal	O	-	-
+23	.	O	-	-
+
+# sent_id = wiki-test-0287
+# text = Edhe pse është një rindërtim i mëvonshëm, kisha ka karakteristika të njëjta me tempujt e shekullit të 11-të.
+1	Edhe	O	-	-
+2	pse	O	-	-
+3	është	O	-	-
+4	një	O	-	-
+5	rindërtim	O	-	-
+6	i	O	-	-
+7	mëvonshëm	O	-	-
+8	,	O	-	-
+9	kisha	O	-	-
+10	ka	O	-	-
+11	karakteristika	O	-	-
+12	të	O	-	-
+13	njëjta	O	-	-
+14	me	O	-	-
+15	tempujt	O	-	-
+16	e	O	-	-
+17	shekullit	O	-	-
+18	të	O	-	-
+19	11-të	O	-	-
+20	.	O	-	-
+
+# sent_id = wiki-test-0288
+# text = Kisha ka dy hyrje: jugore, me portalin e hershëm, dhe perëndimore.
+1	Kisha	O	-	-
+2	ka	O	-	-
+3	dy	O	-	-
+4	hyrje	O	-	-
+5	:	O	-	-
+6	jugore	O	-	-
+7	,	O	-	-
+8	me	O	-	-
+9	portalin	O	-	-
+10	e	O	-	-
+11	hershëm	O	-	-
+12	,	O	-	-
+13	dhe	O	-	-
+14	perëndimore	O	-	-
+15	.	O	-	-
+
+# newdoc id = sqwiki-0098
+# sent_id = wiki-test-0289
+# text = Ai konsiderohet si personaliteti më i madh i Urdhrit Bektashi (themeluar nga Haxhi Bektash Veliu), predikues mistikë.
+1	Ai	O	-	-
+2	konsiderohet	O	-	-
+3	si	O	-	-
+4	personaliteti	O	-	-
+5	më	O	-	-
+6	i	O	-	-
+7	madh	O	-	-
+8	i	O	-	-
+9	Urdhrit	B-ORG	-	both
+10	Bektashi	I-ORG	-	both
+11	(	O	-	-
+12	themeluar	O	-	-
+13	nga	O	-	-
+14	Haxhi	O	-	-
+15	Bektash	B-PER	-	both
+16	Veliu	O	-	-
+17	)	O	-	-
+18	,	O	-	-
+19	predikues	O	-	-
+20	mistikë	O	-	-
+21	.	O	-	-
+
+# sent_id = wiki-test-0290
+# text = Ballëm Sulltani është i njohur si "Pir i dytë".
+1	Ballëm	B-PER	-	megi
+2	Sulltani	O	-	-
+3	është	O	-	-
+4	i	O	-	-
+5	njohur	O	-	-
+6	si	O	-	-
+7	"	O	-	-
+8	Pir	O	-	-
+9	i	O	-	-
+10	dytë	O	-	-
+11	"	O	-	-
+12	.	O	-	-
+
+# sent_id = wiki-test-0291
+# text = Ai u lind vitin 1457 në qytetin Dimotoka, sot Didymoticho, Greqi.
+1	Ai	O	-	-
+2	u	O	-	-
+3	lind	O	-	-
+4	vitin	O	-	-
+5	1457	O	-	-
+6	në	O	-	-
+7	qytetin	O	-	-
+8	Dimotoka	B-LOC	-	both
+9	,	O	-	-
+10	sot	O	-	-
+11	Didymoticho	B-LOC	-	both
+12	,	O	-	-
+13	Greqi	B-LOC	-	both
+14	.	O	-	-
+
+# sent_id = wiki-test-0292
+# text = Babai i tij ishte Myrsel Baba dhe nëna e tij ishte një princeshë serbe-bullgare.
+1	Babai	O	-	-
+2	i	O	-	-
+3	tij	O	-	-
+4	ishte	O	-	-
+5	Myrsel	B-PER	-	megi
+6	Baba	O	-	-
+7	dhe	O	-	-
+8	nëna	O	-	-
+9	e	O	-	-
+10	tij	O	-	-
+11	ishte	O	-	-
+12	një	O	-	-
+13	princeshë	O	-	-
+14	serbe-bullgare	O	-	-
+15	.	O	-	-
+
+# newdoc id = sqwiki-0099
+# sent_id = wiki-test-0293
+# text = Familja e tij janë jehudë.
+1	Familja	O	-	-
+2	e	O	-	-
+3	tij	O	-	-
+4	janë	O	-	-
+5	jehudë	O	-	-
+6	.	O	-	-
+
+# sent_id = wiki-test-0294
+# text = Prindërit e tij u ndanë kur ai ishte pesë vjeç.
+1	Prindërit	O	-	-
+2	e	O	-	-
+3	tij	O	-	-
+4	u	O	-	-
+5	ndanë	O	-	-
+6	kur	O	-	-
+7	ai	O	-	-
+8	ishte	O	-	-
+9	pesë	O	-	-
+10	vjeç	O	-	-
+11	.	O	-	-
+
+# sent_id = wiki-test-0295
+# text = Në moshën 9 vjet, Sisley la Berlinin për të jetuar me babain e tij në jug të Francës.
+1	Në	O	-	-
+2	moshën	O	-	-
+3	9	O	-	-
+4	vjet	O	-	-
+5	,	O	-	-
+6	Sisley	B-PER	-	both
+7	la	O	-	-
+8	Berlinin	B-LOC	-	both
+9	për	O	-	-
+10	të	O	-	-
+11	jetuar	O	-	-
+12	me	O	-	-
+13	babain	O	-	-
+14	e	O	-	-
+15	tij	O	-	-
+16	në	O	-	-
+17	jug	O	-	-
+18	të	O	-	-
+19	Francës	B-LOC	-	both
+20	.	O	-	-
+
+# sent_id = wiki-test-0296
+# text = Në moshën 12 vjet, Sisley dinte të flasë 4 gjuhë (gjermanisht, hebraisht, frëngjisht dhe anglisht).
+1	Në	O	-	-
+2	moshën	O	-	-
+3	12	O	-	-
+4	vjet	O	-	-
+5	,	O	-	-
+6	Sisley	B-PER	-	both
+7	dinte	O	-	-
+8	të	O	-	-
+9	flasë	O	-	-
+10	4	O	-	-
+11	gjuhë	O	-	-
+12	(	O	-	-
+13	gjermanisht	O	-	-
+14	,	O	-	-
+15	hebraisht	O	-	-
+16	,	O	-	-
+17	frëngjisht	O	-	-
+18	dhe	O	-	-
+19	anglisht	O	-	-
+20	)	O	-	-
+21	.	O	-	-
+
+# newdoc id = sqwiki-0100
+# sent_id = wiki-test-0297
+# text = Çardaku (hyrja) është shtuar më vonë.
+1	Çardaku	O	-	-
+2	(	O	-	-
+3	hyrja	O	-	-
+4	)	O	-	-
+5	është	O	-	-
+6	shtuar	O	-	-
+7	më	O	-	-
+8	vonë	O	-	-
+9	.	O	-	-
+
+# sent_id = wiki-test-0298
+# text = Xhamia ka pësuar transformime gjatë rindërtimit dhe nuk e ka pamjen fillestare.
+1	Xhamia	O	-	-
+2	ka	O	-	-
+3	pësuar	O	-	-
+4	transformime	O	-	-
+5	gjatë	O	-	-
+6	rindërtimit	O	-	-
+7	dhe	O	-	-
+8	nuk	O	-	-
+9	e	O	-	-
+10	ka	O	-	-
+11	pamjen	O	-	-
+12	fillestare	O	-	-
+13	.	O	-	-
+
+# sent_id = wiki-test-0299
+# text = Objekti ambientohet me objektet përreth.
+1	Objekti	O	-	-
+2	ambientohet	O	-	-
+3	me	O	-	-
+4	objektet	O	-	-
+5	përreth	O	-	-
+6	.	O	-	-
+
+# sent_id = wiki-test-0300
+# text = Është djegur dhe gjatë luftës së fundit në Kosovë më 1999.
+1	Është	O	-	-
+2	djegur	O	-	-
+3	dhe	O	-	-
+4	gjatë	O	-	-
+5	luftës	O	-	-
+6	së	O	-	-
+7	fundit	O	-	-
+8	në	O	-	-
+9	Kosovë	B-LOC	-	both
+10	më	O	-	-
+11	1999	O	-	-
+12	.	O	-	-
+
